@@ -1,0 +1,817 @@
+{
+  "date": "2026-11-28",
+  "video_id": "qRuSvUF50V4",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "宏福苑收購進度：政府稱尊重餘下業主意願 (Government Respects Remaining Wang Fuk Court Households' Decisions)",
+    "行政長官頒授2026年度勳銜及獎狀 (Chief Executive Presents 2026 Honours and Awards)",
+    "建造業議會系統遭黑客入侵 涉50萬工人個人資料外洩 (Construction Industry Council Hacked Leaking Data of 500,000 Workers)",
+    "西班牙大選結束競選活動 桑切斯力抗保守與極右勢力 (Spanish Election Campaign Closes as Sanchez Battles Right-Wing Rivals)",
+    "美國東岸暴雨引發水浸 黑色星期五實體零售買氣平平 (US East Coast Hit by Heavy Flooding Amid Black Friday Shopping Rush)",
+    "英國凱特王妃推出抗癌紀錄片 展現王室健康透明新常態 (Princess Katherine Explores Post-Cancer Life in Revealing Documentary)",
+    "六合彩「增寶」頭獎累積達1.02億元 (Mark Six Jackpot Rolls Over to HK$102 Million with Hype Jackpot Feature)",
+    "首位港產太空人黎家盈即將返航 醫學數據助推平民太空探索 (Hong Kong Astronaut Lai Ka-ying Set to Return from Tiangong Space Station)"
+  ],
+  "items": [
+    {
+      "word": "holdout",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "resister",
+        "dissenter"
+      ],
+      "zh": "堅持不讓步者；拒絕搬遷戶",
+      "ipa_uk": "/ˈhəʊld.aʊt/",
+      "ipa_us": "/ˈhoʊld.aʊt/",
+      "en_ex": "The government stated that it respects the personal decisions of the remaining residential holdouts.",
+      "zh_ex": "政府表示充分尊重餘下拒絕搬遷住戶的個人決定。"
+    },
+    {
+      "word": "insist on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "persist in",
+        "stand on"
+      ],
+      "zh": "堅持；執意要求",
+      "ipa_uk": "/ɪnˈsɪst ɒn/",
+      "ipa_us": "/ɪnˈsɪst ɑːn/",
+      "en_ex": "Officials stated that they do not need to insist on acquiring every single flat immediately.",
+      "zh_ex": "官員表示，當局無需堅持立即收購每一個私人住宅單位。"
+    },
+    {
+      "word": "astronomical",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "exorbitant",
+        "colossal"
+      ],
+      "zh": "天文數字的；極其高昂的",
+      "ipa_uk": "/ˌæs.trəˈnɒm.ɪ.kəl/",
+      "ipa_us": "/ˌæs.trəˈnɑː.mɪ.kəl/",
+      "en_ex": "The authorities warned that public funds would not be spent paying astronomical prices for property acquisitions.",
+      "zh_ex": "當局警告稱，不會動用公共資金來支付天文數字般的收購價格。"
+    },
+    {
+      "word": "as a last resort",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "as a final recourse",
+        "in the worst case"
+      ],
+      "zh": "作為最後手段",
+      "ipa_uk": "/æz ə lɑːst rɪˈzɔːt/",
+      "ipa_us": "/æz ə læst rɪˈzɔːrt/",
+      "en_ex": "The housing authority emphasized that taking legal action against the homeowners would only be their last resort.",
+      "zh_ex": "房屋主管部門強調，對業主採取法律行動只會是他們的最後手段。"
+    },
+    {
+      "word": "solemn",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "grave",
+        "sombre"
+      ],
+      "zh": "嚴肅的；莊重的",
+      "ipa_uk": "/ˈsɒl.əm/",
+      "ipa_us": "/ˈsɑː.ləm/",
+      "en_ex": "Deciding whether to build a memorial park on the disaster site remains a sensitive and solemn issue.",
+      "zh_ex": "決定是否在災難現場興建紀念公園仍是一個敏感而嚴肅的議題。"
+    },
+    {
+      "word": "dereliction of duty",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "neglect of duty",
+        "culpable negligence"
+      ],
+      "zh": "玩忽職守；擅離職守",
+      "ipa_uk": "/ˌder.əˈlɪk.ʃən əv ˈdjuː.ti/",
+      "ipa_us": "/ˌder.əˈlɪk.ʃən əv ˈduː.t̬i/",
+      "en_ex": "The inquiry report concluded that serious dereliction of duty among building inspection units worsened the fatal fire.",
+      "zh_ex": "調查報告斷定，建築檢驗部門嚴重的玩忽職守加劇了這場致命火災。"
+    },
+    {
+      "word": "proactively",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "preemptively",
+        "vigorously"
+      ],
+      "zh": "主動地；積極前瞻地",
+      "ipa_uk": "/ˌprəʊˈæk.tɪv.li/",
+      "ipa_us": "/ˌproʊˈæk.tɪv.li/",
+      "en_ex": "Inspectors have proactively contacted property management committees to review existing building safety standards.",
+      "zh_ex": "督察人員已主動聯絡物業管理委員會，以檢視現行建築安全標準。"
+    },
+    {
+      "word": "in the line of duty",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "on active service",
+        "during performance of duty"
+      ],
+      "zh": "在執行公務／因公",
+      "ipa_uk": "/ɪn ðə laɪn əv ˈdjuː.ti/",
+      "ipa_us": "/ɪn ðə laɪn əv ˈduː.t̬i/",
+      "en_ex": "The brave firefighter who tragically lost his life in the line of duty was posthumously decorated.",
+      "zh_ex": "該名在執行公務時不幸殉職的英勇消防員獲追授榮譽勳章。"
+    },
+    {
+      "word": "posthumously",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "after death",
+        "post-mortem"
+      ],
+      "zh": "死後地；身後地",
+      "ipa_uk": "/ˈpɒs.tʃʊ.məs.li/",
+      "ipa_us": "/ˈpɑːs.tʃə.məs.li/",
+      "en_ex": "The bravery medal was awarded posthumously and accepted by the fallen officer's grieving family members.",
+      "zh_ex": "這枚英勇勳章獲追授，並由殉職警員悲痛的家屬代為領取。"
+    },
+    {
+      "word": "data breach",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "data leak",
+        "security intrusion"
+      ],
+      "zh": "數據洩漏；資料外洩",
+      "ipa_uk": "/ˈdeɪ.tə briːtʃ/",
+      "ipa_us": "/ˈdeɪ.t̬ə briːtʃ/",
+      "en_ex": "A major cyberattack triggered a severe data breach involving the sensitive records of thousands of construction workers.",
+      "zh_ex": "一場重大的網絡攻擊引發了嚴重資料外洩，波及數千名建築工人的敏感檔案。"
+    },
+    {
+      "word": "vulnerability",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "weakness",
+        "susceptibility"
+      ],
+      "zh": "系統漏洞；弱點",
+      "ipa_uk": "/ˌvʌl.nər.əˈbɪl.ə.ti/",
+      "ipa_us": "/ˌvʌl.nɚ.əˈbɪl.ə.t̬i/",
+      "en_ex": "Cybersecurity technicians are working round the clock to patch critical vulnerabilities detected in the mobile network.",
+      "zh_ex": "網絡安全技術人員正日以繼夜地修補在移動網絡中發現的關鍵漏洞。"
+    },
+    {
+      "word": "fend off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "ward off",
+        "repel"
+      ],
+      "zh": "擊退；抵禦",
+      "ipa_uk": "/fend ɒf/",
+      "ipa_us": "/fend ɑːf/",
+      "en_ex": "The incumbent prime minister is seeking to fend off political challenges mounted by far-right coalitions.",
+      "zh_ex": "現任首相正試圖擊退極右翼聯盟發起的政治挑戰。"
+    },
+    {
+      "word": "snap election",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "early election",
+        "flash poll"
+      ],
+      "zh": "提前大選",
+      "ipa_uk": "/snæp ɪˈlek.ʃən/",
+      "ipa_us": "/snæp ɪˈlek.ʃən/",
+      "en_ex": "Voters turned out in high numbers after the administration called a snap election amid intense political debates.",
+      "zh_ex": "在政府於激烈政治辯論中宣佈提前舉行大選後，選民投票率十分踴躍。"
+    },
+    {
+      "word": "regression",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "retrogression",
+        "deterioration"
+      ],
+      "zh": "倒退；退步",
+      "ipa_uk": "/rɪˈɡreʃ.ən/",
+      "ipa_us": "/rɪˈɡreʃ.ən/",
+      "en_ex": "The prime minister cautioned that electing conservative rivals could trigger social and economic regression.",
+      "zh_ex": "首相警告說，選出保守派對手可能會引發社會和經濟的全面倒退。"
+    },
+    {
+      "word": "prioritize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "emphasize",
+        "give precedence to"
+      ],
+      "zh": "優先處理；將…排在首位",
+      "ipa_uk": "/praɪˈɒr.ɪ.taɪz/",
+      "ipa_us": "/praɪˈɔːr.ə.taɪz/",
+      "en_ex": "Opposition candidates urged citizens to prioritize government integrity and accountability over uncritical party allegiance.",
+      "zh_ex": "反對黨候選人呼籲市民將政府誠信與問責制置於盲目的政黨忠誠之上。"
+    },
+    {
+      "word": "accountability",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "responsibility",
+        "answerability"
+      ],
+      "zh": "問責性；負責任制度",
+      "ipa_uk": "/əˌkaʊn.təˈbɪl.ə.ti/",
+      "ipa_us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/",
+      "en_ex": "Electoral candidates must demonstrate political accountability if they wish to regain the public trust.",
+      "zh_ex": "參選人若想重獲公眾信任，就必須展現政治問責承擔。"
+    },
+    {
+      "word": "snarl",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "entangle",
+        "paralyse"
+      ],
+      "zh": "使混亂；使（交通）陷入癱瘓",
+      "ipa_uk": "/snɑːl/",
+      "ipa_us": "/snɑːrl/",
+      "en_ex": "Severe torrential rains snarled holiday travel on major coastal expressways and grounded hundreds of flights.",
+      "zh_ex": "嚴重的暴雨導致沿海主要高速公路的節日交通癱瘓，並使數百架航班停飛。"
+    },
+    {
+      "word": "recede",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "subside",
+        "withdraw"
+      ],
+      "zh": "退去；減弱",
+      "ipa_uk": "/rɪˈsiːd/",
+      "ipa_us": "/rɪˈsiːd/",
+      "en_ex": "Emergency crews began clearing fallen trees as street floodwaters gradually began to recede.",
+      "zh_ex": "隨著街道上的洪水逐漸退去，緊急救援人員開始清理倒塌的樹木。"
+    },
+    {
+      "word": "restore",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 18,
+      "band": "6.5",
+      "synonyms": [
+        "reinstate",
+        "re-establish"
+      ],
+      "zh": "恢復；修復",
+      "ipa_uk": "/rɪˈstɔːr/",
+      "ipa_us": "/rɪˈstɔːr/",
+      "en_ex": "Utility technicians worked tirelessly through the storm to restore electrical power to blacked-out suburban communities.",
+      "zh_ex": "水電技工在風暴中不懈工作，為停電的郊區社區恢復電力供應。"
+    },
+    {
+      "word": "frenzy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "hysteria",
+        "feverish excitement"
+      ],
+      "zh": "狂熱；極度興奮",
+      "ipa_uk": "/ˈfren.zi/",
+      "ipa_us": "/ˈfren.zi/",
+      "en_ex": "A massive shopping frenzy erupted worldwide as bargain hunters flooded traditional stores on Black Friday.",
+      "zh_ex": "隨著撿便宜的顧客在黑色星期五湧入傳統商店，全球爆發了巨大的購物狂潮。"
+    },
+    {
+      "word": "brick-and-mortar",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "physical",
+        "traditional"
+      ],
+      "zh": "實體零售的；實體門市的",
+      "ipa_uk": "/ˌbrɪk.ənˈmɔː.tər/",
+      "ipa_us": "/ˌbrɪk.ənˈmɔːr.tɚ/",
+      "en_ex": "Traditional brick-and-mortar retailers face severe commercial pressure from aggressive e-commerce pricing models.",
+      "zh_ex": "傳統實體零售商面臨來自電子商務激進定價模式的嚴峻商業壓力。"
+    },
+    {
+      "word": "lackluster",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "uninspiring",
+        "mediocre"
+      ],
+      "zh": "乏善可陳的；平淡的",
+      "ipa_uk": "/ˈlækˌlʌs.tər/",
+      "ipa_us": "/ˈlækˌlʌs.tɚ/",
+      "en_ex": "Frustrated consumers complained that store sales promotions this year were comparatively lackluster and disappointing.",
+      "zh_ex": "感到不滿的消費者抱怨今年店鋪的促銷活動相對乏善可陳且令人失望。"
+    },
+    {
+      "word": "markdown",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "price reduction",
+        "discount"
+      ],
+      "zh": "減價；降價幅價",
+      "ipa_uk": "/ˈmɑːk.daʊn/",
+      "ipa_us": "/ˈmɑːrk.daʊn/",
+      "en_ex": "Modest retail markdowns failed to convince price-sensitive shoppers to purchase high-end winter clothing.",
+      "zh_ex": "微幅的零售減價未能說服對價格敏感的顧客購買高端冬季服裝。"
+    },
+    {
+      "word": "take advantage of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "capitalize on",
+        "exploit"
+      ],
+      "zh": "利用；善用（機會或資源）",
+      "ipa_uk": "/teɪk ədˈvɑːn.tɪdʒ əv/",
+      "ipa_us": "/teɪk ədˈvæn.t̬ɪdʒ əv/",
+      "en_ex": "Savvy consumers took advantage of generative AI software to locate shopping malls offering top seasonal discounts.",
+      "zh_ex": "精明的消費者善用生成式人工智能軟件，尋找提供最佳季節性折扣的商場。"
+    },
+    {
+      "word": "big-ticket",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "costly",
+        "high-priced"
+      ],
+      "zh": "高價位的；大件的",
+      "ipa_uk": "/ˌbɪɡˈtɪk.ɪt/",
+      "ipa_us": "/ˌbɪɡˈtɪk.ɪt/",
+      "en_ex": "Middle-class families waited specifically for the holiday sale to buy big-ticket household appliances.",
+      "zh_ex": "中產階級家庭特意等待節日促銷，以便購買大件高價的家用電器。"
+    },
+    {
+      "word": "curb inflation",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "rein in inflation",
+        "contain inflation"
+      ],
+      "zh": "抑制通膨；遏制物價上漲",
+      "ipa_uk": "/kɜːb ɪnˈfleɪ.ʃən/",
+      "ipa_us": "/kɝːb ɪnˈfleɪ.ʃən/",
+      "en_ex": "The interim central administration introduced stringent economic policies designed to curb rampant inflation.",
+      "zh_ex": "過渡中央政府推出了旨在遏制失控通膨的嚴格經濟政策。"
+    },
+    {
+      "word": "roll out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "unveil",
+        "launch"
+      ],
+      "zh": "推出；鋪開（新方案或產品）",
+      "ipa_uk": "/rəʊl aʊt/",
+      "ipa_us": "/roʊl aʊt/",
+      "en_ex": "Major department stores rolled out massive marketing strategies weeks ahead of the official holiday season.",
+      "zh_ex": "大型百貨公司在官方節慶季開始前數週就推出了大規模營銷策略。"
+    },
+    {
+      "word": "precision weapon",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "smart munition",
+        "guided missile"
+      ],
+      "zh": "精確導引武器",
+      "ipa_uk": "/prɪˈsɪʒ.ən ˈwep.ən/",
+      "ipa_us": "/prɪˈsɪʒ.ən ˈwep.ən/",
+      "en_ex": "The president stressed the importance of fitting modern submarines with long-range precision weapons.",
+      "zh_ex": "總統強調了為現代潛艇配備遠程精確導引武器的重要性。"
+    },
+    {
+      "word": "joint patrol",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "combined surveillance",
+        "bilateral patrol"
+      ],
+      "zh": "聯合巡邏",
+      "ipa_uk": "/dʒɔɪnt pəˈtrəʊl/",
+      "ipa_us": "/dʒɔɪnt pəˈtroʊl/",
+      "en_ex": "The regional navies conducted their routine joint patrol across designated international maritime boundaries.",
+      "zh_ex": "地區海軍部隊在指定的國際海上邊界進行了常規聯合巡邏。"
+    },
+    {
+      "word": "simulate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "replicate",
+        "imitate"
+      ],
+      "zh": "模擬；仿照",
+      "ipa_uk": "/ˈsɪm.jə.leɪt/",
+      "ipa_us": "/ˈsɪm.jə.leɪt/",
+      "en_ex": "The emergency maritime drill simulated a complex crisis where commercial fishing vessels required immediate assistance.",
+      "zh_ex": "該次海上應急演習模擬了商業漁船需要立即救助的複雜危機情境。"
+    },
+    {
+      "word": "in distress",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "in peril",
+        "in jeopardy"
+      ],
+      "zh": "遇險；處於危難中",
+      "ipa_uk": "/ɪn dɪˈstres/",
+      "ipa_us": "/ɪn dɪˈstres/",
+      "en_ex": "Rescuers coordinated closely to locate small vessels reported in distress during the sudden maritime squall.",
+      "zh_ex": "救援人員密切協調，以定位在突如其來的海上颮風中報稱遇險的小型船隻。"
+    },
+    {
+      "word": "reflection",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "contemplation",
+        "introspection"
+      ],
+      "zh": "反思；沉思體悟",
+      "ipa_uk": "/rɪˈflek.ʃən/",
+      "ipa_us": "/rɪˈflek.ʃən/",
+      "en_ex": "The newly released documentary offers a raw and candid reflection on surviving life-threatening illnesses.",
+      "zh_ex": "這部新發布的紀錄片對劫後餘生的人生體驗進行了真實而坦誠的反思。"
+    },
+    {
+      "word": "remission",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "abatement",
+        "alleviation"
+      ],
+      "zh": "（癌症等重症的）緩解期",
+      "ipa_uk": "/rɪˈmɪʃ.ən/",
+      "ipa_us": "/rɪˈmɪʃ.ən/",
+      "en_ex": "After completing rigorous chemotherapy treatments, the royal family member confirmed that her cancer was officially in remission.",
+      "zh_ex": "在完成嚴格的化療後，該王室成員確認她的癌症已正式進入緩解期。"
+    },
+    {
+      "word": "mortality",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "transience",
+        "impermanence"
+      ],
+      "zh": "必死性；死亡命運",
+      "ipa_uk": "/mɔːˈtæl.ə.ti/",
+      "ipa_us": "/mɔːrˈtæl.ə.t̬i/",
+      "en_ex": "Confronting one's personal mortality is an inescapable existential hurdle that all human beings eventually face.",
+      "zh_ex": "直面個人的生命極限與死亡，是所有人類最終都必須面對的不可避免的存在難題。"
+    },
+    {
+      "word": "direction of travel",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "strategic trajectory",
+        "general course"
+      ],
+      "zh": "發展趨勢；政策走向",
+      "ipa_uk": "/daɪˈrek.ʃən əv ˈtræv.əl/",
+      "ipa_us": "/dɪˈrek.ʃən əv ˈtræv.əl/",
+      "en_ex": "Commentators praised the institution's new direction of travel toward openness, honesty, and emotional empathy.",
+      "zh_ex": "評論員稱讚該體制朝向開放、坦誠和情感共鳴的新發展走向。"
+    },
+    {
+      "word": "comprehend",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "grasp",
+        "fathom"
+      ],
+      "zh": "充分理解；領會",
+      "ipa_uk": "/ˌkɒm.prɪˈhend/",
+      "ipa_us": "/ˌkɑːm.prəˈhend/",
+      "en_ex": "Visitors admitted it was impossible to comprehend the intricate craftsmanship of the sculptures without viewing them closely.",
+      "zh_ex": "參觀者承認，如果不親自近距離觀看，很難領會這些雕塑錯綜複雜的工藝。"
+    },
+    {
+      "word": "strike it lucky",
+      "type": "sentence",
+      "pos": "idiom",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "hit the jackpot",
+        "strike gold"
+      ],
+      "zh": "走運；發橫財",
+      "ipa_uk": "/straɪk ɪt ˈlʌk.i/",
+      "ipa_us": "/straɪk ɪt ˈlʌk.i/",
+      "en_ex": "Thousands of hopeful gamblers queued outside licensed betting branches, yearning to strike it lucky in the festive draw.",
+      "zh_ex": "成千上萬滿懷希望的彩民在受監管的投注站外排隊，渴望在節日開獎中發筆橫財。"
+    },
+    {
+      "word": "jackpot",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "grand prize",
+        "windfall"
+      ],
+      "zh": "頭獎；累積獎金",
+      "ipa_uk": "/ˈdʒæk.pɒt/",
+      "ipa_us": "/ˈdʒæk.pɑːt/",
+      "en_ex": "The lottery jackpot has accumulated significantly after successive rounds without any first-prize winner.",
+      "zh_ex": "在連續數期無人中頭獎後，彩票累積頭獎已大幅飆升。"
+    },
+    {
+      "word": "rollover",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "accumulation",
+        "extension"
+      ],
+      "zh": "（彩金）滾存；轉移滾入",
+      "ipa_uk": "/ˈrəʊlˌəʊ.vər/",
+      "ipa_us": "/ˈroʊlˌoʊ.vɚ/",
+      "en_ex": "A major prize rollover attracted unprecedented ticket purchases across suburban lottery retail stalls.",
+      "zh_ex": "巨額獎金滾存吸引了郊區各彩票攤位前所未有的彩票購買熱潮。"
+    },
+    {
+      "word": "punter",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "better",
+        "gambler"
+      ],
+      "zh": "彩民；下注者",
+      "ipa_uk": "/ˈpʌn.tər/",
+      "ipa_us": "/ˈpʌn.tɚ/",
+      "en_ex": "Eager punters braved long lines on Friday afternoon to test their financial luck before the lottery deadline.",
+      "zh_ex": "渴望中獎的彩民在週五下午冒著大排長龍的隊伍，在彩票截止前試試自己的財運。"
+    },
+    {
+      "word": "welsh",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "default",
+        "renege"
+      ],
+      "zh": "賴債；賴帳不認",
+      "ipa_uk": "/welʃ/",
+      "ipa_us": "/welʃ/",
+      "en_ex": "The syndicate members agreed on a written contract to guarantee nobody would welsh if their shared ticket won.",
+      "zh_ex": "合資買彩票的成員簽訂了書面協議，以確保中獎時沒有人會賴帳不認。"
+    },
+    {
+      "word": "gimmick",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "stunt",
+        "ploy"
+      ],
+      "zh": "噱頭；吸引注意的巧計",
+      "ipa_uk": "/ˈɡɪm.ɪk/",
+      "ipa_us": "/ˈɡɪm.ɪk/",
+      "en_ex": "Marketing critics dismissed the enhanced promotional prize scheme as a short-lived publicity gimmick.",
+      "zh_ex": "市場評論人士對這項加碼促銷獎勵計劃不以為然，認為這只是曇花一現的宣傳噱頭。"
+    },
+    {
+      "word": "arson",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "incendiarism",
+        "fire-raising"
+      ],
+      "zh": "縱火罪；惡意放火",
+      "ipa_uk": "/ˈɑː.sən/",
+      "ipa_us": "/ˈɑːr.sən/",
+      "en_ex": "Detectives were dispatched to examine the crime scene following an intentional arson attack outside a residential estate.",
+      "zh_ex": "在一處住宅小區外發生蓄意縱火襲擊後，便衣警探被派往勘查犯罪現場。"
+    },
+    {
+      "word": "petrol bomb",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "Molotov cocktail",
+        "firebomb"
+      ],
+      "zh": "汽油彈",
+      "ipa_uk": "/ˈpet.rəl bɒm/",
+      "ipa_us": "/ˈpet.rəl bɑːm/",
+      "en_ex": "Surveillance footage clearly showed the masked attacker hurling a flaming petrol bomb at the fortified entrance gate.",
+      "zh_ex": "閉路電視監控錄像清晰顯示，蒙面襲擊者將一枚燃燒的汽油彈擲向防禦鐵閘。"
+    },
+    {
+      "word": "blast off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 20,
+      "band": "6.5",
+      "synonyms": [
+        "launch",
+        "lift off"
+      ],
+      "zh": "發射升空；騰空而起",
+      "ipa_uk": "/blɑːst ɒf/",
+      "ipa_us": "/blæst ɑːf/",
+      "en_ex": "The three astronauts blasted off smoothly from the desert space launch facility to dock with the station.",
+      "zh_ex": "三名太空人從沙漠航天發射場順利發射升空，與空間站進行交會對接。"
+    },
+    {
+      "word": "in-orbit",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "orbital",
+        "spaceborne"
+      ],
+      "zh": "在軌的；軌道上的",
+      "ipa_uk": "/ˌɪnˈɔː.bɪt/",
+      "ipa_us": "/ˌɪnˈɔːr.bɪt/",
+      "en_ex": "The departing team completed a comprehensive in-orbit handover before transferring daily orbital duties to their successors.",
+      "zh_ex": "離任團隊在向繼任者交接日常軌道職責前，完成了全面的在軌工作交接。"
+    },
+    {
+      "word": "payload specialist",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 20,
+      "band": "8.0",
+      "synonyms": [
+        "mission scientist",
+        "technical researcher"
+      ],
+      "zh": "載荷專家",
+      "ipa_uk": "/ˈpeɪ.ləʊd ˈspeʃ.əl.ɪst/",
+      "ipa_us": "/ˈpeɪ.loʊd ˈspeʃ.əl.ɪst/",
+      "en_ex": "The certified payload specialist performed complex cellular research throughout her six-month tour in space.",
+      "zh_ex": "這位合格的載荷專家在為期六個月的太空駐留期間進行了複雜的細胞研究。"
+    },
+    {
+      "word": "lay a solid foundation",
+      "type": "sentence",
+      "pos": "phr.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "pave the way",
+        "set the groundwork"
+      ],
+      "zh": "奠定堅實基礎",
+      "ipa_uk": "/leɪ ə ˈsɒl.ɪd faʊnˈdeɪ.ʃən/",
+      "ipa_us": "/leɪ ə ˈsɑː.lɪd faʊnˈdeɪ.ʃən/",
+      "en_ex": "Groundbreaking biological experiments in zero gravity have laid a solid foundation for future extraterrestrial deep-space expeditions.",
+      "zh_ex": "零重力下的開創性生物實驗，為未來的深空地外探索奠定了堅實基礎。"
+    },
+    {
+      "word": "drain",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "deplete",
+        "exhaust"
+      ],
+      "zh": "消耗；流失（資源或營養）",
+      "ipa_uk": "/dreɪn/",
+      "ipa_us": "/dreɪn/",
+      "en_ex": "Extended exposure to microgravity can progressively drain essential calcium from an astronaut's skeletal frame.",
+      "zh_ex": "長時間處於微重力環境中會逐漸消耗太空人骨骼架構中的必需鈣質。"
+    },
+    {
+      "word": "retraining",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "rehabilitation",
+        "reconditioning"
+      ],
+      "zh": "再培訓；康復鍛鍊",
+      "ipa_uk": "/ˌriːˈtreɪ.nɪŋ/",
+      "ipa_us": "/ˌriːˈtreɪ.nɪŋ/",
+      "en_ex": "Astronauts returning from prolonged space flights must undergo extensive physical retraining to readjust to Earth's gravity.",
+      "zh_ex": "從長期太空飛行返回的太空人必須接受廣泛的體能康復鍛鍊，以重新適應地球重力。"
+    }
+  ]
+}
