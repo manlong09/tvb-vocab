@@ -1,0 +1,817 @@
+{
+  "date": "2026-11-29",
+  "video_id": "rpKv7tH4NHU",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "屯門工廈火警疑因煙蒂引發 當局即將展開全港棚架特別巡查 (Tuen Mun Industrial Building Blaze Linked to Cigarette Butt Sparks Territory-wide Scaffolding Inspection)",
+    "保誠保險客戶服務平台遭未授權存取 致客戶個人資料外洩 (Prudential Reports Data Breach After Unauthorized Access to Customer Service Platform)",
+    "中九龍幹線啟德段即將通車 運輸署擬收費八元調節車流避免飽和 (Central Kowloon Route Section Set to Open as Government Proposes Eight-Dollar Toll to Prevent Saturation)",
+    "國際海洋法法庭駁回阿根廷阻止福克蘭群島離岸鑽油工程申請 (International Tribunal Rejects Argentina's Bid to Halt Falkland Islands Oil Drilling)",
+    "阿富汗炸藥庫爆炸波及鄰近學校釀至少十死逾百傷 (Explosion at Explosives Depot in Afghanistan Middle School Vicinity Kills at Least Ten)",
+    "西班牙舉行全國大選 房屋負擔能力危機成為選戰核心焦點 (Spanish Voters Head to Polls in National Election Dominated by Housing Crisis)",
+    "紐約梅西感恩節大巡遊因雨延期後於良好天氣順利舉行 (Macy's 100th Thanksgiving Parade Takes Place Following Rain Delay)",
+    "香港透過社區藥物名冊大宗採購 助慢性病患者大幅降低藥費負擔 (Hong Kong Implements Community Drug Formulary Bulk Procurement to Slash Medication Costs)"
+  ],
+  "items": [
+    {
+      "word": "evacuate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "vacate",
+        "flee"
+      ],
+      "zh": "疏散；撤離",
+      "ipa_uk": "/ɪˈvæk.ju.eɪt/",
+      "ipa_us": "/ɪˈvæk.ju.eɪt/",
+      "en_ex": "The blaze rapidly engulfed the exterior scaffolding, forcing more than two hundred residents to evacuate the building immediately.",
+      "zh_ex": "大火迅速吞噬外牆棚架，迫使兩百多名住戶立即撤離大樓。"
+    },
+    {
+      "word": "charred",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "blackened",
+        "scorched"
+      ],
+      "zh": "燒焦的；燒黑的",
+      "ipa_uk": "/tʃɑːd/",
+      "ipa_us": "/tʃɑːrd/",
+      "en_ex": "Investigators found severely charred bamboo scaffolding and scattered debris on the podium where the industrial blaze originated.",
+      "zh_ex": "調查人員在工廈火警起火平台的現場發現了嚴重燒焦的竹棚及散落的瓦礫碎片。"
+    },
+    {
+      "word": "spark",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "trigger",
+        "provoke"
+      ],
+      "zh": "引發；觸發",
+      "ipa_uk": "/spɑːk/",
+      "ipa_us": "/spɑːrk/",
+      "en_ex": "Authorities suspect that a discarded cigarette butt sparked the fire that destroyed the exterior construction netting.",
+      "zh_ex": "當局懷疑一枚隨意丟棄的煙蒂引發了這場燒毀外牆建築保護網的火警。"
+    },
+    {
+      "word": "amend",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "modify",
+        "revise"
+      ],
+      "zh": "修訂；修改（法律或法規）",
+      "ipa_uk": "/əˈmend/",
+      "ipa_us": "/əˈmend/",
+      "en_ex": "The government amended workplace safety laws to enforce a total smoking ban at all local construction sites.",
+      "zh_ex": "政府修訂了職業安全法例，在全港所有建築地盤實施全面禁煙。"
+    },
+    {
+      "word": "take enforcement action",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "execute legal penalties",
+        "carry out sanctions"
+      ],
+      "zh": "採取執法行動",
+      "ipa_uk": "/teɪk ɪnˈfɔːs.mənt ˈæk.ʃən/",
+      "ipa_us": "/teɪk ɪnˈfɔːrs.mənt ˈæk.ʃən/",
+      "en_ex": "Labor officials will not hesitate to take enforcement action if contractors fail to adopt adequate safety measures.",
+      "zh_ex": "若承建商未有採取足夠的安全防護措施，勞工處官員將毫不猶豫採取執法行動。"
+    },
+    {
+      "word": "self-extinguish",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "smother naturally",
+        "die down"
+      ],
+      "zh": "自熄；自動熄滅",
+      "ipa_uk": "/ˌself.ɪkˈstɪŋ.ɡwɪʃ/",
+      "ipa_us": "/ˌself.ɪkˈstɪŋ.ɡwɪʃ/",
+      "en_ex": "Certified flame-retardant materials are designed to self-extinguish as soon as the external ignition source is removed.",
+      "zh_ex": "經認證的阻燃物料旨在外部火源移除後能自動熄滅。"
+    },
+    {
+      "word": "billowing",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "surging",
+        "swirling"
+      ],
+      "zh": "滾滾升起的；翻騰的",
+      "ipa_uk": "/ˈbɪl.əʊ.ɪŋ/",
+      "ipa_us": "/ˈbɪl.oʊ.ɪŋ/",
+      "en_ex": "Plumes of billowing black smoke could be seen rising from the burning logistics warehouse near the shoreline.",
+      "zh_ex": "岸邊燃燒中的物流倉庫上方可看見滾滾翻騰的濃烈黑煙升上天空。"
+    },
+    {
+      "word": "data breach",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "security leak",
+        "information compromise"
+      ],
+      "zh": "數據外洩；資料安全缺口",
+      "ipa_uk": "/ˈdeɪ.tə briːtʃ/",
+      "ipa_us": "/ˈdeɪ.t̬ə briːtʃ/",
+      "en_ex": "The insurance firm notified regulators after an internal data breach exposed policyholders' identity card details.",
+      "zh_ex": "該保險公司在內部數據外洩導致保單持有人身份證資料曝光後，隨即通報監管部門。"
+    },
+    {
+      "word": "compromise",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "undermine",
+        "jeopardize"
+      ],
+      "zh": "危及；洩漏；使受損害",
+      "ipa_uk": "/ˈkɒm.prə.maɪz/",
+      "ipa_us": "/ˈkɑːm.prə.maɪz/",
+      "en_ex": "Preliminary investigations revealed that thousands of customer records had been compromised during the cyber incident.",
+      "zh_ex": "初步調查顯示，該網絡安全事件中已有數千條客戶檔案遭到洩漏受損。"
+    },
+    {
+      "word": "regulatory authority",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "governing watchdog",
+        "supervisory body"
+      ],
+      "zh": "監管機構",
+      "ipa_uk": "/ˌreɡ.jʊˈleɪ.tər.i ɔːˈθɒr.ə.ti/",
+      "ipa_us": "/ˈreɡ.jə.lə.tɔːr.i əˈθɔːr.ə.t̬i/",
+      "en_ex": "Corporations are legally obligated to report any unauthorized access to customer data to the appropriate regulatory authority.",
+      "zh_ex": "企業在法律上有責任將任何未經授權存取客戶資料的事件向相關監管機構通報。"
+    },
+    {
+      "word": "bypass",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "detour route",
+        "orbital road"
+      ],
+      "zh": "繞道；分流路",
+      "ipa_uk": "/ˈbaɪ.pɑːs/",
+      "ipa_us": "/ˈbaɪ.pæs/",
+      "en_ex": "The opening of the new coastal bypass will significantly reduce commuting times between eastern and western districts.",
+      "zh_ex": "新建海濱繞道的通車將大幅縮短東西兩區之間的往返通勤時間。"
+    },
+    {
+      "word": "saturation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "overload",
+        "congestion point"
+      ],
+      "zh": "飽和；飽和狀態",
+      "ipa_uk": "/ˌsætʃ.ərˈeɪ.ʃən/",
+      "ipa_us": "/ˌsætʃ.əˈreɪ.ʃən/",
+      "en_ex": "Transport planners introduced highway tolls to prevent traffic volumes from reaching rapid saturation during peak hours.",
+      "zh_ex": "交通規劃人員引入公路收費機制，以防止尖峰時段的交通流量迅速達到飽和。"
+    },
+    {
+      "word": "divert",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "reroute",
+        "redirect"
+      ],
+      "zh": "分流；轉移",
+      "ipa_uk": "/daɪˈvɜːt/",
+      "ipa_us": "/daɪˈvɝːt/",
+      "en_ex": "The new underground tunnel successfully diverted nearly thirty percent of cross-district vehicles away from urban corridors.",
+      "zh_ex": "這座新地下隧道成功將近三成的跨區車流從市區主幹道中分流出去。"
+    },
+    {
+      "word": "tribunal",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "arbitration board",
+        "judicial court"
+      ],
+      "zh": "仲裁庭；法庭",
+      "ipa_uk": "/traɪˈbjuː.nəl/",
+      "ipa_us": "/traɪˈbjuː.nəl/",
+      "en_ex": "The international tribunal rejected the injunction request after finding no sufficient legal basis for provisional intervention.",
+      "zh_ex": "國際法庭在認定缺乏足夠的臨時干預法律依據後，駁回了這項禁制令申請。"
+    },
+    {
+      "word": "halt",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "suspend",
+        "cease"
+      ],
+      "zh": "中止；暫停",
+      "ipa_uk": "/hɒlt/",
+      "ipa_us": "/hɑːlt/",
+      "en_ex": "Environmental organizations campaigned vigorously to halt offshore commercial drilling activities in the ecologically vulnerable zone.",
+      "zh_ex": "環保團體積極奔走呼籲，希望能中止該脆弱生態區域內的離岸商業鑽油活動。"
+    },
+    {
+      "word": "jurisdiction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "judicial authority",
+        "legal mandate"
+      ],
+      "zh": "司法管轄權；審判權",
+      "ipa_uk": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+      "ipa_us": "/ˌdʒʊr.ɪsˈdɪk.ʃən/",
+      "en_ex": "Judges concluded that the maritime convention did not afford appropriate jurisdiction to deliberate on the border dispute.",
+      "zh_ex": "法官做出裁定，認為海洋公約並未賦予審理該邊界爭端的適當司法管轄權。"
+    },
+    {
+      "word": "provisional measures",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "interim injunctions",
+        "temporary reliefs"
+      ],
+      "zh": "臨時措施；保全措施",
+      "ipa_uk": "/prəˈvɪʒ.ən.əl ˈmeʒ.əz/",
+      "ipa_us": "/prəˈvɪʒ.ən.əl ˈmeʒ.ɚz/",
+      "en_ex": "The applicant sought provisional measures to freeze maritime energy extraction until final ownership could be decided.",
+      "zh_ex": "申請方尋求保全措施以凍結海洋能源開採，直至最終主權歸屬定奪為止。"
+    },
+    {
+      "word": "curtail",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "restrict",
+        "diminish"
+      ],
+      "zh": "削減；限制；阻礙",
+      "ipa_uk": "/kəˈteɪl/",
+      "ipa_us": "/kɚˈteɪl/",
+      "en_ex": "Diplomats urged neighboring states to drop hostile diplomatic measures aimed at curtailing legitimate overseas commerce.",
+      "zh_ex": "外交官員敦促鄰國放棄旨在削弱與限制合法境外商業活動的敵對外交措施。"
+    },
+    {
+      "word": "clear and present danger",
+      "type": "sentence",
+      "pos": "idiom",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "imminent peril",
+        "immediate security threat"
+      ],
+      "zh": "明顯且立即的危險",
+      "ipa_uk": "/klɪər ənd ˈprez.ənt ˈdeɪn.dʒər/",
+      "ipa_us": "/klɪr ənd ˈprez.ənt ˈdeɪn.dʒɚ/",
+      "en_ex": "The defense delegation argued that unauthorized offshore exploratory drilling posed a clear and present danger to territorial sovereignty.",
+      "zh_ex": "國防代表團辯稱，未經授權的離岸勘探鑽井對領土主權構成了明顯且立即的危險。"
+    },
+    {
+      "word": "bar",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "prohibit",
+        "ban"
+      ],
+      "zh": "阻攔；禁止（入境或參與）",
+      "ipa_uk": "/bɑːr/",
+      "ipa_us": "/bɑːr/",
+      "en_ex": "Immigration border officials barred the United Nations envoy from entering after receiving an unsubstantiated security notice.",
+      "zh_ex": "邊境移民官員在收到未經證實的安全警報後，禁止該名聯合國特使入境。"
+    },
+    {
+      "word": "stranded",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "grounded",
+        "marooned"
+      ],
+      "zh": "滯留的；進退兩難的",
+      "ipa_uk": "/ˈstræn.dɪd/",
+      "ipa_us": "/ˈstræn.dɪd/",
+      "en_ex": "The international legal human rights expert was left stranded at the transit terminal for nearly two days.",
+      "zh_ex": "這名國際人權法律專家在機場中轉大樓內滯留了將近整整兩天。"
+    },
+    {
+      "word": "pursue accountability",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "demand responsibility",
+        "seek justice"
+      ],
+      "zh": "追究責任",
+      "ipa_uk": "/pəˈsjuː əˌkaʊn.təˈbɪl.ə.ti/",
+      "ipa_us": "/pɚˈsuː əˌkaʊn.t̬əˈbɪl.ə.t̬i/",
+      "en_ex": "International human rights advocates face immense political pressure when they relentlessly pursue accountability for state-sponsored abuses.",
+      "zh_ex": "當國際人權倡議者不懈追究政府支持的侵權責任時，往往面臨巨大的政治壓力。"
+    },
+    {
+      "word": "attribute to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "ascribe to",
+        "impute to"
+      ],
+      "zh": "歸因於；歸咎於",
+      "ipa_uk": "/əˈtrɪb.juːt tuː/",
+      "ipa_us": "/əˈtrɪb.juːt tuː/",
+      "en_ex": "Emergency management authorities attributed the catastrophic blast to unsafe storage practices at a private mining warehouse.",
+      "zh_ex": "緊急事務管理局將這場災難性爆炸歸咎於私營採礦倉庫的不安全存放操作。"
+    },
+    {
+      "word": "detonate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "explode",
+        "set off"
+      ],
+      "zh": "（使）爆炸；引爆",
+      "ipa_uk": "/ˈdet.ən.eɪt/",
+      "ipa_us": "/ˈdet̬.ən.eɪt/",
+      "en_ex": "Large quantities of commercial dynamite detonated inside the storage facility, causing extensive structural damage to classrooms.",
+      "zh_ex": "倉庫設施內儲存的大量商用炸藥發生爆炸，對附近的學校課室造成廣泛結構性破壞。"
+    },
+    {
+      "word": "negligence",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "carelessness",
+        "dereliction"
+      ],
+      "zh": "疏忽；過失；怠忽職守",
+      "ipa_uk": "/ˈneɡ.lɪ.dʒəns/",
+      "ipa_us": "/ˈneɡ.lə.dʒəns/",
+      "en_ex": "Criminal investigators discovered that industrial negligence played a decisive role in the catastrophic warehouse blast.",
+      "zh_ex": "刑事調查人員發現，工業操作疏忽在這次災難性倉庫爆炸中起到了關鍵決定性作用。"
+    },
+    {
+      "word": "wreckage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "rubble",
+        "debris"
+      ],
+      "zh": "殘骸；廢墟",
+      "ipa_uk": "/ˈrek.ɪdʒ/",
+      "ipa_us": "/ˈrek.ɪdʒ/",
+      "en_ex": "Desperate local residents rushed into the smoking wreckage to pull trapped schoolchildren from the collapsed concrete.",
+      "zh_ex": "心急如焚的當地居民衝進冒著濃煙的廢墟中，試圖將受困學童從倒塌的混凝土下救出。"
+    },
+    {
+      "word": "drenched",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "soaked",
+        "saturated"
+      ],
+      "zh": "濕透的；沾滿（鮮血）的",
+      "ipa_uk": "/drentʃt/",
+      "ipa_us": "/drentʃt/",
+      "en_ex": "Paramedics treated scores of terrified children drenched in blood following the sudden explosion in their classrooms.",
+      "zh_ex": "課室突發爆炸後，醫護人員緊急救治了數十名渾身沾滿鮮血、驚恐萬分的孩童。"
+    },
+    {
+      "word": "casualty",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "victim",
+        "fatality"
+      ],
+      "zh": "傷亡人員；死傷人數",
+      "ipa_uk": "/ˈkæʒ.ju.əl.ti/",
+      "ipa_us": "/ˈkæʒ.ju.əl.t̬i/",
+      "en_ex": "Hospital administrators warned that the total casualty count would likely increase as rescue operations continued.",
+      "zh_ex": "醫院行政人員警告稱，隨著搜救工作持續推進，總傷亡人數很可能會進一步增加。"
+    },
+    {
+      "word": "referendum",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "plebiscite",
+        "popular vote"
+      ],
+      "zh": "公民投票；對…的信任投票",
+      "ipa_uk": "/ˌref.əˈren.dəm/",
+      "ipa_us": "/ˌref.əˈren.dəm/",
+      "en_ex": "Political analysts described the snap parliamentary election as an informal referendum on the administration's economic policies.",
+      "zh_ex": "政治分析家將這場提前舉行的議會選舉描述為對該屆政府經濟政策的非正式信任公投。"
+    },
+    {
+      "word": "eclipse",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "overshadow",
+        "outshine"
+      ],
+      "zh": "使遜色；使相形失色；遮蔽",
+      "ipa_uk": "/ɪˈklɪps/",
+      "ipa_us": "/ɪˈklɪps/",
+      "en_ex": "Strong national economic statistics have been largely eclipsed by persistent public frustration over living costs.",
+      "zh_ex": "亮眼的國家經濟數據在很大程度上被公眾對生活成本居高不下的持續不滿所遮蔽掩蓋。"
+    },
+    {
+      "word": "galvanize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "rally",
+        "motivate"
+      ],
+      "zh": "激勵；促使…採取行動",
+      "ipa_uk": "/ˈɡæl.və.naɪz/",
+      "ipa_us": "/ˈɡæl.və.naɪz/",
+      "en_ex": "Spiraling property prices have served to galvanize youth movements and labor organizations across major metropolitan centers.",
+      "zh_ex": "不斷攀升的房地產價格促使大都會地區的青年運動與勞工組織起而採取抗爭行動。"
+    },
+    {
+      "word": "alleviate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "mitigate",
+        "ease"
+      ],
+      "zh": "減輕；緩解",
+      "ipa_uk": "/əˈliː.vi.eɪt/",
+      "ipa_us": "/əˈliː.vi.eɪt/",
+      "en_ex": "Legislative proposals aimed to alleviate severe rental burdens were defeated during an intense parliamentary debate.",
+      "zh_ex": "旨在緩解沉重租金負擔的立法提案在一場激烈的國會辯論中遭到投票否決。"
+    },
+    {
+      "word": "eviction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "expulsion",
+        "dispossession"
+      ],
+      "zh": "驅逐；趕出住所",
+      "ipa_uk": "/ɪˈvɪk.ʃən/",
+      "ipa_us": "/ɪˈvɪk.ʃən/",
+      "en_ex": "The widely publicized eviction of an elderly tenant ignited widespread demonstrations demanding stronger tenant protections.",
+      "zh_ex": "一名高齡租客遭強行驅逐引發廣泛關注，激起了要求強化租客權益保護的大規模示威。"
+    },
+    {
+      "word": "excoriate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "8.0",
+      "synonyms": [
+        "denounce",
+        "berate"
+      ],
+      "zh": "嚴厲指責；痛斥",
+      "ipa_uk": "/ɪkˈskɔː.ri.eɪt/",
+      "ipa_us": "/ɪkˈskɔːr.i.eɪt/",
+      "en_ex": "Opposition politicians fiercely excoriated the coalition's socio-economic track record during recent televised electoral debates.",
+      "zh_ex": "反對黨政客在近期的電視選舉辯論中，嚴厲痛斥執政聯盟的社會經濟施政表現記錄。"
+    },
+    {
+      "word": "crackdown",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "clampdown",
+        "suppression"
+      ],
+      "zh": "嚴厲取締；打擊措施",
+      "ipa_uk": "/ˈkræk.daʊn/",
+      "ipa_us": "/ˈkræk.daʊn/",
+      "en_ex": "Right-wing candidates focused their campaigns predominantly on implementing an aggressive cross-border immigration crackdown.",
+      "zh_ex": "右翼候選人的競選宣傳主要聚焦於推行針對跨國非法移民的強硬執法取締措施。"
+    },
+    {
+      "word": "a far cry from",
+      "type": "phrase",
+      "pos": "idiom",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "vastly different from",
+        "poles apart from"
+      ],
+      "zh": "與…大相逕庭；與…相去甚遠",
+      "ipa_uk": "/ə fɑː kraɪ frɒm/",
+      "ipa_us": "/ə fɑːr kraɪ frʌm/",
+      "en_ex": "The pleasant autumnal sunshine was a far cry from the torrential rainstorm that paralyzed street festivities on Thursday.",
+      "zh_ex": "舒適宜人的秋日陽光與週四那場癱瘓街頭慶祝活動的暴風雨相比，簡直大相逕庭。"
+    },
+    {
+      "word": "scramble",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "struggle",
+        "rush hurriedly"
+      ],
+      "zh": "倉促拼湊；爭分奪秒湊集",
+      "ipa_uk": "/ˈskræm.bəl/",
+      "ipa_us": "/ˈskræm.bəl/",
+      "en_ex": "Visiting youth bands had to scramble to raise additional accommodation funds after unexpected parade scheduling adjustments.",
+      "zh_ex": "在外訪遊行樂隊遭遇突如其來的巡遊改期後，不得不爭分奪秒籌集額外的住宿資金。"
+    },
+    {
+      "word": "hurdle",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "obstacle",
+        "impediment"
+      ],
+      "zh": "障礙；難關",
+      "ipa_uk": "/ˈhɜː.dəl/",
+      "ipa_us": "/ˈhɝː.dəl/",
+      "en_ex": "Deflating and safely transporting giant parade balloons overnight represented the biggest logistical hurdle for event coordinators.",
+      "zh_ex": "漏氣並連夜安全運送巨型遊行氣球，成為活動統籌人員面臨的最大物流障礙。"
+    },
+    {
+      "word": "felicitations",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "8.0",
+      "synonyms": [
+        "congratulations",
+        "commendations"
+      ],
+      "zh": "祝賀；慶賀",
+      "ipa_uk": "/fəˌlɪs.ɪˈteɪ.ʃənz/",
+      "ipa_us": "/fəˌlɪs.əˈteɪ.ʃənz/",
+      "en_ex": "The head of state extended his warmest felicitations to the nation's premier astronaut during an orbital linkup.",
+      "zh_ex": "國家元首在軌道天地連線通話中，向該國首位太空人致以最熱烈的祝賀。"
+    },
+    {
+      "word": "dynamics",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "patterns of change",
+        "interactive forces"
+      ],
+      "zh": "動態；互動態勢",
+      "ipa_uk": "/daɪˈnæm.ɪks/",
+      "ipa_us": "/daɪˈnæm.ɪks/",
+      "en_ex": "Spokespersons maintained that fluctuating electoral dynamics would not disrupt historical cross-strait socio-economic convergence.",
+      "zh_ex": "發言人堅稱，選舉帶來的政治動態變化絕不會破壞兩岸歷史性的社會與經濟融合趨勢。"
+    },
+    {
+      "word": "adherence to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "compliance with",
+        "devotion to"
+      ],
+      "zh": "堅持；恪守（原則）",
+      "ipa_uk": "/ədˈhɪə.rəns tuː/",
+      "ipa_us": "/ədˈhɪr.əns tuː/",
+      "en_ex": "Official diplomatic communiqués emphasized absolute adherence to established political consensus as the bedrock of cross-strait peace.",
+      "zh_ex": "官方外交公報強調，恪守既定政治共識是兩岸關係和平發展的基石所在。"
+    },
+    {
+      "word": "formulary",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "8.0",
+      "synonyms": [
+        "approved pharmacopoeia",
+        "prescription guide"
+      ],
+      "zh": "處方藥品名冊；藥典",
+      "ipa_uk": "/ˈfɔː.mjə.lə.ri/",
+      "ipa_us": "/ˈfɔːr.mjə.ler.i/",
+      "en_ex": "Health authorities introduced an expanded drug formulary to guarantee affordable chronic disease medications across community clinics.",
+      "zh_ex": "衛生主管部門推廣了擴充版藥品名冊，以確保社區診所能夠供應價格可負擔的慢性病藥物。"
+    },
+    {
+      "word": "slash",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "drastically reduce",
+        "cut down"
+      ],
+      "zh": "大幅削減；大幅降低",
+      "ipa_uk": "/slæʃ/",
+      "ipa_us": "/slæʃ/",
+      "en_ex": "Centralized procurement initiatives seek to slash high prescription costs for low-income citizens requiring continuous clinical therapy.",
+      "zh_ex": "集中採購措施旨在為需要持續臨床治療的低收入民眾大幅降低高昂的處方藥費。"
+    },
+    {
+      "word": "bulk procurement",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "volume purchasing",
+        "mass acquisition"
+      ],
+      "zh": "集中批量採購",
+      "ipa_uk": "/bʌlk prəˈkjʊə.mənt/",
+      "ipa_us": "/bʌlk proʊˈkjʊr.mənt/",
+      "en_ex": "By utilizing bulk procurement for specialized pharmaceuticals, public healthcare departments successfully negotiate substantial commercial discounts.",
+      "zh_ex": "透過對專項藥品推行集中批量採購，公營醫療部門成功爭取到了可觀的商業折扣。"
+    },
+    {
+      "word": "speaks for",
+      "type": "sentence",
+      "pos": "idiom",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "proves convincingly",
+        "testifies to"
+      ],
+      "zh": "充分證明；足以表明",
+      "ipa_uk": "/spiːks fɔːr/",
+      "ipa_us": "/spiːks fɔːr/",
+      "en_ex": "Hong Kong's swift accession to international pharmaceutical organizations speaks for the robust rigor of its technical evaluation system.",
+      "zh_ex": "香港迅速獲接納加入國際藥品規範組織，充分證明了其技術評審機制的嚴謹度與公信力。"
+    },
+    {
+      "word": "second",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "detach",
+        "temporarily transfer"
+      ],
+      "zh": "調派；借調（人員）",
+      "ipa_uk": "/sɪˈkɒnd/",
+      "ipa_us": "/sɪˈkɑːnd/",
+      "en_ex": "Experienced law enforcement officers are frequently seconded to international agencies to coordinate cross-border criminal intelligence operations.",
+      "zh_ex": "經驗豐富的執法警員經常被調派至國際組織，負責協調跨國刑事情報與打擊行動。"
+    },
+    {
+      "word": "match fixing",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 16,
+      "band": "7.0",
+      "synonyms": [
+        "game rigging",
+        "sports manipulation"
+      ],
+      "zh": "操縱比賽；踢假球",
+      "ipa_uk": "/ˈmætʃ ˌfɪk.sɪŋ/",
+      "ipa_us": "/ˈmætʃ ˌfɪk.sɪŋ/",
+      "en_ex": "Global police units collaborate closely to combat illegal gambling networks that orchestrate professional football match fixing.",
+      "zh_ex": "全球執法單位緊密合作，共同打擊幕後操縱職業足球比賽結果的非法賭博網絡。"
+    },
+    {
+      "word": "impersonate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "pose as",
+        "masquerade as"
+      ],
+      "zh": "假扮；冒充",
+      "ipa_uk": "/ɪmˈpɜː.sən.eɪt/",
+      "ipa_us": "/ɪmˈpɝː.sən.eɪt/",
+      "en_ex": "Investigators seized forged uniforms and fake credentials that cross-border syndicate members used to impersonate judicial personnel.",
+      "zh_ex": "調查人員查獲了跨國犯罪集團成員用來冒充司法人員的偽造制服與假證件。"
+    },
+    {
+      "word": "syndicate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "cartel",
+        "criminal ring"
+      ],
+      "zh": "犯罪集團；辛迪加",
+      "ipa_uk": "/ˈsɪn.dɪ.kət/",
+      "ipa_us": "/ˈsɪn.dɪ.kət/",
+      "en_ex": "Transnational fraud syndicates have diversified their operations by expanding into developing nations across Africa and South America.",
+      "zh_ex": "跨國電信詐騙集團透過向非洲及南美洲等多個發展中國家滲透擴張，使其犯罪據點多元化。"
+    },
+    {
+      "word": "come in handy",
+      "type": "sentence",
+      "pos": "idiom",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "prove useful",
+        "serve a purpose"
+      ],
+      "zh": "派上用場；派得著用場",
+      "ipa_uk": "/kʌm ɪn ˈhæn.di/",
+      "ipa_us": "/kʌm ɪn ˈhæn.di/",
+      "en_ex": "The seasoned detective's forensic expertise came in handy when local police initially overlooked critical counterfeit props.",
+      "zh_ex": "在當地警方起初疏忽遺漏關鍵偽造道具證物時，這名資深警探的法證專業知識及時派上了用場。"
+    }
+  ]
+}
