@@ -106,7 +106,7 @@ Create a daily task in Windows Task Scheduler that runs `run_daily.bat`. Recomme
 |---|---|---|
 | `RECENT_VIDEOS_TO_CHECK` | `7` | Number of recent episodes checked on each run |
 | `MAX_LOOKBACK_DAYS` | `8` | Only videos from within this many days are processed |
-| `GEMINI_MODELS` | three models | Tried in order; falls back to the next when one is busy or fails |
+| `GEMINI_MODELS` | `gemini-3.6-flash`, `gemini-3.5-flash-lite`, `gemini-3.8-flash` | Tried in order; falls back to the next when one is busy, out of quota or retired (the `gemini-2.5` models are retired and no longer work) |
 | `MAX_RETRIES_PER_MODEL` | `5` | Retries per model (waits of 10, 20, 40, 80 seconds) |
 | `AUTO_GIT_PUSH` | `True` | Whether to push to GitHub automatically |
 
@@ -116,6 +116,8 @@ Create a daily task in Windows Task Scheduler that runs `run_daily.bat`. Recomme
 |---|---|
 | Some days are missing | Look for "處理失敗" (failed) in `update_log.txt`, then run `run_daily.bat` again to fill in any day within the 7 most recent episodes. |
 | Gemini returns 503 / high demand | Peak-time congestion; the script retries and falls back to other models automatically. Running at off-peak times also helps. |
+| Gemini returns 429 RESOURCE_EXHAUSTED / exceeded your current quota | That model's API quota is used up; the script switches to the next model at once instead of retrying. If it happens often, enable billing (pay-as-you-go) for the API key's project in Google AI Studio to raise the limits. Note: a Google AI Plus / Pro subscription for the Gemini app does not include API quota; the two are billed separately. |
+| Gemini returns 404 NOT_FOUND / no longer available | Google has retired that model. Update `GEMINI_MODELS` at the top of `update_vocab.py` with the replacement named in the error message. |
 | Push fails | Make sure Git is signed in to GitHub; the next run will push automatically. |
 | Website not updated | GitHub Pages takes one to two minutes; force a refresh with Ctrl + F5. |
 
