@@ -106,7 +106,7 @@ setx GEMINI_API_KEY "你的金鑰"
 |---|---|---|
 | `RECENT_VIDEOS_TO_CHECK` | `7` | 每次檢查最近多少集 |
 | `MAX_LOOKBACK_DAYS` | `8` | 只處理多少天內的影片 |
-| `GEMINI_MODELS` | 三個模型 | 依次嘗試；前一個繁忙或失敗時改用下一個 |
+| `GEMINI_MODELS` | `gemini-3.6-flash`、`gemini-3.5-flash-lite`、`gemini-3.8-flash` | 依次嘗試；前一個繁忙、額度用盡或已停用時改用下一個（`gemini-2.5` 系列已停用，不可再用） |
 | `MAX_RETRIES_PER_MODEL` | `5` | 每個模型重試次數（等候 10、20、40、80 秒） |
 | `AUTO_GIT_PUSH` | `True` | 是否自動推送至 GitHub |
 
@@ -116,6 +116,8 @@ setx GEMINI_API_KEY "你的金鑰"
 |---|---|
 | 網頁缺少某幾日 | 查看 `update_log.txt` 的「處理失敗」訊息；再執行一次 `run_daily.bat` 即可補回最近 7 集內的日子。 |
 | Gemini 顯示 503／高需求 | 屬高峰期擠塞，程式會自動重試及轉用其他模型；亦可改於非繁忙時段執行。 |
+| Gemini 顯示 429 RESOURCE_EXHAUSTED／exceeded your current quota | 該模型的 API 額度已用盡，程式會即時改用下一個模型，不再重試。如經常出現，可在 Google AI Studio 為 API 金鑰所屬項目開啟帳單（按用量收費）以提高額度。注意：Gemini App 的 Google AI Plus／Pro 訂閱不包括 API 額度，兩者分開計算。 |
+| Gemini 顯示 404 NOT_FOUND／no longer available | 該模型已被 Google 停用。請按錯誤訊息建議的新模型名稱，更新 `update_vocab.py` 開頭的 `GEMINI_MODELS`。 |
 | 推送失敗 | 確認 Git 已登入 GitHub；下次執行時會自動補推。 |
 | 網頁未見更新 | GitHub Pages 需時一至兩分鐘；可強制重新整理（Ctrl + F5）。 |
 
