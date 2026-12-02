@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-01",
+  "video_id": "_xRu5t_RWL4",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "私營醫療機構遭駭客攻擊 eHealth網絡連線暫停 (Private Healthcare Institutions Targeted by Hackers as eHealth Connections Suspended)",
+    "政府推出十八項措施加強網絡安全 樹仁大學逾七百人資料外洩 (Government Unveils 18 Measures to Boost Cybersecurity Following Shue Yan University Data Breach)",
+    "蔡天鳳碎屍案法官開始向陪審團導引 指預謀謀殺共犯同罪 (Judge Begins Summing Up in Abby Choi Murder Trial, Emphasizing Joint Responsibility in Premeditated Plot)",
+    "黃仁勳赴美國國會接受質詢 國會調查國安風險與美中晶片管制 (Jensen Huang Faces US Congressional Scrutiny Over National Security Risks and AI Chip Controls)",
+    "金正恩搭乘專列抵達北京 展開對華首次國事訪問 (Kim Jong-un Arrives in Beijing via Private Train for First Official State Visit to China)",
+    "前法國總統薩科齊謀叛指控上訴失敗 仍將面臨刑罰 (Former French President Sarkozy Loses Appeal Against Criminal Conspiracy Conviction)",
+    "加沙穩定部隊首度部署 國際官員向川普簡報停火進展 (International Stabilization Force Deploys in Gaza as Senior Officials Brief Trump on Ceasefire)",
+    "無綫電視前海總部正式啟用 結合新科技活化經典影視IP (TVB Unveils Qianhai Headquarters to Revamp Classic Film and TV IP with Modern Tech)"
+  ],
+  "items": [
+    {
+      "word": "suspension",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "interruption",
+        "cessation"
+      ],
+      "zh": "暫停；中止",
+      "ipa_uk": "/səˈspen.ʃən/",
+      "ipa_us": "/səˈspen.ʃən/",
+      "en_ex": "The government ordered the temporary suspension of system connections to prevent further data leaks.",
+      "zh_ex": "政府下令暫時中斷系統連線，以防止進一步的數據外洩。"
+    },
+    {
+      "word": "unauthorized",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "unapproved",
+        "illicit"
+      ],
+      "zh": "未經授權的",
+      "ipa_uk": "/ʌnˈɔː.θə.raɪzd/",
+      "ipa_us": "/ʌnˈɑː.θɚ.aɪzd/",
+      "en_ex": "Unauthorized activity was detected on the medical app, prompting immediate security protocols.",
+      "zh_ex": "醫療應用程式上檢測到未經授權的活動，促使當局立即啟動安全協定。"
+    },
+    {
+      "word": "data breach",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "data leak",
+        "security breach"
+      ],
+      "zh": "資料外洩事件",
+      "ipa_uk": "/ˈdeɪ.tə briːtʃ/",
+      "ipa_us": "/ˈdeɪ.t̬ə briːtʃ/",
+      "en_ex": "The recent data breach affected hundreds of thousands of registered users across the region.",
+      "zh_ex": "最近的資料外洩事件影響了該地區數十萬名註冊用戶。"
+    },
+    {
+      "word": "consecutive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "successive",
+        "sequential"
+      ],
+      "zh": "連續的",
+      "ipa_uk": "/kənˈsek.jə.tɪv/",
+      "ipa_us": "/kənˈsek.jə.t̬ɪv/",
+      "en_ex": "Following consecutive security incidents, organizations must upgrade their network defense infrastructure.",
+      "zh_ex": "在接連發生安全事件後，機構必須升級其網路防禦基礎設施。"
+    },
+    {
+      "word": "proactively",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "preventatively",
+        "actively"
+      ],
+      "zh": "主動地；預防性地",
+      "ipa_uk": "/ˌprəʊˈæk.tɪv.li/",
+      "ipa_us": "/ˌproʊˈæk.tɪv.li/",
+      "en_ex": "Authorities should proactively assess potential security risks before launching new digital services.",
+      "zh_ex": "當局應在推出新數位服務前主動評估潛在的安全風險。"
+    },
+    {
+      "word": "compromise",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "undermine",
+        "endanger"
+      ],
+      "zh": "危及；損害（安全）",
+      "ipa_uk": "/ˈkɒm.prə.maɪz/",
+      "ipa_us": "/ˈkɑːm.prə.maɪz/",
+      "en_ex": "The hacker attack compromised sensitive personal details of hundreds of applicants.",
+      "zh_ex": "網路攻擊危及了數百名申請人的敏感個人資料。"
+    },
+    {
+      "word": "The world is facing the worst wave of cyber attacks in history.",
+      "type": "sentence",
+      "pos": "sentence",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "Global cyber threats are reaching unprecedented heights.",
+        "Cyberattacks are occurring at an unparalleled worldwide scale."
+      ],
+      "zh": "世界正面臨歷史上最嚴重的網絡攻擊浪潮。",
+      "ipa_uk": "/ðə wɜːld ɪz ˈfeɪsɪŋ ðə wɜːst weɪv ɒv ˈsaɪbər əˈtæks ɪn ˈhɪstəri./",
+      "ipa_us": "/ðə wɝːld ɪz ˈfeɪsɪŋ ðə wɝːst weɪv əv ˈsaɪbɚ əˈtæks ɪn ˈhɪstəri./",
+      "en_ex": "The official warned that the world is facing the worst wave of cyber attacks in history.",
+      "zh_ex": "官員警告稱，世界正面臨歷史上最嚴重的網絡攻擊浪潮。"
+    },
+    {
+      "word": "mandate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "require",
+        "enforce"
+      ],
+      "zh": "強制要求；命令",
+      "ipa_uk": "/mænˈdeɪt/",
+      "ipa_us": "/ˈmæn.deɪt/",
+      "en_ex": "The new policy will mandate regular cyber defense drills for all government IT contractors.",
+      "zh_ex": "新政策將強制要求所有政府資訊科技承包商定期進行網路防禦演練。"
+    },
+    {
+      "word": "dismemberment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "mutilation",
+        "severing"
+      ],
+      "zh": "肢解",
+      "ipa_uk": "/dɪsˈmem.bə.mənt/",
+      "ipa_us": "/dɪsˈmem.bɚ.mənt/",
+      "en_ex": "The high-profile dismemberment trial reached its final stage as the judge delivered final instructions.",
+      "zh_ex": "這宗備受矚目的肢解案審訊已進入最後階段，法官發表了最終的導引。"
+    },
+    {
+      "word": "sum up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "summarize",
+        "recapitulate"
+      ],
+      "zh": "（法官向陪審團）總結案情導引",
+      "ipa_uk": "/sʌm ʌp/",
+      "ipa_us": "/sʌm ʌp/",
+      "en_ex": "The judge began to sum up the complex legal evidence for the jury before deliberation.",
+      "zh_ex": "法官在陪審團退庭商議前，開始向他們總結複雜的法律證據。"
+    },
+    {
+      "word": "forensic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "investigative",
+        "scientific"
+      ],
+      "zh": "法醫的；鑑識的",
+      "ipa_uk": "/fəˈren.zɪk/",
+      "ipa_us": "/fəˈren.zɪk/",
+      "en_ex": "Forensic experts confirmed that the cause of death was severe trauma inflicted by a blunt instrument.",
+      "zh_ex": "法醫專家證實，死因是由鈍器造成的嚴重創傷。"
+    },
+    {
+      "word": "premeditated",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "preplanned",
+        "calculated"
+      ],
+      "zh": "預謀的",
+      "ipa_uk": "/ˌpriːˈmed.ɪ.teɪ.tɪd/",
+      "ipa_us": "/ˌpriːˈmed.ə.teɪ.t̬ɪd/",
+      "en_ex": "Prosecutors argued that the murder was a premeditated act planned by multiple individuals.",
+      "zh_ex": "檢方主張這宗謀殺案是由多人聯合策劃的預謀行為。"
+    }
+  ]
+}
