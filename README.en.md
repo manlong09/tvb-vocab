@@ -10,7 +10,7 @@ A daily vocabulary site built from TVB Pearl's *News at 7:30*. Each evening's bu
 
 ## Features
 
-- **Daily updates**: the English subtitles of the latest episode are fetched automatically, and Gemini selects around 50 words, phrases and short sentences.
+- **Daily updates**: the English subtitles of the latest episode are fetched automatically, and Gemini selects around 50 words and phrases (about 38 words and 12 phrases useful in daily life and for IELTS; full sentences are not included).
 - **Latest 7 days of news**: switch between dates, with each evening's top headlines in Chinese and English.
 - **Detailed entries**: each item includes part of speech, IELTS band, one of 20 IELTS topic categories, synonyms, a Traditional Chinese definition, UK and US IPA, and an English example sentence with Chinese translation.
 - **Learning progress**: mark items as "mastered" or "reviewing" and track your overall mastery rate; progress is stored in your browser.
@@ -70,7 +70,7 @@ The update script is kept on the local machine only, so that private settings su
 }
 ```
 
-- `type`: `word`, `phrase` or `sentence`
+- `type`: `word` or `phrase` (collocation, phrasal verb or idiom, up to 6 words). The `sentence` type in older data is still displayed.
 - `topic_id`: IELTS topic category 1–20 (education, environment, technology, health, work, cities & housing, transport & travel, media, culture & history, government & society, economy, crime & law, family, international relations, food, sport, animals & nature, energy, architecture & design, science & space)
 
 ## Local setup (for the maintainer)
@@ -108,6 +108,9 @@ Create a daily task in Windows Task Scheduler that runs `run_daily.bat`. Recomme
 | `MAX_LOOKBACK_DAYS` | `8` | Only videos from within this many days are processed |
 | `GEMINI_MODELS` | `gemini-3.6-flash`, `gemini-3.5-flash-lite`, `gemini-3.8-flash` | Tried in order; falls back to the next when one is busy, out of quota or retired (the `gemini-2.5` models are retired and no longer work) |
 | `MAX_RETRIES_PER_MODEL` | `5` | Retries per model (waits of 10, 20, 40, 80 seconds) |
+| `TARGET_ITEMS` | `50` | Target number of items per day |
+| `MAX_EXPRESSION_WORDS` | `6` | Maximum words in a phrase; anything longer is treated as a full sentence and dropped |
+| `MIN_ITEMS` | `47` | Below this, the model is asked to top up or the next model is tried; existing files below this are regenerated on the next run (replaced only if the new result has more items) |
 | `AUTO_GIT_PUSH` | `True` | Whether to push to GitHub automatically |
 
 ## Troubleshooting

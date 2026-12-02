@@ -3,14 +3,14 @@
   "video_id": "_lkpWPTAeQU",
   "duration": "約 20 分鐘",
   "headlines": [
-    "神舟二十三號返航與首位香港航天員 (Shenzhou 23 Return Capsule Lands Safely with HK's First Astronaut)",
-    "政府推18項措施加強網絡安全 (Government Unveils 18 Measures to Bolster Cybersecurity)",
-    "香港首度主辦國際刑警組織大會 (Hong Kong Hosts Interpol General Assembly for First Time)",
-    "朝鮮領導人金正恩即將訪華 (North Korean Leader Kim Jong Un Set to Visit China)",
-    "西班牙大選右翼人民黨勝選 (Spain's Center-Right People's Party Wins General Election)",
-    "杜特蒂就針對人道罪行指控表示不認罪 (Rodrigo Duterte Pleads Not Guilty at ICC)",
-    "蔡天鳳案結案陳詞展開 (Defense Begins Closing Arguments in Abby Choi Murder Case)",
-    "牛池灣奪命交通意外 (Taxi Driver Fatally Struck After Helping Injured Motorcyclist in Ngau Chi Wan)"
+    "神舟二十三號返回艙成功著陸 香港首位載人航天員黎家盈返抵地球 (Shenzhou 23 Return Capsule Lands Safely with Hong Kong's First Astronaut Lai Ka-ying)",
+    "政府因應數據外洩威脅推出 18 項網絡安全強化措施 (Government Introduces 18 Measures to Strengthen Cyber Security Amid Data Breaches)",
+    "國際刑警組織大會首於香港舉行 首度聚焦打擊跨國詐騙資金 (Hong Kong Hosts First Interpol General Assembly to Tackle Transnational Scam Proceeds)",
+    "金正恩將對中國進行首次國事訪問 (Kim Jong Un Set to Embark on First State Visit to China)",
+    "西班牙大選右翼人民黨勝出 預計與極右翼合組聯合政府 (Spain's People's Party Wins Election and Seeks Coalition with Far-Right Vox)",
+    "菲律賓前總統杜特爾特於國際刑事法院否認危害人類罪名 (Former Philippine President Duterte Pleads Not Guilty at International Criminal Court)",
+    "蔡天鳳碎屍案辯方結案陳詞 指控方缺乏直接謀殺證據 (Defense Gives Closing Arguments in Abby Choi Dismemberment Case)",
+    "牛池灣交通意外 的士司機下車協助受傷電單車手遭後車撞斃 (Taxi Driver Killed in Ngau Chi Wan After Stepping Out to Help Motorcyclist)"
   ],
   "items": [
     {
@@ -21,29 +21,13 @@
       "band": "7.5",
       "synonyms": [
         "maiden",
-        "first"
+        "first-ever"
       ],
-      "zh": "首屆的；首次的",
+      "zh": "首次的；首屆的",
       "ipa_uk": "/ɪˈnɔː.ɡjə.rəl/",
       "ipa_us": "/ɪˈnɑː.ɡjə.rəl/",
-      "en_ex": "Hong Kong's inaugural astronaut completed a series of scientific experiments during her six-month space mission.",
-      "zh_ex": "香港首位航天員在為期六個月的太空任務中完成了一系列科學實驗。"
-    },
-    {
-      "word": "triumphant",
-      "type": "word",
-      "pos": "adj.",
-      "topic_id": 10,
-      "band": "7.0",
-      "synonyms": [
-        "victorious",
-        "successful"
-      ],
-      "zh": "凱旋的；成功的",
-      "ipa_uk": "/traɪˈʌm.fənt/",
-      "ipa_us": "/traɪˈʌm.fənt/",
-      "en_ex": "The Chief Executive congratulated the astronauts on their triumphant return from the space station.",
-      "zh_ex": "行政長官祝賀航天員從空間站凱旋歸來。"
+      "en_ex": "Hong Kong's inaugural astronaut successfully completed a series of scientific experiments aboard the Chinese space station.",
+      "zh_ex": "香港首位載人航天員在中國空間站順利完成了多項科學實驗。"
     },
     {
       "word": "laud",
@@ -58,88 +42,72 @@
       "zh": "讚揚；稱讚",
       "ipa_uk": "/lɔːd/",
       "ipa_us": "/lɑːd/",
-      "en_ex": "Officials lauded the local research team for contributing to the development of space technologies.",
-      "zh_ex": "官員讚揚本地研究團隊為太空科技的發展做出貢獻。"
+      "en_ex": "The Chief Executive lauded the space team for contributing to the national efforts in building an aerospace power.",
+      "zh_ex": "行政長官讚揚航天團隊為國家建設航天強國作出積極貢獻。"
     },
     {
-      "word": "designated",
-      "type": "word",
-      "pos": "adj.",
-      "topic_id": 5,
-      "band": "6.5",
-      "synonyms": [
-        "assigned",
-        "specified"
-      ],
-      "zh": "指定的；委派的",
-      "ipa_uk": "/ˈdez.ɪɡ.neɪ.tɪd/",
-      "ipa_us": "/ˈdez.ɪɡ.neɪ.tɪd/",
-      "en_ex": "The crew entered the return capsule after completing all designated tasks aboard the space station.",
-      "zh_ex": "機組人員在完成空間站上的所有指定任務後進入了返回艙。"
-    },
-    {
-      "word": "blackout zone",
+      "word": "strive for",
       "type": "phrase",
       "pos": "phr.",
-      "topic_id": 20,
-      "band": "8.0",
+      "topic_id": 1,
+      "band": "7.0",
       "synonyms": [
-        "communication gap",
-        "re-entry blackout"
+        "pursue",
+        "aspire to"
       ],
-      "zh": "黑障區；通訊中斷區",
-      "ipa_uk": "/ˈblæk.aʊt zəʊn/",
-      "ipa_us": "/ˈblæk.aʊt zoʊn/",
-      "en_ex": "Ground control lost contact temporarily as the capsule entered the high-temperature re-entry blackout zone.",
-      "zh_ex": "當返回艙進入高溫重返黑障區時，地面控制中心暫時失去了聯繫。"
+      "zh": "努力爭取；奮力奮鬥",
+      "ipa_uk": "/straɪv fɔːr/",
+      "ipa_us": "/straɪv fɔːr/",
+      "en_ex": "Young people are encouraged to strive for excellence and stay grounded while pursuing their career dreams.",
+      "zh_ex": "當局鼓勵年輕人在追求職業夢想的同時，要腳踏實地並奮力追求卓越。"
     },
     {
-      "word": "emerge from",
-      "type": "phrase",
-      "pos": "phr.",
-      "topic_id": 20,
-      "band": "6.5",
-      "synonyms": [
-        "come out of",
-        "exit"
-      ],
-      "zh": "從…走出；出現",
-      "ipa_uk": "/ɪˈmɜːdʒ frəm/",
-      "ipa_us": "/ɪˈmɝːdʒ frəm/",
-      "en_ex": "All three astronauts emerged from the spacecraft smiling and reported being in good physical condition.",
-      "zh_ex": "三名航天員微笑著走出飛船，並表示身體狀況良好。"
-    },
-    {
-      "word": "endeavor",
-      "type": "word",
-      "pos": "n.",
-      "topic_id": 10,
-      "band": "7.5",
-      "synonyms": [
-        "undertaking",
-        "effort"
-      ],
-      "zh": "努力；事業",
-      "ipa_uk": "/ɪnˈdev.ər/",
-      "ipa_us": "/ɪnˈdev.ɚ/",
-      "en_ex": "The joint space exploration endeavor reflects deepening scientific cooperation between international partners.",
-      "zh_ex": "這項聯合太空探索事業反映了國際夥伴之間日益加深的科學合作。"
-    },
-    {
-      "word": "endurance",
+      "word": "re-entry",
       "type": "word",
       "pos": "n.",
       "topic_id": 20,
       "band": "7.0",
       "synonyms": [
-        "stamina",
-        "persistence"
+        "return",
+        "descent"
       ],
-      "zh": "耐力；持久力",
-      "ipa_uk": "/ɪnˈdjʊə.rəns/",
-      "ipa_us": "/ɪnˈdʊr.əns/",
-      "en_ex": "She set a new single-flight endurance record after spending over six months continuously in orbit.",
-      "zh_ex": "她在軌持續停留超過六個月，刷新了單次飛行時長紀錄。"
+      "zh": "（航天器）重返大氣層",
+      "ipa_uk": "/ˌriːˈen.tri/",
+      "ipa_us": "/ˌriːˈen.tri/",
+      "en_ex": "Ground communications were temporarily cut off as the space capsule plunged into the re-entry blackout zone.",
+      "zh_ex": "當太空艙墜入重返大氣層的黑障區時，地面通訊暫時中斷。"
+    },
+    {
+      "word": "charred",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "scorched",
+        "singed"
+      ],
+      "zh": "燒焦的；焦黑的",
+      "ipa_uk": "/tʃɑːd/",
+      "ipa_us": "/tʃɑːrd/",
+      "en_ex": "All three astronauts emerged safely from the charred return capsule into the cold morning air.",
+      "zh_ex": "三名航天員全部安全走出焦黑的返回艙，迎著清晨的寒風。"
+    },
+    {
+      "word": "endeavor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "undertaking",
+        "enterprise"
+      ],
+      "zh": "努力；事業；嘗試",
+      "ipa_uk": "/ɪnˈdev.ər/",
+      "ipa_us": "/ɪnˈdev.ɚ/",
+      "en_ex": "The foreign astronaut expressed his sincere gratitude for participating in this joint aerospace endeavor.",
+      "zh_ex": "該名外籍航天員對參與是次聯合航天事業表達了誠摯謝意。"
     },
     {
       "word": "unwavering",
@@ -149,29 +117,29 @@
       "band": "7.5",
       "synonyms": [
         "steadfast",
-        "unshakable"
+        "firm"
       ],
-      "zh": "堅定不移的",
+      "zh": "堅定不移的；不搖擺的",
       "ipa_uk": "/ʌnˈweɪ.vər.ɪŋ/",
       "ipa_us": "/ʌnˈweɪ.vɚ.ɪŋ/",
-      "en_ex": "The astronaut expressed her sincere gratitude to local residents for their unwavering support throughout her mission.",
-      "zh_ex": "航天員對本地居民在她執行任務期間給予的堅定支持表示衷心感謝。"
+      "en_ex": "She expressed profound gratitude to local residents for their unwavering support throughout her extended mission in space.",
+      "zh_ex": "她對市民在她漫長的太空任務期間所給予的堅定支持表示深切感謝。"
     },
     {
-      "word": "payload specialist",
-      "type": "phrase",
-      "pos": "phr.",
-      "topic_id": 20,
-      "band": "8.0",
+      "word": "immense",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
       "synonyms": [
-        "mission specialist",
-        "space researcher"
+        "enormous",
+        "tremendous"
       ],
-      "zh": "載荷專家",
-      "ipa_uk": "/ˈpeɪ.ləʊd ˈspeʃ.əl.ɪst/",
-      "ipa_us": "/ˈpeɪ.loʊd ˈspeʃ.əl.ɪst/",
-      "en_ex": "As a payload specialist, her primary role involved conducting advanced experiments in microgravity.",
-      "zh_ex": "作為一名載荷專家，她的主要職責包括在微重力環境下進行先進實驗。"
+      "zh": "巨大的；無邊的",
+      "ipa_uk": "/ɪˈmens/",
+      "ipa_us": "/ɪˈmens/",
+      "en_ex": "The successful return of the space crew brought immense excitement and pride to the entire city.",
+      "zh_ex": "航天員團隊的成功返回給整座城市帶來了巨大的興奮與自豪。"
     },
     {
       "word": "physiological",
@@ -183,27 +151,11 @@
         "biological",
         "bodily"
       ],
-      "zh": "生理學的",
+      "zh": "生理學的；生理上的",
       "ipa_uk": "/ˌfɪz.i.əˈlɒdʒ.ɪ.kəl/",
       "ipa_us": "/ˌfɪz.i.əˈlɑː.dʒɪ.kəl/",
-      "en_ex": "Researchers are monitoring the physiological changes experienced by humans during long-term spaceflights.",
-      "zh_ex": "研究人員正在監測人類在長期太空飛行中所經歷的生理變化。"
-    },
-    {
-      "word": "Sustainable development may rely on business sector participation to drive the space economy.",
-      "type": "sentence",
-      "pos": "sentence",
-      "topic_id": 18,
-      "band": "7.5",
-      "synonyms": [
-        "Long-term growth requires commercial sector engagement.",
-        "Private investment is vital for sustainable industry expansion."
-      ],
-      "zh": "可持續發展可能依賴商業部門的參與來推動太空經濟。",
-      "ipa_uk": "/səˈsteɪ.nə.bəl dɪˈvel.əp.mənt meɪ rɪˈlaɪ ɒn ˈbɪz.nɪs ˈsek.tər pɑːˌtɪs.ɪˈpeɪ.ʃən tə draɪv ðə speɪs iˈkɒn.ə.mi/",
-      "ipa_us": "/səˈsteɪ.nə.bəl dɪˈvel.əp.mənt meɪ rɪˈlaɪ ɑːn ˈbɪz.nɪs ˈsek.tɚ pɑːrˌtɪs.əˈpeɪ.ʃən tə draɪv ðə speɪs iˈkɑː.nə.mi/",
-      "en_ex": "Sustainable development may rely on business sector participation to drive the space economy.",
-      "zh_ex": "可持續發展可能依賴商業部門的參與來推動太空經濟。"
+      "en_ex": "Scientists conducted various human physiological experiments to examine the effects of long-term microgravity on health.",
+      "zh_ex": "科學家進行了多項人體生理實驗，以檢驗長期微重力對健康的影響。"
     },
     {
       "word": "data breach",
@@ -213,13 +165,13 @@
       "band": "7.0",
       "synonyms": [
         "data leak",
-        "security compromise"
+        "security failure"
       ],
-      "zh": "數據外洩；資料外洩",
+      "zh": "數據外洩",
       "ipa_uk": "/ˈdeɪ.tə briːtʃ/",
-      "ipa_us": "/ˈdeɪ.tə briːtʃ/",
-      "en_ex": "Several organizations reported recent data breaches caused by sophisticated cyberattacks targeting sensitive databases.",
-      "zh_ex": "多家機構報告稱，因針對敏感數據庫的複雜網絡攻擊導致了最近的數據外洩。"
+      "ipa_us": "/ˈdeɪ.t̬ə briːtʃ/",
+      "en_ex": "Several public institutions reported severe data breaches following a series of sophisticated cyber attacks last month.",
+      "zh_ex": "多個公共機構在上月遭受一連串複雜的網絡攻擊後，報告了嚴重的數據外洩事故。"
     },
     {
       "word": "bolster",
@@ -231,27 +183,27 @@
         "strengthen",
         "reinforce"
       ],
-      "zh": "加強；鞏固",
+      "zh": "強化；加強",
       "ipa_uk": "/ˈbəʊl.stər/",
       "ipa_us": "/ˈboʊl.stɚ/",
-      "en_ex": "The government announced a series of new measures to bolster cybersecurity across key departments.",
-      "zh_ex": "政府宣布了一系列新措施，以加強關鍵部門的網絡安全。"
+      "en_ex": "The administration announced multiple measures designed to bolster cyber security across government departments.",
+      "zh_ex": "政府公布了多項旨在強化政府部門網絡安全的措施。"
     },
     {
       "word": "mechanism",
       "type": "word",
       "pos": "n.",
-      "topic_id": 10,
+      "topic_id": 3,
       "band": "6.5",
       "synonyms": [
         "system",
         "procedure"
       ],
-      "zh": "機制；制度",
-      "ipa_uk": "/ˈmek.ə.nɪ me.zəm/",
-      "ipa_us": "/ˈmek.ə.nɪz.əm/",
-      "en_ex": "Authorities plan to establish a routine health checkup mechanism to identify network vulnerabilities early.",
-      "zh_ex": "當局計劃建立例行健康檢查機制，以便儘早識別網絡漏洞。"
+      "zh": "機制；架構",
+      "ipa_uk": "/ˈmek.ə.nɪ.zəm/",
+      "ipa_us": "/ˈmek.ə.nɪ.zəm/",
+      "en_ex": "Authorities aim to establish a digital health checkup mechanism to identify network vulnerabilities at an early stage.",
+      "zh_ex": "當局旨在建立數位健康檢查機制，以便在早期階段發現網絡漏洞。"
     },
     {
       "word": "preliminary",
@@ -266,40 +218,40 @@
       "zh": "初步的；準備階段的",
       "ipa_uk": "/prɪˈlɪm.ɪ.nər.i/",
       "ipa_us": "/prɪˈlɪm.ə.ner.i/",
-      "en_ex": "Officials reached a preliminary agreement with service providers to conduct system security scans.",
-      "zh_ex": "官員與服務提供商就進行系統安全掃描達成了初步協議。"
+      "en_ex": "The government reached a preliminary arrangement with security vendors to provide system scans for local organizations.",
+      "zh_ex": "政府已與安全供應商達成初步安排，為本地機構提供系統掃描。"
     },
     {
-      "word": "grasp",
+      "word": "swiftly",
       "type": "word",
-      "pos": "v.",
-      "topic_id": 1,
-      "band": "7.0",
+      "pos": "adv.",
+      "topic_id": 3,
+      "band": "6.5",
       "synonyms": [
-        "comprehend",
-        "understand"
+        "promptly",
+        "rapidly"
       ],
-      "zh": "理解；掌握",
-      "ipa_uk": "/ɡrɑːsp/",
-      "ipa_us": "/ɡræsp/",
-      "en_ex": "The cybersecurity guide aims to help small businesses swiftly grasp emerging technology risk trends.",
-      "zh_ex": "網絡安全指南旨在幫助小型企業迅速掌握新興的科技風險趨勢。"
+      "zh": "迅速地；敏捷地",
+      "ipa_uk": "/ˈswɪft.li/",
+      "ipa_us": "/ˈswɪft.li/",
+      "en_ex": "A quick guide was published to help small enterprises swiftly understand the newest cyber risk developments.",
+      "zh_ex": "當局出版了一份快速指南，以協助小型企業迅速掌握最新的網絡風險動向。"
     },
     {
       "word": "consecutive",
       "type": "word",
       "pos": "adj.",
-      "topic_id": 11,
-      "band": "6.5",
+      "topic_id": 10,
+      "band": "7.0",
       "synonyms": [
-        "sequential",
-        "successive"
+        "successive",
+        "continuous"
       ],
       "zh": "連續的；連貫的",
       "ipa_uk": "/kənˈsek.jə.tɪv/",
-      "ipa_us": "/kənˈsek.jə.tɪv/",
-      "en_ex": "The international assembly is taking place over four consecutive days at the exhibition center.",
-      "zh_ex": "該國際大會正在展覽中心連續舉行四天。"
+      "ipa_us": "/kənˈsek.jə.t̬ɪv/",
+      "en_ex": "The international law enforcement conference will take place over four consecutive days in the city.",
+      "zh_ex": "該國際執法會議將在該市連續舉行四天。"
     },
     {
       "word": "transnational",
@@ -308,30 +260,46 @@
       "topic_id": 14,
       "band": "7.5",
       "synonyms": [
-        "cross-border",
-        "multinational"
+        "multinational",
+        "cross-border"
       ],
       "zh": "跨國的",
-      "ipa_uk": "/trænzˈnæʃ.ən.əl/",
-      "ipa_us": "/trænsˈnæʃ.ən.əl/",
-      "en_ex": "Law enforcement agencies are joining forces to effectively combat complex transnational scam operations.",
-      "zh_ex": "執法機構正合力有效打擊複雜的跨國詐騙活動。"
+      "ipa_uk": "/ˌtrænzˈnæʃ.ən.əl/",
+      "ipa_us": "/ˌtrænzˈnæʃ.ən.əl/",
+      "en_ex": "Delegates discussed a new system designed to trace and recover criminal proceeds from transnational scams.",
+      "zh_ex": "代表們討論了一套旨在追蹤與收繳跨國詐騙犯罪所得的新系統。"
     },
     {
-      "word": "line of duty",
+      "word": "in line of duty",
       "type": "phrase",
       "pos": "phr.",
       "topic_id": 12,
       "band": "7.5",
       "synonyms": [
-        "official service",
-        "active duty"
+        "on active service",
+        "during official duties"
       ],
-      "zh": "執行公務；職務之便",
-      "ipa_uk": "/laɪn əv ˈdʒuː.ti/",
-      "ipa_us": "/laɪn əv ˈduː.t̬i/",
-      "en_ex": "Delegates observed a moment of silence to honor officers who lost their lives in the line of duty.",
-      "zh_ex": "代表們默哀片刻，向在執行公務中犧牲的警員致敬。"
+      "zh": "執行職務期間；因公（殉職）",
+      "ipa_uk": "/ɪn laɪn əv ˈdʒuː.ti/",
+      "ipa_us": "/ɪn laɪn əv ˈduː.t̬i/",
+      "en_ex": "Attendants observed a moment of silence to honor police officers who lost their lives in line of duty.",
+      "zh_ex": "出席人員默哀片刻，向因公殉職的警務人員致敬。"
+    },
+    {
+      "word": "stake",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "interest",
+        "involvement"
+      ],
+      "zh": "重大利益關係；股份；利害關係",
+      "ipa_uk": "/steɪk/",
+      "ipa_us": "/steɪk/",
+      "en_ex": "As a major global financial hub, the territory has a direct stake in combating international money laundering.",
+      "zh_ex": "作為主要全球金融中心，該地區在打擊國際洗黑錢方面具有直接的利害關係。"
     },
     {
       "word": "illicit",
@@ -343,43 +311,11 @@
         "illegal",
         "unlawful"
       ],
-      "zh": "非法的；違法的",
+      "zh": "不法的；違法的",
       "ipa_uk": "/ɪˈlɪs.ɪt/",
       "ipa_us": "/ɪˈlɪs.ɪt/",
-      "en_ex": "The new mechanism enables police to track and freeze illicit proceeds generated by organized syndicates.",
-      "zh_ex": "新機制使警方能夠追踪並凍結犯罪集團產生的非法收益。"
-    },
-    {
-      "word": "syndicate",
-      "type": "word",
-      "pos": "n.",
-      "topic_id": 12,
-      "band": "8.0",
-      "synonyms": [
-        "cartel",
-        "organization"
-      ],
-      "zh": "犯罪集團；企業聯合組織",
-      "ipa_uk": "/ˈsɪn.dɪ.kət/",
-      "ipa_us": "/ˈsɪn.də.kət/",
-      "en_ex": "International police forces collaborated to dismantle a major criminal syndicate operating across multiple continents.",
-      "zh_ex": "國際警方合作摧毀了一個橫跨多個大洲運作的重大犯罪集團。"
-    },
-    {
-      "word": "Hong Kong has a direct stake in tracing and recovering illicit proceeds.",
-      "type": "sentence",
-      "pos": "sentence",
-      "topic_id": 14,
-      "band": "7.5",
-      "synonyms": [
-        "Hong Kong is directly affected by financial crime prevention.",
-        "The city plays a vital role in curbing illegal capital flows."
-      ],
-      "zh": "香港在追查和收回非法收益方面擁有直接利害關係。",
-      "ipa_uk": "/hɒŋ kɒŋ hæz ə daɪˈrekt steɪk ɪn ˈtreɪ.sɪŋ ænd rɪˈkʌv.ər.ɪŋ ɪˈlɪs.ɪt prəʊ.siːdz/",
-      "ipa_us": "/hɑːŋ kɑːŋ hæz ə dəˈrekt steɪk ɪn ˈtreɪ.sɪŋ ænd rɪˈkʌv.ɚ.ɪŋ ɪˈlɪs.ɪt proʊ.siːdz/",
-      "en_ex": "Hong Kong has a direct stake in tracing and recovering illicit proceeds.",
-      "zh_ex": "香港在追查和收回非法收益方面擁有直接利害關係。"
+      "en_ex": "Law enforcement agencies cooperate to intercept the illicit profits generated by global crime syndicates.",
+      "zh_ex": "執法機構互相合作，截獲全球犯罪集團產生的不法利潤。"
     },
     {
       "word": "transcend",
@@ -388,14 +324,14 @@
       "topic_id": 14,
       "band": "8.0",
       "synonyms": [
-        "exceed",
-        "surpass"
+        "surpass",
+        "exceed"
       ],
       "zh": "超越；凌駕於",
       "ipa_uk": "/trænˈsend/",
       "ipa_us": "/trænˈsend/",
-      "en_ex": "Global law enforcement cooperation must transcend political differences to maintain global stability.",
-      "zh_ex": "全球執法合作必須超越政治分歧，以維護全球穩定。"
+      "en_ex": "Officials emphasized that police cooperation must transcend political differences to maintain global security.",
+      "zh_ex": "官員強調，警務合作必須超越政治分歧，以維持全球安全。"
     },
     {
       "word": "neutrality",
@@ -405,93 +341,125 @@
       "band": "7.5",
       "synonyms": [
         "impartiality",
-        "objectivity"
+        "non-alignment"
       ],
-      "zh": "中立；不偏不倚",
-      "ipa_uk": "/njuːˈtræl.ə.ti/",
+      "zh": "中立；中立立場",
+      "ipa_uk": "/nʒuːˈtræl.ə.ti/",
       "ipa_us": "/nuːˈtræl.ə.t̬i/",
-      "en_ex": "Maintaining strict political neutrality allows the police organization to foster international trust and cooperation.",
-      "zh_ex": "保持嚴格的政治中立使警方組織能夠促進國際信任與合作。"
+      "en_ex": "Maintaining political neutrality allows the international law enforcement body to foster operational cooperation among members.",
+      "zh_ex": "保持政治中立使該國際執法機構能夠促進成員國之間的行動合作。"
     },
     {
-      "word": "capacity building",
-      "type": "phrase",
-      "pos": "phr.",
-      "topic_id": 14,
-      "band": "8.0",
+      "word": "evade",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
       "synonyms": [
-        "capability enhancement",
-        "skill development"
+        "elude",
+        "dodge"
       ],
-      "zh": "能力建設",
-      "ipa_uk": "/kəˈpæs.ə.ti ˈbɪl.dɪŋ/",
-      "ipa_us": "/kəˈpæs.ə.t̬i ˈbɪl.dɪŋ/",
-      "en_ex": "Member nations agreed to share policing technology and invest in capacity building for developing regions.",
-      "zh_ex": "成員國同意共享警務技術，並為發展中地區的能力建設進行投資。"
-    },
-    {
-      "word": "There can be no lasting peace or development without security and stability.",
-      "type": "sentence",
-      "pos": "sentence",
-      "topic_id": 10,
-      "band": "7.5",
-      "synonyms": [
-        "Security is essential for sustainable peace and growth.",
-        "Without stability, sustainable economic progress cannot exist."
-      ],
-      "zh": "沒有安全與穩定，就不可有持久的和平或發展。",
-      "ipa_uk": "/ðeə kæn biː nəʊ ˈlɑː.stɪŋ piːs ɔː dɪˈvel.əp.mənt wɪˈðaʊt sɪˈkjʊə.rə.ti ænd stəˈbɪl.ə.ti/",
-      "ipa_us": "/ðer kæn bi noʊ ˈlæs.tɪŋ piːs ɚ dɪˈvel.əp.mənt wɪˈðaʊt sɪˈkjʊr.ə.t̬i ænd stəˈbɪl.ə.t̬i/",
-      "en_ex": "There can be no lasting peace or development without security and stability.",
-      "zh_ex": "沒有安全與穩定，就不可能有持久的和平或發展。"
+      "zh": "逃避；規避（法律、追捕）",
+      "ipa_uk": "/ɪˈveɪd/",
+      "ipa_us": "/ɪˈveɪd/",
+      "en_ex": "Criminal syndicates often exploit legal loopholes across different jurisdictions to evade justice.",
+      "zh_ex": "犯罪集團經常利用不同司法管轄區之間的法律漏洞來逃避法網。"
     },
     {
       "word": "embark on",
+      "type": "phrase",
+      "pos": "phr. v.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "undertake",
+        "commence"
+      ],
+      "zh": "著手進行；開始（旅程或事業）",
+      "ipa_uk": "/ɪmˈbɑːk ɒn/",
+      "ipa_us": "/ɪmˈbɑːrk ɑːn/",
+      "en_ex": "The leader is expected to embark on his first diplomatic state visit after over a decade in power.",
+      "zh_ex": "預計該領導人將在掌權十多年後展開其首次外交國事訪問。"
+    },
+    {
+      "word": "disclose",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "reveal",
+        "divulge"
+      ],
+      "zh": "透露；公開",
+      "ipa_uk": "/dɪˈskləʊz/",
+      "ipa_us": "/dɪˈskloʊz/",
+      "en_ex": "Foreign ministry officials refused to disclose the exact timeline and bilateral agenda of the summit.",
+      "zh_ex": "外交部官員拒絕透露峰會的具體時間表和雙邊議程。"
+    },
+    {
+      "word": "in the vicinity of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "near",
+        "in the area of"
+      ],
+      "zh": "在……附近；在……鄰近地區",
+      "ipa_uk": "/ɪn ðə vɪˈsɪn.ə.ti əv/",
+      "ipa_us": "/ɪn ðə vəˈsɪn.ə.t̬i əv/",
+      "en_ex": "Hotels in the vicinity of the border bridge temporarily suspended room reservations due to high security.",
+      "zh_ex": "邊境大橋附近的酒店因高度安全防範措施而暫停房間預訂。"
+    },
+    {
+      "word": "halt",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "suspend",
+        "cease"
+      ],
+      "zh": "使停止；暫停",
+      "ipa_uk": "/hɔːlt/",
+      "ipa_us": "/hɑːlt/",
+      "en_ex": "Local authorities issued an emergency order to halt public traffic near the railway station.",
+      "zh_ex": "地方當局發布緊急命令，暫停火車站附近的大眾交通。"
+    },
+    {
+      "word": "parallel",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "resemble",
+        "mirror"
+      ],
+      "zh": "與……相似；與……平行",
+      "ipa_uk": "/ˈpær.ə.lel/",
+      "ipa_us": "/ˈper.ə.lel/",
+      "en_ex": "The security protocols implemented this week closely parallel those used during the leader's previous visit.",
+      "zh_ex": "本周實施的安全協議與該領導人上次訪問期間採用的協議非常相似。"
+    },
+    {
+      "word": "in light of",
       "type": "phrase",
       "pos": "phr.",
       "topic_id": 14,
       "band": "7.0",
       "synonyms": [
-        "commence",
-        "start"
+        "considering",
+        "in view of"
       ],
-      "zh": "開始；著手進行",
-      "ipa_uk": "/ɪmˈbɑːk ɒn/",
-      "ipa_us": "/ɪmˈbɑːrk ɑːn/",
-      "en_ex": "The state leader is expected to embark on an official visit to strengthen diplomatic ties.",
-      "zh_ex": "預計該國家領導人將展開正式訪問以加強外交關係。"
-    },
-    {
-      "word": "vicinity",
-      "type": "word",
-      "pos": "n.",
-      "topic_id": 6,
-      "band": "7.5",
-      "synonyms": [
-        "neighborhood",
-        "surroundings"
-      ],
-      "zh": "鄰近地區；附近",
-      "ipa_uk": "/vɪˈsɪn.ə.ti/",
-      "ipa_us": "/vɪˈsɪn.ə.t̬i/",
-      "en_ex": "Hotels in the vicinity of the border bridge temporarily halted bookings due to heightened security measures.",
-      "zh_ex": "由於安保措施升級，邊境大橋附近的酒店暫時停止了預訂。"
-    },
-    {
-      "word": "trilateral",
-      "type": "word",
-      "pos": "adj.",
-      "topic_id": 14,
-      "band": "7.5",
-      "synonyms": [
-        "three-party",
-        "tripartite"
-      ],
-      "zh": "三邊的；三國的",
-      "ipa_uk": "/traɪˈlæt.ər.əl/",
-      "ipa_us": "/traɪˈlæt̬.ɚ.əl/",
-      "en_ex": "Regional stability was discussed thoroughly during the historic trilateral summit involving the three heads of state.",
-      "zh_ex": "在包含三位國家元首的歷史性三邊峰會期間，區域穩定得到了深入討論。"
+      "zh": "鑑於；考慮到",
+      "ipa_uk": "/ɪn laɪt əv/",
+      "ipa_us": "/ɪn laɪt əv/",
+      "en_ex": "Both nations agreed to exchange strategic views in light of recent geopolitical shifts in the region.",
+      "zh_ex": "鑑於該地區最近的地緣政治變化，兩國同意交換戰略意見。"
     },
     {
       "word": "foster",
@@ -506,8 +474,8 @@
       "zh": "促進；培養",
       "ipa_uk": "/ˈfɒs.tər/",
       "ipa_us": "/ˈfɑː.stɚ/",
-      "en_ex": "Diplomatic engagement is expected to foster long-term peace and stability on the peninsula.",
-      "zh_ex": "外交接觸預計將促進半島的長期和平與穩定。"
+      "en_ex": "The government expressed hopes that diplomatic engagements would foster long-term stability on the peninsula.",
+      "zh_ex": "政府希望外交接觸能夠促進半島的長期穩定。"
     },
     {
       "word": "coalition",
@@ -519,27 +487,11 @@
         "alliance",
         "union"
       ],
-      "zh": "執政聯盟；同盟",
+      "zh": "聯合政府；結盟",
       "ipa_uk": "/ˌkəʊ.əˈlɪʃ.ən/",
       "ipa_us": "/ˌkoʊ.əˈlɪʃ.ən/",
-      "en_ex": "The winning party is negotiating to form a majority coalition with allied political groups.",
-      "zh_ex": "獲勝政黨正在進行談判，以與盟友政治團體組成多數派執政聯盟。"
-    },
-    {
-      "word": "dictator",
-      "type": "word",
-      "pos": "n.",
-      "topic_id": 10,
-      "band": "7.5",
-      "synonyms": [
-        "autocrat",
-        "tyrant"
-      ],
-      "zh": "獨裁者",
-      "ipa_uk": "/dɪkˈteɪ.tər/",
-      "ipa_us": "/ˈdɪk.teɪ.t̬ɚ/",
-      "en_ex": "The election victory brought far-right figures into government for the first time since the era of the former dictator.",
-      "zh_ex": "選舉勝利使極右翼人物自前獨裁者時代以來首次進入政府。"
+      "en_ex": "The winning party is expected to negotiate with right-wing allies to form a majority governing coalition.",
+      "zh_ex": "獲勝的政黨預計將與右翼盟友進行談判，以組建過半數的聯合政府。"
     },
     {
       "word": "turnout",
@@ -549,13 +501,13 @@
       "band": "7.0",
       "synonyms": [
         "participation rate",
-        "attendance"
+        "voter attendance"
       ],
       "zh": "投票率；出席人數",
       "ipa_uk": "/ˈtɜːn.aʊt/",
       "ipa_us": "/ˈtɝːn.aʊt/",
-      "en_ex": "Voter turnout reached a historical high as citizens rushed to polling stations across the country.",
-      "zh_ex": "隨著公民湧向全國各地的投票站，選民投票率創下了歷史新高。"
+      "en_ex": "Election officials recorded a remarkably high voter turnout during the weekend national parliamentary polls.",
+      "zh_ex": "選舉官員記錄到週末全國議會選舉的選民投票率非常高。"
     },
     {
       "word": "tenure",
@@ -567,27 +519,27 @@
         "term of office",
         "incumbency"
       ],
-      "zh": "任期；占有期",
+      "zh": "任期；在職期間",
       "ipa_uk": "/ˈten.jər/",
       "ipa_us": "/ˈten.jɚ/",
-      "en_ex": "His tenure as prime minister was overshadowed by economic challenges and political scandals.",
-      "zh_ex": "他擔任總理的任期因經濟挑戰和政治醜聞而蒙上陰影。"
+      "en_ex": "The prime minister's tenure was severely challenged by economic woes and parliamentary gridlock.",
+      "zh_ex": "總理的任期受到了經濟困境和議會僵局的嚴重挑戰。"
     },
     {
-      "word": "enclave",
+      "word": "outage",
       "type": "word",
       "pos": "n.",
-      "topic_id": 6,
-      "band": "8.0",
+      "topic_id": 18,
+      "band": "7.0",
       "synonyms": [
-        "exclave",
-        "isolated territory"
+        "blackout",
+        "breakdown"
       ],
-      "zh": "飛地；包圍地",
-      "ipa_uk": "/ˈen.kleɪv/",
-      "ipa_us": "/ˈen.kleɪv/",
-      "en_ex": "Border controls were tightened following a sudden surge in migrant arrivals in the coastal enclave.",
-      "zh_ex": "沿海飛地移民人數突然激增後，邊境管制隨之加強。"
+      "zh": "電力或服務中斷；停電",
+      "ipa_uk": "/ˈaʊ.tɪdʒ/",
+      "ipa_us": "/ˈaʊ.t̬ɪdʒ/",
+      "en_ex": "The government faced public backlash following a nationwide power outage that disrupted transportation.",
+      "zh_ex": "在一次擾亂交通的全國性大停電後，政府面臨公眾的強烈反彈。"
     },
     {
       "word": "trigger",
@@ -596,14 +548,30 @@
       "topic_id": 10,
       "band": "6.5",
       "synonyms": [
-        "spark",
+        "prompt",
         "activate"
       ],
-      "zh": "觸發；引起",
+      "zh": "引發；觸發",
       "ipa_uk": "/ˈtrɪɡ.ər/",
       "ipa_us": "/ˈtrɪɡ.ɚ/",
-      "en_ex": "Failure to form a stable government within two months will automatically trigger fresh parliamentary elections.",
-      "zh_ex": "如果無法在兩個月內組成穩定政府，將自動觸發新的議會選舉。"
+      "en_ex": "If the leader fails to win parliamentary confidence within two months, fresh general elections will be triggered.",
+      "zh_ex": "若該領導人無法在兩個月內贏得議會信任，將自動觸發新的大選。"
+    },
+    {
+      "word": "plead not guilty",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "deny charges",
+        "claim innocence"
+      ],
+      "zh": "否認控罪；答辯無罪",
+      "ipa_uk": "/pliːd nɒt ˈɡɪl.ti/",
+      "ipa_us": "/pliːd nɑːt ˈɡɪl.ti/",
+      "en_ex": "The former president pleaded not guilty to international charges related to his administration's anti-drug operations.",
+      "zh_ex": "前總統對與其政府反毒品行動相關的國際控罪答辯無罪。"
     },
     {
       "word": "crimes against humanity",
@@ -618,8 +586,8 @@
       "zh": "危害人類罪",
       "ipa_uk": "/kraɪmz əˈɡenst hjuːˈmæn.ə.ti/",
       "ipa_us": "/kraɪmz əˈɡenst hjuːˈmæn.ə.t̬i/",
-      "en_ex": "The former leader was formally charged with crimes against humanity regarding his role in anti-drug crackdowns.",
-      "zh_ex": "這位前領導人因在打擊毒品行動中的角色而被正式指控犯有危害人類罪。"
+      "en_ex": "International prosecutors indicted several political figures for alleged crimes against humanity during the conflict.",
+      "zh_ex": "國際檢察官指控多名政治人物在衝突期間涉嫌犯下危害人類罪。"
     },
     {
       "word": "crackdown",
@@ -631,27 +599,11 @@
         "suppression",
         "clampdown"
       ],
-      "zh": "鎮壓；嚴厲打擊",
+      "zh": "嚴厲打擊；鎮壓",
       "ipa_uk": "/ˈkræk.daʊn/",
       "ipa_us": "/ˈkræk.daʊn/",
-      "en_ex": "Human rights organizations protested outside the court during the trial concerning the lethal police crackdown.",
-      "zh_ex": "在針對致命警察鎮壓行動的審判期間，人權組織在法庭外提出抗議。"
-    },
-    {
-      "word": "prosecute",
-      "type": "word",
-      "pos": "v.",
-      "topic_id": 12,
-      "band": "7.0",
-      "synonyms": [
-        "indict",
-        "try"
-      ],
-      "zh": "起訴；檢控",
-      "ipa_uk": "/ˈprɒs.ɪ.kjuːt/",
-      "ipa_us": "/ˈprɑː.sə.kjuːt/",
-      "en_ex": "Defense lawyers argued that the alleged offenses fell outside local jurisdiction and should not be prosecuted.",
-      "zh_ex": "辯方律師指控犯罪行為超出本地管轄範圍，不應予以起訴。"
+      "en_ex": "Human rights groups heavily criticized the government's violent crackdown on political dissidents.",
+      "zh_ex": "人權組織強烈批評政府對政治異見人士的暴力鎮壓。"
     },
     {
       "word": "frail",
@@ -661,13 +613,13 @@
       "band": "7.5",
       "synonyms": [
         "feeble",
-        "delicate"
+        "weak"
       ],
-      "zh": "虛弱的；脆弱的",
+      "zh": "虛弱的；身體孱弱的",
       "ipa_uk": "/freɪl/",
       "ipa_us": "/freɪl/",
-      "en_ex": "His attorneys claimed that his frail health rendered him unable to stand trial effectively.",
-      "zh_ex": "他的代表律師聲稱，他虛弱的健康狀況使其無法有效受審。"
+      "en_ex": "Defense lawyers claimed that the defendant's frail health rendered him unfit to stand trial in person.",
+      "zh_ex": "辯方律師聲稱被告虛弱的健康狀況使其不適合親自出庭受審。"
     },
     {
       "word": "dismemberment",
@@ -677,13 +629,29 @@
       "band": "8.0",
       "synonyms": [
         "mutilation",
-        "anatomization"
+        "anatomical cutting"
       ],
-      "zh": "肢解；分屍",
+      "zh": "肢解",
       "ipa_uk": "/dɪsˈmem.bə.mənt/",
       "ipa_us": "/dɪsˈmem.bɚ.mənt/",
-      "en_ex": "Closing arguments concluded today in the high-profile murder and dismemberment case.",
-      "zh_ex": "這宗備受關注的謀殺及肢解案今日結束了結案陳詞。"
+      "en_ex": "Forensic investigators presented crucial biological evidence during the high-profile dismemberment murder trial.",
+      "zh_ex": "法證調查員在這宗備受關注的肢解謀殺案審訊中提交了關鍵的生物證據。"
+    },
+    {
+      "word": "closing argument",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "summing up",
+        "final plea"
+      ],
+      "zh": "結案陳詞",
+      "ipa_uk": "/ˈkləʊ.zɪŋ ˈɑːɡ.jə.mənt/",
+      "ipa_us": "/ˈkloʊ.zɪŋ ˈɑːrɡ.jə.mənt/",
+      "en_ex": "Defense attorneys delivered their closing argument, contending that the prosecution lacked direct evidence of intent.",
+      "zh_ex": "辯方律師發表結案陳詞，主張控方缺乏證明動機的直接證據。"
     },
     {
       "word": "premeditated",
@@ -693,13 +661,61 @@
       "band": "8.0",
       "synonyms": [
         "calculated",
-        "preplanned"
+        "planned"
       ],
-      "zh": "預謀的；有計劃的",
+      "zh": "預謀的；預先計劃的",
       "ipa_uk": "/ˌpriːˈmed.ɪ.teɪ.tɪd/",
       "ipa_us": "/ˌpriːˈmed.ə.teɪ.t̬ɪd/",
-      "en_ex": "The legal council questioned whether the violent assault was a premeditated act or a sudden impulse.",
-      "zh_ex": "辯方律師質疑該暴力襲擊是有預謀的行為還是突發衝動。"
+      "en_ex": "The jury must determine whether the fatal assault was a premeditated act or a sudden impulse.",
+      "zh_ex": "陪審團必須判定該宗致命襲擊是預謀行為還是突發衝動。"
+    },
+    {
+      "word": "forensic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "scientific legal",
+        "investigative"
+      ],
+      "zh": "法醫的；法證的",
+      "ipa_uk": "/fəˈren.zɪk/",
+      "ipa_us": "/fəˈren.zɪk/",
+      "en_ex": "Detailed forensic analysis confirmed that the victim's head injuries were consistent with impact against a heavy object.",
+      "zh_ex": "詳細的法證分析證實受害者的頭部傷痕與受到重物撞擊相符。"
+    },
+    {
+      "word": "power of attorney",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "legal authorization",
+        "proxy mandate"
+      ],
+      "zh": "授權書；委託書",
+      "ipa_uk": "/ˌpaʊər əv əˈtɜː.ni/",
+      "ipa_us": "/ˌpaʊɚ əv əˈtɝː.ni/",
+      "en_ex": "The defense argued that the property owner had full legal authority to revoke the power of attorney at any time.",
+      "zh_ex": "辯方主張物業業主擁有随時撤銷授權書的完整合法權利。"
+    },
+    {
+      "word": "untenable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "indefensible",
+        "unjustifiable"
+      ],
+      "zh": "站不住腳的；難以維持的",
+      "ipa_uk": "/ʌnˈten.ə.bəl/",
+      "ipa_us": "/ʌnˈten.ə.bəl/",
+      "en_ex": "Counsel asserted that the prosecution's theory regarding financial motive was completely untenable based on facts.",
+      "zh_ex": "律師斷言，控方關於經濟動機的推論根據事實完全站不住腳。"
     },
     {
       "word": "circumstantial",
@@ -711,43 +727,11 @@
         "indirect",
         "inconclusive"
       ],
-      "zh": "間接的；依據情況的",
+      "zh": "間接的；依情況而定的（證據）",
       "ipa_uk": "/ˌsɜː.kəmˈstæn.ʃəl/",
       "ipa_us": "/ˌsɝː.kəmˈstæn.ʃəl/",
-      "en_ex": "The lawyer stressed that all evidence presented by the prosecution was purely circumstantial.",
-      "zh_ex": "律師強調檢方提出的所有證據純屬間接證據。"
-    },
-    {
-      "word": "The defense argued that all evidence presented in court was purely circumstantial.",
-      "type": "sentence",
-      "pos": "sentence",
-      "topic_id": 12,
-      "band": "8.0",
-      "synonyms": [
-        "Counsel maintained that the prosecution lacked direct physical proof.",
-        "The attorney claimed the charge was based solely on indirect findings."
-      ],
-      "zh": "辯方主張法庭上呈交的所有證據純屬間接證據。",
-      "ipa_uk": "/ðə dɪˈfens ˈɑːɡ.juːd ðæt ɔːl ˈev.ɪ.dəns prɪˈzen.tɪd ɪn kɔːt wɒz ˈpjʊə.li ˌsɜː.kəmˈstæn.ʃəl/",
-      "ipa_us": "/ðə dɪˈfens ˈɑːrɡ.juːd ðæt ɔːl ˈev.ə.dəns prɪˈzen.t̬ɪd ɪn kɔːrt wɑːz ˈpjʊr.li ˌsɝː.kəmˈstæn.ʃəl/",
-      "en_ex": "The defense argued that all evidence presented in court was purely circumstantial.",
-      "zh_ex": "辯方主張法庭上呈交的所有證據純屬間接證據。"
-    },
-    {
-      "word": "untenable",
-      "type": "word",
-      "pos": "adj.",
-      "topic_id": 10,
-      "band": "8.0",
-      "synonyms": [
-        "indefensible",
-        "unjustifiable"
-      ],
-      "zh": "站不住腳的；難以維持的",
-      "ipa_uk": "/ʌnˈten.ə.bəl/",
-      "ipa_us": "/ʌnˈten.ə.bəl/",
-      "en_ex": "The defense argued that the motive suggested by the prosecution was logical untenable based on financial records.",
-      "zh_ex": "辯方主張，根據財務記錄，檢方提出的動機在邏輯上是站不住腳的。"
+      "en_ex": "The lawyer stressed that all murder charges were based solely on circumstantial evidence.",
+      "zh_ex": "律師強調，所有的謀殺指控僅僅基於間接證據。"
     },
     {
       "word": "collision",
@@ -759,59 +743,75 @@
         "crash",
         "impact"
       ],
-      "zh": "碰撞；相撞",
+      "zh": "碰撞；相撞事故",
       "ipa_uk": "/kəˈlɪʒ.ən/",
       "ipa_us": "/kəˈlɪʒ.ən/",
-      "en_ex": "A fatal collision between a taxi and a motorcycle occurred during the early morning hours on the highway.",
-      "zh_ex": "凌晨時分，公路上一輛出租車與一輛摩托車發生致命相撞。"
+      "en_ex": "A multi-vehicle traffic collision occurred early in the morning, leaving several drivers injured.",
+      "zh_ex": "清晨發生了一宗多車相撞的交通意外，造成多名司機受傷。"
     },
     {
       "word": "succumb to",
       "type": "phrase",
-      "pos": "phr.",
+      "pos": "phr. v.",
       "topic_id": 4,
       "band": "7.5",
       "synonyms": [
-        "die from",
-        "yield to"
+        "yield to",
+        "die from"
       ],
-      "zh": "屈服於；死於",
+      "zh": "屈服於；死於（傷病）",
       "ipa_uk": "/səˈkʌm tuː/",
       "ipa_us": "/səˈkʌm tuː/",
-      "en_ex": "Despite receiving emergency treatment at the hospital, the injured driver eventually succumbed to his severe injuries.",
-      "zh_ex": "儘管在醫院接受了急救處理，受傷司機最終仍因傷勢過重不治身亡。"
+      "en_ex": "Despite emergency medical efforts at the hospital, the severely injured victim succumbed to his wounds.",
+      "zh_ex": "儘管醫院進行了緊急救治，傷勢嚴重的受害者最終仍不治身亡。"
+    },
+    {
+      "word": "dangerous driving",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "reckless driving",
+        "careless driving"
+      ],
+      "zh": "危險駕駛",
+      "ipa_uk": "/ˈdeɪn.dʒər.əs ˈdraɪ.vɪŋ/",
+      "ipa_us": "/ˈdeɪn.dʒɚ.əs ˈdraɪ.vɪŋ/",
+      "en_ex": "The trailing motorist was arrested at the scene on suspicion of dangerous driving causing death.",
+      "zh_ex": "後方車輛司機因涉嫌危險駕駛導致他人死亡而在現場被捕。"
     },
     {
       "word": "precaution",
       "type": "word",
       "pos": "n.",
       "topic_id": 7,
-      "band": "6.5",
+      "band": "7.0",
       "synonyms": [
         "safeguard",
         "preventative measure"
       ],
-      "zh": "預防措施；警惕",
+      "zh": "預防措施；防備",
       "ipa_uk": "/prɪˈkɔː.ʃən/",
       "ipa_us": "/prɪˈkɑː.ʃən/",
-      "en_ex": "Traffic experts reminded drivers to take adequate warning precautions before exiting their vehicles on busy roads.",
-      "zh_ex": "交通專家提醒司機在繁忙道路上下車前應採取足夠的警告預防措施。"
+      "en_ex": "Drivers involved in highway breakdowns must take adequate warning precautions to prevent secondary accidents.",
+      "zh_ex": "涉及公路故障的司機必須採取足夠的警告預防措施，以防止二次事故。"
     },
     {
-      "word": "Drivers must take adequate warning precautions after an accident occurs.",
-      "type": "sentence",
-      "pos": "sentence",
+      "word": "hazard lights",
+      "type": "phrase",
+      "pos": "phr.",
       "topic_id": 7,
       "band": "6.5",
       "synonyms": [
-        "Motorists should display warning signs immediately following a crash.",
-        "Safety measures ought to be taken right after a road collision."
+        "warning lights",
+        "emergency flashers"
       ],
-      "zh": "意外發生後，司機必須採取足夠的警告預防措施。",
-      "ipa_uk": "/ˈdraɪ.vəz mʌst teɪk ˈæd.ə.kwət ˈwɔː.nɪŋ prɪˈkɔː.ʃənz ˈɑːf.tər ən ˈæk.sɪ.dənt əˈkɜːz/",
-      "ipa_us": "/ˈdraɪ.vɚz mʌst teɪk ˈæd.ə.kwət ˈwɔːr.nɪŋ prɪˈkɑː.ʃənz ˈæf.tɚ æn ˈæk.sə.dənt əˈkɝːz/",
-      "en_ex": "Drivers must take adequate warning precautions after an accident occurs.",
-      "zh_ex": "意外發生後，司機必須採取足夠的警告預防措施。"
+      "zh": "危險警告燈（雙閃燈）",
+      "ipa_uk": "/ˈhæz.əd laɪts/",
+      "ipa_us": "/ˈhæz.ɚd laɪts/",
+      "en_ex": "If a vehicle stalls at night, turn on the hazard lights to alert oncoming motorists from behind.",
+      "zh_ex": "如果車輛在夜間熄火，請開啟危險警告燈以警示後方駛來的車輛。"
     }
   ]
 }

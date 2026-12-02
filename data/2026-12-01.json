@@ -3,14 +3,14 @@
   "video_id": "_xRu5t_RWL4",
   "duration": "約 20 分鐘",
   "headlines": [
-    "私營醫療機構遭駭客攻擊 eHealth網絡連線暫停 (Private Healthcare Institutions Targeted by Hackers as eHealth Connections Suspended)",
-    "政府推出十八項措施加強網絡安全 樹仁大學逾七百人資料外洩 (Government Unveils 18 Measures to Boost Cybersecurity Following Shue Yan University Data Breach)",
-    "蔡天鳳碎屍案法官開始向陪審團導引 指預謀謀殺共犯同罪 (Judge Begins Summing Up in Abby Choi Murder Trial, Emphasizing Joint Responsibility in Premeditated Plot)",
-    "黃仁勳赴美國國會接受質詢 國會調查國安風險與美中晶片管制 (Jensen Huang Faces US Congressional Scrutiny Over National Security Risks and AI Chip Controls)",
-    "金正恩搭乘專列抵達北京 展開對華首次國事訪問 (Kim Jong-un Arrives in Beijing via Private Train for First Official State Visit to China)",
-    "前法國總統薩科齊謀叛指控上訴失敗 仍將面臨刑罰 (Former French President Sarkozy Loses Appeal Against Criminal Conspiracy Conviction)",
-    "加沙穩定部隊首度部署 國際官員向川普簡報停火進展 (International Stabilization Force Deploys in Gaza as Senior Officials Brief Trump on Ceasefire)",
-    "無綫電視前海總部正式啟用 結合新科技活化經典影視IP (TVB Unveils Qianhai Headquarters to Revamp Classic Film and TV IP with Modern Tech)"
+    "私院電子健康紀錄系統遭駭 客戶資料外洩疑慮引發關注 (Private Hospitals Face Cyberattacks Prompting E-Health System Suspensions)",
+    "政府推出 18 項資安新措施 應對歷來最嚴重網路攻擊潮 (Government Unveils 18 Cybersecurity Measures Amid Unprecedented Cyberattack Wave)",
+    "蔡天鳳案法官開始引導陪審團 強調謀殺預謀與環節證據 (Judge Sums Up Case for Jury in Abby Choi Murder Trial)",
+    "輝達執行長黃仁勳赴國會接受質詢 涉國家安全與緋聞風暴 (Nvidia CEO Jensen Huang Faces Congressional Scrutiny Over Security Concerns)",
+    "金正恩搭乘專列抵北京 展開對華國事訪問並與習近平會談 (Kim Jong-un Begins State Visit to China for Talks with Xi Jinping)",
+    "法國前總統薩科齊上訴失敗 維持五年監禁判決 (Former French President Sarkozy Loses Appeal Against Corruption Conviction)",
+    "國際穩定部隊首度部署加薩 邊境衝突仍釀平民傷亡 (International Stabilization Force Deployed to Gaza Amid Continued Casualties)",
+    "無綫電視前海總部揭幕 深化大灣區影視產業佈局 (TVB Opens Qianhai Headquarters to Boost Greater Bay Area Expansion)"
   ],
   "items": [
     {
@@ -20,14 +20,14 @@
       "topic_id": 10,
       "band": "6.5",
       "synonyms": [
-        "interruption",
-        "cessation"
+        "halt",
+        "interruption"
       ],
       "zh": "暫停；中止",
       "ipa_uk": "/səˈspen.ʃən/",
       "ipa_us": "/səˈspen.ʃən/",
-      "en_ex": "The government ordered the temporary suspension of system connections to prevent further data leaks.",
-      "zh_ex": "政府下令暫時中斷系統連線，以防止進一步的數據外洩。"
+      "en_ex": "The sudden suspension of the health system left doctors unable to access crucial patient histories.",
+      "zh_ex": "健康紀錄系統的突然暫停，使醫生無法調閱關鍵的病患歷史紀錄。"
     },
     {
       "word": "unauthorized",
@@ -39,43 +39,59 @@
         "unapproved",
         "illicit"
       ],
-      "zh": "未經授權的",
+      "zh": "未經授權的；非法的",
       "ipa_uk": "/ʌnˈɔː.θə.raɪzd/",
       "ipa_us": "/ʌnˈɑː.θɚ.aɪzd/",
-      "en_ex": "Unauthorized activity was detected on the medical app, prompting immediate security protocols.",
-      "zh_ex": "醫療應用程式上檢測到未經授權的活動，促使當局立即啟動安全協定。"
+      "en_ex": "Authorities detected unauthorized activity on the hospital server containing sensitive personal data.",
+      "zh_ex": "當局在包含敏感個人資料的醫院伺服器上檢測到未經授權的活動。"
     },
     {
-      "word": "data breach",
-      "type": "phrase",
-      "pos": "phr.",
+      "word": "breach",
+      "type": "word",
+      "pos": "n.",
       "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "violation",
+        "infringement"
+      ],
+      "zh": "洩漏；違反",
+      "ipa_uk": "/briːtʃ/",
+      "ipa_us": "/briːtʃ/",
+      "en_ex": "The recent data breach affected thousands of users whose personal details were exposed to hackers.",
+      "zh_ex": "最近的資料外洩事件影響了數千名個人細節遭駭客曝光的使用者。"
+    },
+    {
+      "word": "grasp",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 1,
       "band": "7.0",
       "synonyms": [
-        "data leak",
-        "security breach"
+        "comprehend",
+        "understand"
       ],
-      "zh": "資料外洩事件",
-      "ipa_uk": "/ˈdeɪ.tə briːtʃ/",
-      "ipa_us": "/ˈdeɪ.t̬ə briːtʃ/",
-      "en_ex": "The recent data breach affected hundreds of thousands of registered users across the region.",
-      "zh_ex": "最近的資料外洩事件影響了該地區數十萬名註冊用戶。"
+      "zh": "掌握；理解",
+      "ipa_uk": "/ɡrɑːsp/",
+      "ipa_us": "/ɡræsp/",
+      "en_ex": "Without access to central records, physicians cannot fully grasp a patient's complete medical background.",
+      "zh_ex": "如果無法存取中央紀錄，醫生就無法完全掌握病患完整的醫療背景。"
     },
     {
       "word": "consecutive",
       "type": "word",
       "pos": "adj.",
       "topic_id": 11,
-      "band": "7.0",
+      "band": "7.5",
       "synonyms": [
         "successive",
         "sequential"
       ],
-      "zh": "連續的",
+      "zh": "連續的；連貫的",
       "ipa_uk": "/kənˈsek.jə.tɪv/",
-      "ipa_us": "/kənˈsek.jə.t̬ɪv/",
-      "en_ex": "Following consecutive security incidents, organizations must upgrade their network defense infrastructure.",
-      "zh_ex": "在接連發生安全事件後，機構必須升級其網路防禦基礎設施。"
+      "ipa_us": "/kənˈsek.jə.tɪv/",
+      "en_ex": "Following consecutive cyberattacks, the government urged institutions to upgrade their digital defenses.",
+      "zh_ex": "在遭遇連續的網路攻擊後，政府敦促各機構升級其數位防禦。"
     },
     {
       "word": "proactively",
@@ -84,14 +100,14 @@
       "topic_id": 5,
       "band": "7.5",
       "synonyms": [
-        "preventatively",
-        "actively"
+        "preemptively",
+        "energetically"
       ],
-      "zh": "主動地；預防性地",
+      "zh": "主動地；積極地",
       "ipa_uk": "/ˌprəʊˈæk.tɪv.li/",
       "ipa_us": "/ˌproʊˈæk.tɪv.li/",
-      "en_ex": "Authorities should proactively assess potential security risks before launching new digital services.",
-      "zh_ex": "當局應在推出新數位服務前主動評估潛在的安全風險。"
+      "en_ex": "Lawmakers suggested that the government proactively assess security vulnerabilities in small health clinics.",
+      "zh_ex": "議員建議政府應主動評估小型診所的安全漏洞。"
     },
     {
       "word": "compromise",
@@ -100,30 +116,30 @@
       "topic_id": 3,
       "band": "7.5",
       "synonyms": [
-        "undermine",
-        "endanger"
+        "endanger",
+        "jeopardize"
       ],
-      "zh": "危及；損害（安全）",
+      "zh": "危及；洩漏（資訊）",
       "ipa_uk": "/ˈkɒm.prə.maɪz/",
       "ipa_us": "/ˈkɑːm.prə.maɪz/",
-      "en_ex": "The hacker attack compromised sensitive personal details of hundreds of applicants.",
-      "zh_ex": "網路攻擊危及了數百名申請人的敏感個人資料。"
+      "en_ex": "The university confirmed that hackers managed to compromise confidential student data during the breach.",
+      "zh_ex": "大學證實駭客在入侵期間成功洩漏了保密的學生資料。"
     },
     {
-      "word": "The world is facing the worst wave of cyber attacks in history.",
-      "type": "sentence",
-      "pos": "sentence",
-      "topic_id": 3,
-      "band": "7.5",
+      "word": "in response to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
       "synonyms": [
-        "Global cyber threats are reaching unprecedented heights.",
-        "Cyberattacks are occurring at an unparalleled worldwide scale."
+        "in reaction to",
+        "answering"
       ],
-      "zh": "世界正面臨歷史上最嚴重的網絡攻擊浪潮。",
-      "ipa_uk": "/ðə wɜːld ɪz ˈfeɪsɪŋ ðə wɜːst weɪv ɒv ˈsaɪbər əˈtæks ɪn ˈhɪstəri./",
-      "ipa_us": "/ðə wɝːld ɪz ˈfeɪsɪŋ ðə wɝːst weɪv əv ˈsaɪbɚ əˈtæks ɪn ˈhɪstəri./",
-      "en_ex": "The official warned that the world is facing the worst wave of cyber attacks in history.",
-      "zh_ex": "官員警告稱，世界正面臨歷史上最嚴重的網絡攻擊浪潮。"
+      "zh": "為了因應；回應",
+      "ipa_uk": "/ɪn rɪˈspɒns tuː/",
+      "ipa_us": "/ɪn rɪˈspɑːns tuː/",
+      "en_ex": "In response to recent threats, officials launched a new campaign to enhance nationwide digital security.",
+      "zh_ex": "為了因應近期的威脅，官員發起了一項旨在強化全國數位安全的新運動。"
     },
     {
       "word": "mandate",
@@ -133,29 +149,13 @@
       "band": "7.5",
       "synonyms": [
         "require",
-        "enforce"
+        "order"
       ],
-      "zh": "強制要求；命令",
+      "zh": "強制執行；下令",
       "ipa_uk": "/mænˈdeɪt/",
       "ipa_us": "/ˈmæn.deɪt/",
-      "en_ex": "The new policy will mandate regular cyber defense drills for all government IT contractors.",
-      "zh_ex": "新政策將強制要求所有政府資訊科技承包商定期進行網路防禦演練。"
-    },
-    {
-      "word": "dismemberment",
-      "type": "word",
-      "pos": "n.",
-      "topic_id": 12,
-      "band": "8.0",
-      "synonyms": [
-        "mutilation",
-        "severing"
-      ],
-      "zh": "肢解",
-      "ipa_uk": "/dɪsˈmem.bə.mənt/",
-      "ipa_us": "/dɪsˈmem.bɚ.mənt/",
-      "en_ex": "The high-profile dismemberment trial reached its final stage as the judge delivered final instructions.",
-      "zh_ex": "這宗備受矚目的肢解案審訊已進入最後階段，法官發表了最終的導引。"
+      "en_ex": "The new regulation will mandate mandatory cybersecurity training for all government IT contractors.",
+      "zh_ex": "新法規將強制對所有政府資訊科技承包商進行資安培訓。"
     },
     {
       "word": "sum up",
@@ -165,13 +165,29 @@
       "band": "7.0",
       "synonyms": [
         "summarize",
-        "recapitulate"
+        "recap"
       ],
-      "zh": "（法官向陪審團）總結案情導引",
+      "zh": "總結；（法官向陪審團）歸納案情",
       "ipa_uk": "/sʌm ʌp/",
       "ipa_us": "/sʌm ʌp/",
-      "en_ex": "The judge began to sum up the complex legal evidence for the jury before deliberation.",
-      "zh_ex": "法官在陪審團退庭商議前，開始向他們總結複雜的法律證據。"
+      "en_ex": "Before the jury retired to deliberate, the judge took several hours to sum up the evidence.",
+      "zh_ex": "在陪審團退庭商議之前，法官花了數小時總結證據。"
+    },
+    {
+      "word": "lawful",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "legal",
+        "legitimate"
+      ],
+      "zh": "合法的；正當的",
+      "ipa_uk": "/ˈlɔː.fəl/",
+      "ipa_us": "/ˈlɑː.fəl/",
+      "en_ex": "The defendants faced charges for preventing a lawful burial after concealing the victim's body.",
+      "zh_ex": "被告在隱匿受害者屍體後，面臨阻止合法安葬的指控。"
     },
     {
       "word": "forensic",
@@ -181,29 +197,621 @@
       "band": "7.5",
       "synonyms": [
         "investigative",
-        "scientific"
+        "analytical"
       ],
       "zh": "法醫的；鑑識的",
       "ipa_uk": "/fəˈren.zɪk/",
       "ipa_us": "/fəˈren.zɪk/",
-      "en_ex": "Forensic experts confirmed that the cause of death was severe trauma inflicted by a blunt instrument.",
-      "zh_ex": "法醫專家證實，死因是由鈍器造成的嚴重創傷。"
+      "en_ex": "Forensic experts determined that the victim died from a fatal blow delivered by a heavy blunt weapon.",
+      "zh_ex": "法醫專家判定受害者死於重型鈍器造成的致命打擊。"
     },
     {
-      "word": "premeditated",
+      "word": "premeditate",
       "type": "word",
-      "pos": "adj.",
+      "pos": "v.",
       "topic_id": 12,
       "band": "8.0",
       "synonyms": [
-        "preplanned",
-        "calculated"
+        "prearrange",
+        "plan ahead"
       ],
-      "zh": "預謀的",
-      "ipa_uk": "/ˌpriːˈmed.ɪ.teɪ.tɪd/",
-      "ipa_us": "/ˌpriːˈmed.ə.teɪ.t̬ɪd/",
-      "en_ex": "Prosecutors argued that the murder was a premeditated act planned by multiple individuals.",
-      "zh_ex": "檢方主張這宗謀殺案是由多人聯合策劃的預謀行為。"
+      "zh": "預謀；預先策劃",
+      "ipa_uk": "/ˌpriːˈmed.ɪ.teɪt/",
+      "ipa_us": "/ˌpriːˈmed.ə.teɪt/",
+      "en_ex": "Prosecutors argued that the suspects conspired together to premeditate the murder months in advance.",
+      "zh_ex": "檢察官主張嫌犯們數月前即一同策劃預謀這起謀殺案。"
+    },
+    {
+      "word": "circumstantial evidence",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "indirect evidence",
+        "presumptive proof"
+      ],
+      "zh": "間接證據；環節證據",
+      "ipa_uk": "/ˌsɜː.kəmˈstæn.ʃəl ˈev.ɪ.dəns/",
+      "ipa_us": "/ˌsɝː.kəmˈstæn.ʃəl ˈev.ə.dəns/",
+      "en_ex": "Without direct witnesses, the jury must carefully rely on circumstantial evidence to reach a fair verdict.",
+      "zh_ex": "在缺乏直接目擊者的情況下，陪審團必須審慎依靠間接證據來做出公正裁決。"
+    },
+    {
+      "word": "verdict",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "decision",
+        "judgement"
+      ],
+      "zh": "裁決；判決",
+      "ipa_uk": "/ˈvɜː.dɪkt/",
+      "ipa_us": "/ˈvɝː.dɪkt/",
+      "en_ex": "The trial concluded after weeks of heated debate as the jury finally reached a unanimous guilty verdict.",
+      "zh_ex": "經過數週的激烈辯論，審判在陪審團最終達成一致的有罪裁決後結束。"
+    },
+    {
+      "word": "conspiracy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "collusion",
+        "plot"
+      ],
+      "zh": "陰謀；共謀",
+      "ipa_uk": "/kənˈspɪr.ə.si/",
+      "ipa_us": "/kənˈspɪr.ə.si/",
+      "en_ex": "All participants in a criminal conspiracy can be held equally responsible for the resulting outcome.",
+      "zh_ex": "犯罪共谋中的所有參與者都可以對最終產生的結果承擔同等責任。"
+    },
+    {
+      "word": "manslaughter",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "unintentional killing",
+        "homicide without malice"
+      ],
+      "zh": "過失致死罪；非預謀殺人罪",
+      "ipa_uk": "/ˈmænˌslɔː.tər/",
+      "ipa_us": "/ˈmænˌslɑː.t̬ɚ/",
+      "en_ex": "If the defendant acted under provocation without malicious intent, he might be convicted of manslaughter.",
+      "zh_ex": "若被告是在受到挑釁且無惡意意圖下行事，他可能會被判過失致死罪。"
+    },
+    {
+      "word": "indispensable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "essential",
+        "vital"
+      ],
+      "zh": "不可或缺的",
+      "ipa_uk": "/ˌɪn.dɪˈspen.sə.bəl/",
+      "ipa_us": "/ˌɪn.dɪˈspen.sə.bəl/",
+      "en_ex": "Industry analysts consider the tech visionary to be indispensable to the company's continuous growth.",
+      "zh_ex": "產業分析師認為該科技遠見者對於公司的持續成長是不可或缺的。"
+    },
+    {
+      "word": "scrutiny",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "inspection",
+        "examination"
+      ],
+      "zh": "嚴格審查；監督",
+      "ipa_uk": "/ˈskruː.tɪ.ni/",
+      "ipa_us": "/ˈskruː.t̬ən.i/",
+      "en_ex": "The executive faces growing congressional scrutiny over potential breaches of national security protocols.",
+      "zh_ex": "該高層因涉嫌違反國家安全協定而面臨日益增加的國會審查。"
+    },
+    {
+      "word": "violation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "infringement",
+        "transgression"
+      ],
+      "zh": "違反；違犯",
+      "ipa_uk": "/ˌvaɪ.əˈleɪ.ʃən/",
+      "ipa_us": "/ˌvaɪ.əˈleɪ.ʃən/",
+      "en_ex": "Exporting advanced microchips overseas without permission is a direct violation of international trade law.",
+      "zh_ex": "未經許可向海外出口先進晶片是直接違反國際貿易法的行為。"
+    },
+    {
+      "word": "reinstate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "8.0",
+      "synonyms": [
+        "restore",
+        "reappoint"
+      ],
+      "zh": "復職；恢復地位",
+      "ipa_uk": "/ˌriː.ɪnˈsteɪt/",
+      "ipa_us": "/ˌriː.ɪnˈsteɪt/",
+      "en_ex": "The board decided to reinstate the chief executive after an internal review cleared him of wrongdoing.",
+      "zh_ex": "在內部審查確認執行長無違法行為後，董事會決定恢復其職務。"
+    },
+    {
+      "word": "bipartisan",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "cross-party",
+        "dual-party"
+      ],
+      "zh": "跨黨派的；兩黨的",
+      "ipa_uk": "/ˌbaɪ.pɑː.tɪˈzæn/",
+      "ipa_us": "/ˌbaɪ.pɑːr.t̬əˈzæn/",
+      "en_ex": "The contentious political decision sparked bipartisan backlash from members of both major parties.",
+      "zh_ex": "這項具爭議的政治決定引來兩大政黨成員的跨黨派強烈反彈。"
+    },
+    {
+      "word": "downplay",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "minimize",
+        "understate"
+      ],
+      "zh": "輕描淡寫；低估",
+      "ipa_uk": "/ˌdaʊnˈpleɪ/",
+      "ipa_us": "/ˈdaʊn.pleɪ/",
+      "en_ex": "Government spokespersons attempted to downplay the severity of the security breach during the press conference.",
+      "zh_ex": "政府發言人在記者會上企圖輕描淡寫資安漏洞的嚴重程度。"
+    },
+    {
+      "word": "inaugural",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "maiden",
+        "first"
+      ],
+      "zh": "首次的；開幕的",
+      "ipa_uk": "/ɪˈnɔː.ɡjə.rəl/",
+      "ipa_us": "/ɪˈnɑː.ɡjə.rəl/",
+      "en_ex": "The leader received a grand official welcome upon arriving for his inaugural state visit to the capital.",
+      "zh_ex": "該領導人在抵達首都展開其首次國事訪問時受到了盛大的官方歡迎。"
+    },
+    {
+      "word": "entourage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "retinue",
+        "delegation"
+      ],
+      "zh": "隨行人員；代表團",
+      "ipa_uk": "/ˌɒn.tʊˈrɑːʒ/",
+      "ipa_us": "/ˌɑːn.tʊˈrɑːʒ/",
+      "en_ex": "The visiting head of state was accompanied by a large entourage of senior government officials.",
+      "zh_ex": "訪華的國家元首由龐大的高級政府官員隨行團隊陪同。"
+    },
+    {
+      "word": "bilateral",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "two-sided",
+        "mutual"
+      ],
+      "zh": "雙邊的；兩國的",
+      "ipa_uk": "/ˌbaɪˈlæt.ər.əl/",
+      "ipa_us": "/ˌbaɪˈlæt̬.ɚ.əl/",
+      "en_ex": "Both presidents met behind closed doors to hold productive discussions regarding bilateral trade relations.",
+      "zh_ex": "兩位總統舉行閉門會議，就雙邊貿易關係進行了富成效的討論。"
+    },
+    {
+      "word": "hiatus",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "pause",
+        "break"
+      ],
+      "zh": "中斷；停頓期",
+      "ipa_uk": "/haɪˈeɪ.təs/",
+      "ipa_us": "/haɪˈeɪ.t̬əs/",
+      "en_ex": "Direct travel services between the neighboring countries resumed operations after a six-year hiatus.",
+      "zh_ex": "鄰國之間的直接交通服務在歷經六年的中斷後恢復營運。"
+    },
+    {
+      "word": "on a new footing",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "reestablished",
+        "reconstructed"
+      ],
+      "zh": "立足於新基礎上；重新建立關係",
+      "ipa_uk": "/ɒn ə njuː ˈfʊt.ɪŋ/",
+      "ipa_us": "/ɑːn ə nuː ˈfʊt.ɪŋ/",
+      "en_ex": "The strategic summit placed the diplomatic relationship between the two nations on a new footing.",
+      "zh_ex": "這場戰略高峰會使兩國之間的外交關係立足於新的基礎上。"
+    },
+    {
+      "word": "prioritize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "emphasize",
+        "give precedence"
+      ],
+      "zh": "優先考慮；優先處理",
+      "ipa_uk": "/praɪˈɒr.ɪ.taɪz/",
+      "ipa_us": "/praɪˈɔːr.ə.taɪz/",
+      "en_ex": "Faced with economic sanctions, the regime began to prioritize regional cooperation to safeguard its stability.",
+      "zh_ex": "面對經濟制裁，該政權開始優先考慮區域合作以維護其穩定。"
+    },
+    {
+      "word": "overturn",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "reverse",
+        "quash"
+      ],
+      "zh": "推翻（判決）；撤銷",
+      "ipa_uk": "/ˌəʊ.vəˈtɜːn/",
+      "ipa_us": "/ˌoʊ.vɚˈtɝːn/",
+      "en_ex": "The former president lost his legal bid to overturn his conviction for illegal campaign financing.",
+      "zh_ex": "前總統推翻其非法競選資助定罪的法律訴求宣告失敗。"
+    },
+    {
+      "word": "conviction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "guilty verdict",
+        "condemnation"
+      ],
+      "zh": "定罪；判罪",
+      "ipa_uk": "/kənˈvɪk.ʃən/",
+      "ipa_us": "/kənˈvɪk.ʃən/",
+      "en_ex": "His criminal conviction led to a multi-year prison sentence that ruined his political career.",
+      "zh_ex": "他的刑事定罪導致了多年的監禁判決，毀了他的政治生涯。"
+    },
+    {
+      "word": "pending",
+      "type": "word",
+      "pos": "prep.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "awaiting",
+        "until"
+      ],
+      "zh": "在…期間；有待；等待…之際",
+      "ipa_uk": "/ˈpen.dɪŋ/",
+      "ipa_us": "/ˈpen.dɪŋ/",
+      "en_ex": "The politician was released from custody pending the final outcome of his legal appeal.",
+      "zh_ex": "該政治人物在等待其法律上訴最終結果期間獲釋。"
+    },
+    {
+      "word": "dismiss",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "reject",
+        "discard"
+      ],
+      "zh": "駁回；不予受理",
+      "ipa_uk": "/dɪˈsmɪs/",
+      "ipa_us": "/dɪˈsmɪs/",
+      "en_ex": "Defense lawyers argued that the court wrongfully chose to dismiss key exculpatory evidence.",
+      "zh_ex": "辯護律師主張法院錯誤地選擇駁回關鍵的開脫罪責證據。"
+    },
+    {
+      "word": "allegation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "accusation",
+        "assertion"
+      ],
+      "zh": "指控；聲稱",
+      "ipa_uk": "/ˌæl.ɪˈɡeɪ.ʃən/",
+      "ipa_us": "/ˌæl.əˈɡeɪ.ʃən/",
+      "en_ex": "He firmly maintained his innocence and denied all corruption allegations raised by prosecutors.",
+      "zh_ex": "他堅稱自己無罪，並否認檢察官提出的所有貪腐指控。"
+    },
+    {
+      "word": "broker",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "negotiate",
+        "mediate"
+      ],
+      "zh": "斡旋；調停",
+      "ipa_uk": "/ˈbrəʊ.kər/",
+      "ipa_us": "/ˈbroʊ.kɚ/",
+      "en_ex": "International diplomats met in Washington to monitor the fragile peace brokered by foreign mediators.",
+      "zh_ex": "國際外交官在華盛頓會面，監督由外國調停者斡旋的脆弱和平。"
+    },
+    {
+      "word": "deployment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "stationing",
+        "positioning"
+      ],
+      "zh": "部署；調派",
+      "ipa_uk": "/dɪˈplɔɪ.mənt/",
+      "ipa_us": "/dɪˈplɔɪ.mənt/",
+      "en_ex": "The government approved the deployment of peacekeeping forces to restore stability along the border.",
+      "zh_ex": "政府批准部署維和部隊以恢復邊境沿線的穩定。"
+    },
+    {
+      "word": "subside",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "abate",
+        "diminish"
+      ],
+      "zh": "平息；減弱",
+      "ipa_uk": "/səbˈsaɪd/",
+      "ipa_us": "/səbˈsaɪd/",
+      "en_ex": "Although heavy fighting has gradually subsided, sporadic shelling still poses a danger to civilians.",
+      "zh_ex": "儘管激烈的戰鬥已逐漸平息，零星的砲擊仍對平民構成危險。"
+    },
+    {
+      "word": "unveil",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "reveal",
+        "disclose"
+      ],
+      "zh": "公布；揭幕",
+      "ipa_uk": "/ʌnˈveɪl/",
+      "ipa_us": "/ʌnˈveɪl/",
+      "en_ex": "The media conglomerate unveiled its brand new regional headquarters to expand its broadcasting footprint.",
+      "zh_ex": "這家媒體企業集團揭幕了其全新的區域總部，以擴展其播送版圖。"
+    },
+    {
+      "word": "ramp up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "boost",
+        "escalate"
+      ],
+      "zh": "加強；擴大",
+      "ipa_uk": "/ræmp ʌp/",
+      "ipa_us": "/ræmp ʌp/",
+      "en_ex": "The company plans to ramp up content production to cater to the growing mainland audience.",
+      "zh_ex": "該公司計劃加強內容製作，以迎合日益增長的大陸受眾。"
+    },
+    {
+      "word": "valuable asset",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "precious resource",
+        "useful property"
+      ],
+      "zh": "寶貴資產",
+      "ipa_uk": "/ˈvæl.jə.bəl ˈæt.set/",
+      "ipa_us": "/ˈvæl.ju.ə.bəl ˈæt.set/",
+      "en_ex": "Intellectual property accumulated over decades serves as a valuable asset for the television network.",
+      "zh_ex": "數十年積累的智慧財產權是該電視網的寶貴資產。"
+    },
+    {
+      "word": "revamp",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "overhaul",
+        "reconstruct"
+      ],
+      "zh": "改良；翻新",
+      "ipa_uk": "/ˌriːˈvæmp/",
+      "ipa_us": "/ˌriːˈvæmp/",
+      "en_ex": "Producers intend to leverage cutting-edge technology to revamp classic television shows for modern viewers.",
+      "zh_ex": "製作人意圖利用尖端科技來翻新經典電視節目給現代觀眾。"
+    },
+    {
+      "word": "align",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "coordinate",
+        "harmonize"
+      ],
+      "zh": "對齊；統一；使一致",
+      "ipa_uk": "/əˈlaɪn/",
+      "ipa_us": "/əˈlaɪn/",
+      "en_ex": "Executives hope cross-border market rules can be aligned to facilitate smoother trade integration.",
+      "zh_ex": "高層希望跨境市場規則能夠統一，以促進更順暢的貿易整合。"
+    },
+    {
+      "word": "cautiously optimistic",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "hopeful with reservations",
+        "guardedly positive"
+      ],
+      "zh": "審慎樂觀的",
+      "ipa_uk": "/ˈkɔː.ʃəs.li ˌɒp.tɪˈmɪs.tɪk/",
+      "ipa_us": "/ˈkɑː.ʃəs.li ˌɑːp.təˈmɪs.tɪk/",
+      "en_ex": "Business leaders remain cautiously optimistic about future growth despite changing economic regulations.",
+      "zh_ex": "儘管經濟法規不斷變化，企業領袖對未來的成長仍保持審慎樂觀。"
+    },
+    {
+      "word": "postponement",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "delay",
+        "deferral"
+      ],
+      "zh": "延期；推遲",
+      "ipa_uk": "/pəʊstˈpəʊn.mənt/",
+      "ipa_us": "/poʊstˈpoʊn.mənt/",
+      "en_ex": "Organizers announced a brief postponement of the sports event while negotiating details with authorities.",
+      "zh_ex": "籌辦方在與當局協商細節之際，宣布該項體育賽事短暫延期。"
+    },
+    {
+      "word": "in line with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "consistent with",
+        "accordance with"
+      ],
+      "zh": "符合；與…一致",
+      "ipa_uk": "/ɪn laɪn wɪð/",
+      "ipa_us": "/ɪn laɪn wɪð/",
+      "en_ex": "The corporate expansion strategy is fully in line with regional economic development policies.",
+      "zh_ex": "該企業的擴張戰略完全符合區域經濟發展政策。"
+    },
+    {
+      "word": "cross-border",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "transnational",
+        "interregional"
+      ],
+      "zh": "跨境的",
+      "ipa_uk": "/ˌkrɒsˈbɔː.dər/",
+      "ipa_us": "/ˌkrɑːsˈbɔːr.dɚ/",
+      "en_ex": "New legislative measures have been introduced to combat illegal cross-border gambling operations effectively.",
+      "zh_ex": "當局引進了新立法措施，以有效打擊非法跨境賭博活動。"
+    },
+    {
+      "word": "target",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "aim at",
+        "focus on"
+      ],
+      "zh": "以…為目標；針對",
+      "ipa_uk": "/ˈtɑː.ɡɪt/",
+      "ipa_us": "/ˈtɑːr.ɡɪt/",
+      "en_ex": "The regulatory changes specifically target illicit overseas transactions rather than legitimate sports tourism.",
+      "zh_ex": "這些法規變更特別針對非法的海外交易，而非合法的體育觀光。"
+    },
+    {
+      "word": "combat",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "tackle",
+        "fight against"
+      ],
+      "zh": "打擊；對抗",
+      "ipa_uk": "/ˈkɒm.bæt/",
+      "ipa_us": "/ˈkɑːm.bæt/",
+      "en_ex": "Law enforcement agencies are joining forces to combat financial crime and protect consumers.",
+      "zh_ex": "執法機構正聯合起來打擊金融犯罪並保護消費者。"
+    },
+    {
+      "word": "outbound",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "outgoing",
+        "departing"
+      ],
+      "zh": "出境的；外出的",
+      "ipa_uk": "/ˈaʊt.baʊnd/",
+      "ipa_us": "/ˈaʊt.baʊnd/",
+      "en_ex": "Strict controls were placed on outbound tourism activities linked to unauthorized gambling venues.",
+      "zh_ex": "與未授權賭博場所相關的出境旅遊活動受到了嚴格限制。"
+    },
+    {
+      "word": "review",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "assess",
+        "evaluate"
+      ],
+      "zh": "審查；檢視",
+      "ipa_uk": "/rɪˈvjuː/",
+      "ipa_us": "/rɪˈvjuː/",
+      "en_ex": "Management will carefully review internal operational procedures to ensure full compliance with updated laws.",
+      "zh_ex": "管理層將仔細審查內部營運流程，以確保完全符合最新的法律。"
     }
   ]
 }
