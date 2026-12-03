@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-02",
+  "video_id": "IsaWr5auWU0",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "食環署小販管理主任涉嫌曠工看電影及聚餐受嚴厲批評 (Hawker control officers suspected of slacking off and dining together under pretext of union meetings face severe criticism)",
+    "政府擬收緊公務員紀律機制並在停職期間扣減薪酬 (Government proposes tightening civil service disciplinary mechanism to withhold pay during interdiction)",
+    "國際刑警組織大會聚焦打擊跨國犯罪與逃犯追捕 (Interpol General Assembly focuses on combating transnational crime and tracking down fugitives)",
+    "國家主席習近平與北韓領導人金正恩在北京會晤共商雙邊關係 (President Xi Jinping and North Korean leader Kim Jong-un meet in Beijing to discuss bilateral ties)",
+    "輝達執行長黃仁勳就與中國籍女子交往及出口管制出席聽證會 (Nvidia CEO Jensen Huang testifies before US Congress regarding relationship with Chinese businesswoman and export controls)",
+    "資深奧斯卡得主英國男演員米高肯恩逝世享壽九十三歲 (Prolific Oscar-winning British actor Michael Caine dies at age 93)",
+    "南加州遭遇強烈暴雨侵襲引發嚴重水災與泥石流 (Intense rainfall pummels Southern California triggering severe flooding and mudslides)",
+    "大埔碎屍案開審法官向陪審團總結案情 (Judge summarizes case to jury in the high-profile Tai Po dismemberment trial)"
+  ],
+  "items": [
+    {
+      "word": "suspect",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "believe",
+        "surmise"
+      ],
+      "zh": "懷疑，涉嫌",
+      "ipa_uk": "/səˈspekt/",
+      "ipa_us": "/səˈspekt/",
+      "en_ex": "Several officers are suspected of slacking off during working hours under false pretenses.",
+      "zh_ex": "數名官員涉嫌藉口在工作時間怠忽職守。"
+    },
+    {
+      "word": "slack off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "loaf",
+        "malerag"
+      ],
+      "zh": "偷懶，怠工",
+      "ipa_uk": "/slæk ɒf/",
+      "ipa_us": "/slæk ɑːf/",
+      "en_ex": "Employees who slack off during office hours will face strict disciplinary action.",
+      "zh_ex": "在辦公時間偷懶的員工將面臨嚴厲的紀律處分。"
+    },
+    {
+      "word": "pretext",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "excuse",
+        "ostensible reason"
+      ],
+      "zh": "藉口，托詞",
+      "ipa_uk": "/ˈpriː.tekst/",
+      "ipa_us": "/ˈpriː.tekst/",
+      "en_ex": "They obtained approval to leave work early under the pretext of attending union meetings.",
+      "zh_ex": "他們以參加工會會議為藉口獲得了提早下班的批准。"
+    },
+    {
+      "word": "tolerate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "endure",
+        "allow"
+      ],
+      "zh": "容忍，寬容",
+      "ipa_uk": "/ˈtɒl.ər.eɪt/",
+      "ipa_us": "/ˈtɑː.lə.reɪt/",
+      "en_ex": "The government stated that such serious misconduct will definitely not be tolerated.",
+      "zh_ex": "政府表示絕對不會容忍這種嚴重的違紀行為。"
+    },
+    {
+      "word": "expose",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "uncover",
+        "reveal"
+      ],
+      "zh": "揭發，曝光",
+      "ipa_uk": "/ɪkˈspəʊz/",
+      "ipa_us": "/ɪkˈspoʊz/",
+      "en_ex": "The investigative report exposed widespread corruption within the government department.",
+      "zh_ex": "調查報告揭發了該政府部門內部廣泛存在的腐敗現象。"
+    },
+    {
+      "word": "allegedly",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "supposedly",
+        "reportedly"
+      ],
+      "zh": "據稱，涉嫌",
+      "ipa_uk": "/əˈledʒ.ɪd.li/",
+      "ipa_us": "/əˈledʒ.ɪd.li/",
+      "en_ex": "The suspect allegedly embezzled public funds before fleeing the country.",
+      "zh_ex": "該嫌疑人在潛逃出境前涉嫌侵吞公款。"
+    },
+    {
+      "word": "betray",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "break faith with",
+        "sell out"
+      ],
+      "zh": "背叛，辜負",
+      "ipa_uk": "/bɪˈtreɪ/",
+      "ipa_us": "/bɪˈtreɪ/",
+      "en_ex": "Corrupt officials betray public trust and damage the integrity of civil service.",
+      "zh_ex": "貪腐官員辜負了公眾信任並損害了公務員體系的清廉。"
+    },
+    {
+      "word": "disciplinary",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "punitive",
+        "corrective"
+      ],
+      "zh": "紀律的，懲戒的",
+      "ipa_uk": "/ˈdɪs.ɪ.plɪ.nər.i/",
+      "ipa_us": "/ˈdɪs.ə.plə.ner.i/",
+      "en_ex": "The department launched a formal disciplinary investigation against the involved staff.",
+      "zh_ex": "該部門對涉事員工展開了正式的紀律調查。"
+    },
+    {
+      "word": "punish",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "6.0",
+      "synonyms": [
+        "penalize",
+        "discipline"
+      ],
+      "zh": "處罰，懲罰",
+      "ipa_uk": "/ˈpʌn.ɪʃ/",
+      "ipa_us": "/ˈpʌn.ɪʃ/",
+      "en_ex": "Authorities promised to strictly punish those who violate institutional regulations.",
+      "zh_ex": "當局承諾嚴懲違反制度規定的相關人員。"
+    },
+    {
+      "word": "abuse",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "misuse",
+        "exploit"
+      ],
+      "zh": "濫用，妄用",
+      "ipa_uk": "/əˈbjuːz/",
+      "ipa_us": "/əˈbjuːz/",
+      "en_ex": "Measures must be taken to ensure temporary leave policies are not abused.",
+      "zh_ex": "必須採取措施確保臨時請假政策不被濫用。"
+    },
+    {
+      "word": "mechanism",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "system",
+        "procedure"
+      ],
+      "zh": "機制，體製",
+      "ipa_uk": "/ˈmek.ə.nɪ.zəm/",
+      "ipa_us": "/ˈmek.ə.nɪ.zəm/",
+      "en_ex": "The government proposed streamlining the civil service disciplinary mechanism.",
+      "zh_ex": "政府提議簡化公務員紀律處分機制。"
+    },
+    {
+      "word": "withhold",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "retain",
+        "deduct"
+      ],
+      "zh": "扣留，保留",
+      "ipa_uk": "/wɪðˈhəʊld/",
+      "ipa_us": "/wɪðˈhoʊld/",
+      "en_ex": "The new policy allows part of an officer's pay to be withheld during interdiction.",
+      "zh_ex": "新政策允許在停職期間扣留公務員的部分薪資。"
+    },
+    {
+      "word": "streamline",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "simplify",
+        "optimize"
+      ],
+      "zh": "簡化，使效率更高",
+      "ipa_uk": "/ˈstriːm.laɪn/",
+      "ipa_us": "/ˈstriːm.laɪn/",
+      "en_ex": "Companies often streamline administrative procedures to reduce operational costs.",
+      "zh_ex": "公司經常簡化行政程序以降低營運成本。"
+    },
+    {
+      "word": "allegation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "accusation",
+        "charge"
+      ],
+      "zh": "指控，指稱",
+      "ipa_uk": "/ˌæl.ɪˈɡeɪ.shən/",
+      "ipa_us": "/ˌæl.əˈɡeɪ.shən/",
+      "en_ex": "If the officer admits to the allegations, a formal hearing will no longer be required.",
+      "zh_ex": "如果該官員承認指控，則不再需要舉行正式聽證會。"
+    },
+    {
+      "word": "absence",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "nonattendance",
+        "truancy"
+      ],
+      "zh": "缺席，不在",
+      "ipa_uk": "/ˈæb.səns/",
+      "ipa_us": "/ˈæb.səns/",
+      "en_ex": "The disciplinary hearing may proceed in the defendant's absence if necessary.",
+      "zh_ex": "如有必要，紀律聽證會可在被告缺席的情況下進行。"
+    },
+    {
+      "word": "substandard",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "inferior",
+        "deficient"
+      ],
+      "zh": "未達標準的，劣質的",
+      "ipa_uk": "/ˌsʌbˈstæn.dəd/",
+      "ipa_us": "/ˌsʌbˈstæn.dɚd/",
+      "en_ex": "Persistent substandard work performance can lead to serious employment consequences.",
+      "zh_ex": "持續工作表現未達標準可能會導致嚴重的雇用後果。"
+    },
+    {
+      "word": "forfeit",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "confiscate",
+        "surrender"
+      ],
+      "zh": "沒收，喪失",
+      "ipa_uk": "/ˈfɔː.fɪt/",
+      "ipa_us": "/ˈfɔːr.fɪt/",
+      "en_ex": "Corrupt officials may have to forfeit their accumulated pension benefits under the law.",
+      "zh_ex": "根據法律，貪腐官員可能必須被沒收其累積的退休金福利。"
+    },
+    {
+      "word": "fugitive",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "runaway",
+        "escaped convict"
+      ],
+      "zh": "逃犯，逃亡者",
+      "ipa_uk": "/ˈfjuː.ɡə.tɪv/",
+      "ipa_us": "/ˈfjuː.ɡə.tɪv/",
+      "en_ex": "International police forces collaborated closely to track down dangerous fugitives.",
+      "zh_ex": "國際警察部隊緊密合作以追捕危險逃犯。"
+    },
+    {
+      "word": "coordinate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "harmonize",
+        "organize"
+      ],
+      "zh": "協調，配合",
+      "ipa_uk": "/kəʊˈɔː.dɪ.neɪt/",
+      "ipa_us": "/koʊˈɔːr.dən.eɪt/",
+      "en_ex": "Member countries coordinate their efforts to combat global transnational crimes effectively.",
+      "zh_ex": "會員國協調行動以有效打擊全球跨國犯罪。"
+    },
+    {
+      "word": "intelligence",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "information",
+        "data"
+      ],
+      "zh": "情報，情資",
+      "ipa_uk": "/ɪnˈtel.ɪ.dʒəns/",
+      "ipa_us": "/ɪnˈtel.ə.dʒəns/",
+      "en_ex": "Police agencies share vital intelligence to intercept international smuggling networks.",
+      "zh_ex": "警察機關分享重要情報以攔截國際走私網絡。"
+    },
+    {
+      "word": "target",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "focus on",
+        "aim at"
+      ],
+      "zh": "針對，把...作為目標",
+      "ipa_uk": "/ˈtɑː.ɡɪt/",
+      "ipa_us": "/ˈtɑːr.ɡɪt/",
+      "en_ex": "The new law enforcement operation specifically targeted high-priority violent criminals.",
+      "zh_ex": "這項新的執法行動專門針對高等級的暴力罪犯。"
+    },
+    {
+      "word": "fraudulent",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "deceptive",
+        "dishonest"
+      ],
+      "zh": "欺詐的，騙取性的",
+      "ipa_uk": "/ˈfrɔː.dʒə.lənt/",
+      "ipa_us": "/ˈfrɑː.dʒə.lənt/",
+      "en_ex": "Several individuals were arrested for operating fraudulent cryptocurrency investment schemes.",
+      "zh_ex": "數人因經營欺詐性加密貨幣投資計劃而被捕。"
+    },
+    {
+      "word": "confidentiality",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "secrecy",
+        "privacy"
+      ],
+      "zh": "機密性，保密",
+      "ipa_uk": "/ˌkɒn.fɪ.denˈʃæl.ə.ti/",
+      "ipa_us": "/ˌkɑːn.fɪ.denˈشæl.ə.t̬i/",
+      "en_ex": "Strict data confidentiality must be maintained during sensitive criminal investigations.",
+      "zh_ex": "在敏感的刑事調查期間，必須維持嚴格的數據保密性。"
+    },
+    {
+      "word": "bilateral",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "two-sided",
+        "mutual"
+      ],
+      "zh": "雙邊的",
+      "ipa_uk": "/ˌbaɪˈlæt.ər.əl/",
+      "ipa_us": "/ˌbaɪˈlæt.ɚ.əl/",
+      "en_ex": "Both national leaders emphasized the importance of strengthening bilateral economic exchanges.",
+      "zh_ex": "兩國領導人都強調了加強雙邊經濟交流的重要性。"
+    },
+    {
+      "word": "infrastructure",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "public works",
+        "foundations"
+      ],
+      "zh": "基礎建設",
+      "ipa_uk": "/ˈɪn.frəˌstrʌk.tʃər/",
+      "ipa_us": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "en_ex": "The government plans to invest heavily in upgrading national transport infrastructure.",
+      "zh_ex": "政府計劃投入巨資升級國家交通基礎建設。"
+    },
+    {
+      "word": "cooperation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "6.5",
+      "synonyms": [
+        "collaboration",
+        "partnership"
+      ],
+      "zh": "合作，協力",
+      "ipa_uk": "/kəʊˌɒp.ərˈeɪ.ʃən/",
+      "ipa_us": "/koʊˌɑː.pəˈreɪ.ʃən/",
+      "en_ex": "Regional cooperation is vital for maintaining long-term stability and economic growth.",
+      "zh_ex": "區域合作對於維持長期穩定與經濟成長至關重要。"
+    },
+    {
+      "word": "consensus",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "agreement",
+        "accord"
+      ],
+      "zh": "共識，一致意見",
+      "ipa_uk": "/kənˈsen.səs/",
+      "ipa_us": "/kənˈsen.səs/",
+      "en_ex": "Diplomats reached an important consensus on enhancing bilateral diplomatic engagement.",
+      "zh_ex": "外交官員就加強雙邊外交接觸達成重要共識。"
+    },
+    {
+      "word": "bolster",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "reinforce",
+        "boost"
+      ],
+      "zh": "加強，鞏固",
+      "ipa_uk": "/ˈbəʊl.stər/",
+      "ipa_us": "/ˈboʊl.stɚ/",
+      "en_ex": "Both nations agreed to bolster cultural exchanges and educational cooperation channels.",
+      "zh_ex": "兩國同意加強文化交流與教育合作管道。"
+    },
+    {
+      "word": "urban construction",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "city development",
+        "municipal engineering"
+      ],
+      "zh": "城市建設",
+      "ipa_uk": "/ˈɜː.bən kənˈstrʌk.ʃən/",
+      "ipa_us": "/ˈɝː.bən kənˈstrʌk.ʃən/",
+      "en_ex": "Rapid urban construction has significantly transformed the landscape of modern metropolitan areas.",
+      "zh_ex": "快速的城市建設顯著改變了現代都會區的面貌。"
+    },
+    {
+      "word": "testimony",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "statement",
+        "declaration"
+      ],
+      "zh": "證詞，證言",
+      "ipa_uk": "/ˈtes.tɪ.mən.i/",
+      "ipa_us": "/ˈtes.tə.moʊ.ni/",
+      "en_ex": "The executive delivered hours of detailed testimony before the congressional committee.",
+      "zh_ex": "該高管在國會委員會前發表了數小時的詳細證詞。"
+    },
+    {
+      "word": "comply",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "obey",
+        "conform"
+      ],
+      "zh": "遵守，依從",
+      "ipa_uk": "/kəmˈplaɪ/",
+      "ipa_us": "/kəmˈplaɪ/",
+      "en_ex": "All technology companies must strictly comply with national export control policies.",
+      "zh_ex": "所有科技公司都必須嚴格遵守國家出口管制政策。"
+    },
+    {
+      "word": "sensitive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "delicate",
+        "confidential"
+      ],
+      "zh": "機密的，敏感的",
+      "ipa_uk": "/ˈsen.sɪ.tɪv/",
+      "ipa_us": "/ˈsen.sə.tɪv/",
+      "en_ex": "Employees are warned never to leak sensitive security information to unauthorized individuals.",
+      "zh_ex": "員工受警告絕不可將機密安全資訊洩漏給未授權的個人。"
+    },
+    {
+      "word": "confidential",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "private",
+        "secret"
+      ],
+      "zh": "機密的，保密的",
+      "ipa_uk": "/ˌkɒn.fɪˈden.ʃəl/",
+      "ipa_us": "/ˌkɑːn.fɪˈden.ʃəl/",
+      "en_ex": "The leaked document contained highly confidential strategic information regarding corporate operations.",
+      "zh_ex": "洩漏的文件包含高度機密的企業營運戰略資訊。"
+    },
+    {
+      "word": "evasive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "elusive",
+        "unforthcoming"
+      ],
+      "zh": "規避的，推託的",
+      "ipa_uk": "/ɪˈveɪ.sɪv/",
+      "ipa_us": "/ɪˈveɪ.sɪv/",
+      "en_ex": "The witness gave evasive answers when questioned about his financial transactions.",
+      "zh_ex": "當被問及財務交易時，該證人給出了規避的回答。"
+    },
+    {
+      "word": "enforcement",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "implementation",
+        "application"
+      ],
+      "zh": "執行，強制實施",
+      "ipa_uk": "/ɪnˈfɔːs.mənt/",
+      "ipa_us": "/ɪnˈfɔːrs.mənt/",
+      "en_ex": "Stricter legal enforcement is necessary to combat financial crimes effectively.",
+      "zh_ex": "必須加強法律執行力度，以有效打擊金融犯罪。"
+    },
+    {
+      "word": "prolific",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "productive",
+        "fertile"
+      ],
+      "zh": "多產的，著作豐富的",
+      "ipa_uk": "/prəˈlɪf.ɪk/",
+      "ipa_us": "/prəˈlɪf.ɪk/",
+      "en_ex": "The prolific author published over thirty novels throughout his long career.",
+      "zh_ex": "這位多產的作家在其漫長的職業生涯中出版了三十多部小說。"
+    },
+    {
+      "word": "autobiography",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "memoir",
+        "life story"
+      ],
+      "zh": "自傳",
+      "ipa_uk": "/ˌɔː.təʊ.baɪˈɒɡ.rə.fi/",
+      "ipa_us": "/ˌɔː.t̬oʊ.baɪˈɑː.ɡrə.fi/",
+      "en_ex": "The actor detailed his turbulent early life in a candid bestselling autobiography.",
+      "zh_ex": "該演員在坦誠的暢銷自傳中詳細記述了他動盪的早年生活。"
+    },
+    {
+      "word": "constructive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "productive",
+        "useful"
+      ],
+      "zh": "建設性的",
+      "ipa_uk": "/kənˈstrʌk.tɪv/",
+      "ipa_us": "/kənˈstrʌk.tɪv/",
+      "en_ex": "Political leaders engaged in a long and constructive discussion over regional security.",
+      "zh_ex": "政治領袖就區域安全進行了長時間且具建設性的討論。"
+    },
+    {
+      "word": "evacuation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "withdrawal",
+        "clearing"
+      ],
+      "zh": "疏散，撤離",
+      "ipa_uk": "/ɪˌvæk.juˈeɪ.ʃən/",
+      "ipa_us": "/ɪˌvæk.juˈeɪ.ʃən/",
+      "en_ex": "Severe flooding prompted mandatory evacuation orders for residents in low-lying coastal areas.",
+      "zh_ex": "嚴重水災促使低窪沿海地區的居民接到強制疏散令。"
+    },
+    {
+      "word": "catastrophic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "8.0",
+      "synonyms": [
+        "disastrous",
+        "devastating"
+      ],
+      "zh": "災難性的",
+      "ipa_uk": "/ˌkæt.əˈstrɒf.ɪk/",
+      "ipa_us": "/ˌkæt.əˈstrɑː.fɪk/",
+      "en_ex": "Scientists warned that climate change could bring catastrophic impacts to coastal cities.",
+      "zh_ex": "科學家警告氣候變遷可能會對沿海城市帶來災難性的影響。"
+    },
+    {
+      "word": "debris",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "rubble",
+        "fragment"
+      ],
+      "zh": "殘骸，碎片",
+      "ipa_uk": "/ˈdeb.riː/",
+      "ipa_us": "/dəˈbriː/",
+      "en_ex": "Emergency crews cleared away mud and heavy debris blocking the mountain highway.",
+      "zh_ex": "緊急救援人員清理了阻塞山區公路的泥土與大量殘骸。"
+    },
+    {
+      "word": "submerge",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "flood",
+        "inundate"
+      ],
+      "zh": "淹沒，浸泡",
+      "ipa_uk": "/səbˈmɜːdʒ/",
+      "ipa_us": "/səbˈmɝːdʒ/",
+      "en_ex": "Heavy downpours caused the local river to overflow and submerge nearby parked vehicles.",
+      "zh_ex": "強降雨導致當地河流氾濫並淹沒了附近停放的車輛。"
+    },
+    {
+      "word": "verdict",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "judgement",
+        "ruling"
+      ],
+      "zh": "裁決，判決",
+      "ipa_uk": "/ˈvɜː.dɪkt/",
+      "ipa_us": "/ˈvɝː.dɪkt/",
+      "en_ex": "The jury retired to deliberate before delivering their final verdict in court.",
+      "zh_ex": "陪審團退席進行商議，隨後在法庭上作出最終裁決。"
+    },
+    {
+      "word": "testify",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "give evidence",
+        "bear witness"
+      ],
+      "zh": "作證，證實",
+      "ipa_uk": "/ˈtes.tɪ.faɪ/",
+      "ipa_us": "/ˈtes.tə.faɪ/",
+      "en_ex": "Several key eyewitnesses agreed to testify in the high-profile criminal trial.",
+      "zh_ex": "數名關鍵目擊證人同意在備受矚目的刑事審判中出庭作證。"
+    },
+    {
+      "word": "conspiracy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "plot",
+        "collusion"
+      ],
+      "zh": "陰謀，共謀",
+      "ipa_uk": "/kənˈspɪr.ə.si/",
+      "ipa_us": "/kənˈspɪr.ə.si/",
+      "en_ex": "The defendants were formally charged with involvement in a murder conspiracy.",
+      "zh_ex": "被告被正式指控涉嫌參與謀殺陰謀。"
+    },
+    {
+      "word": "prosecution",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "litigation",
+        "legal action"
+      ],
+      "zh": "起訴，檢方",
+      "ipa_uk": "/ˌprɒs.ɪˈkjuː.ʃən/",
+      "ipa_us": "/ˌprɑː.səˈkjuː.ʃən/",
+      "en_ex": "The prosecution presented compelling physical evidence to prove the suspect's guilt.",
+      "zh_ex": "檢方提出了令人信服的實物證據來證明嫌疑人的罪行。"
+    },
+    {
+      "word": "unbelievable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "incredible",
+        "implausible"
+      ],
+      "zh": "難以置信的",
+      "ipa_uk": "/ˌʌn.bɪˈliː.və.bəl/",
+      "ipa_us": "/ˌʌn.bəˈliː.və.bəl/",
+      "en_ex": "The defendant's explanation for failing to call an ambulance seemed entirely unbelievable.",
+      "zh_ex": "被告對於為何不叫救護車的解釋顯得完全難以置信。"
+    },
+    {
+      "word": "crack down on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "suppress",
+        "clamp down on"
+      ],
+      "zh": "取締，嚴厲打擊",
+      "ipa_uk": "/kræk daʊn ɒn/",
+      "ipa_us": "/kræk daʊn ɑːn/",
+      "en_ex": "Police launched a massive operation to crack down on illegal cross-border smuggling networks.",
+      "zh_ex": "警方展開大規模行動以打擊非法跨境走私網絡。"
+    },
+    {
+      "word": "pose a threat",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "present a danger",
+        "endanger"
+      ],
+      "zh": "構成威脅",
+      "ipa_uk": "/pəʊz ə θret/",
+      "ipa_us": "/poʊz ə θret/",
+      "en_ex": "Extreme weather events pose a serious threat to public safety and infrastructure.",
+      "zh_ex": "極端天氣事件對公共安全與基礎建設構成嚴重威脅。"
+    },
+    {
+      "word": "shed light on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 20,
+      "band": "8.0",
+      "synonyms": [
+        "clarify",
+        "illuminate"
+      ],
+      "zh": "闡明，釐清",
+      "ipa_uk": "/ʃed laɪt ɒn/",
+      "ipa_us": "/ʃed laɪt ɑːn/",
+      "en_ex": "The latest forensic investigation helped shed light on the mysterious circumstances of the crime.",
+      "zh_ex": "最新的法醫調查有助於釐清該犯罪神祕的情況。"
+    }
+  ]
+}
