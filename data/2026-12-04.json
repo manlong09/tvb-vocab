@@ -1,0 +1,818 @@
+{
+  "date": "2026-12-04",
+  "video_id": "PDeOEbsQaQE",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "香港12月創歷史高溫 學校彈性調整換季校服時間 (Hong Kong Records Hottest December Day as Schools Extend Uniform Transition Period)",
+    "蔡天鳳肢解案陪審團退庭商議裁決 (Jury Retires to Deliberate Verdict in Abby Choi Dismemberment Case)",
+    "英偉達法律總顧問出席國會聽證會 接受涉華國家安全調查 (Nvidia General Counsel Testifies Before US Congress Amid China Security Probe)",
+    "俄軍加強轟炸基輔與哈爾科夫 烏克蘭戰事面臨第五年 (Russia Escalates Attacks on Kyiv and Kharkiv as Ukraine War Enters Fifth Year)",
+    "諾貝爾和平獎委員會主席離任 異常決定引發獨立性擔憂 (Nobel Peace Prize Committee Leader Steps Down, Raising Independence Concerns)",
+    "金正恩訪問天津考察城市規劃與文化設施 (Kim Jong-un Visits Tianjin to Inspect Urban Planning and Cultural Sites)",
+    "李家超出席總商會高峰會 積極協助內地企業走向國際 (John Lee Highlights Hong Kong's Gateway Role for Mainland Firms at Business Summit)",
+    "香港國際機場迎聖誕客運高峰 預計客量增長一成 (Hong Kong International Airport Prepares for Christmas Travel Peak)",
+    "警方破獲千萬名錶刀劫案 兩地合作逮捕七名嫌犯 (Police Arrest Seven Suspects in $12 Million Luxury Watch Heist)"
+  ],
+  "items": [
+    {
+      "word": "humid",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "moist",
+        "damp"
+      ],
+      "zh": "潮濕的",
+      "ipa_uk": "/ˈhjuː.mɪd/",
+      "ipa_us": "/ˈhjuː.mɪd/",
+      "en_ex": "Under the influence of a humid airstream, coastal areas experienced persistent mist over the weekend.",
+      "zh_ex": "受潮濕氣流影響，沿岸地區週末持續出現薄霧。"
+    },
+    {
+      "word": "transition",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "shift",
+        "changeover"
+      ],
+      "zh": "過渡期；轉變",
+      "ipa_uk": "/trænˈzɪʃ.ən/",
+      "ipa_us": "/trænˈzɪʃ.ən/",
+      "en_ex": "The school adopted a flexible seasonal transition, allowing students to mix summer and winter uniforms.",
+      "zh_ex": "學校採用了彈性的季節過渡安排，允許學生混搭夏季與冬季校服。"
+    },
+    {
+      "word": "core",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 1,
+      "band": "6.5",
+      "synonyms": [
+        "central",
+        "fundamental"
+      ],
+      "zh": "核心的；主要的",
+      "ipa_uk": "/kɔːr/",
+      "ipa_us": "/kɔːr/",
+      "en_ex": "The principal emphasized that the physical well-being of students remains the core consideration.",
+      "zh_ex": "校長強調，學生的身體健康仍然是核心考量。"
+    },
+    {
+      "word": "sharp",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "drastic",
+        "sudden"
+      ],
+      "zh": "急劇的；劇烈的",
+      "ipa_uk": "/ʃɑːp/",
+      "ipa_us": "/ʃɑːrp/",
+      "en_ex": "Schools must adjust their policies flexibly because temperature changes have become increasingly sharp.",
+      "zh_ex": "由於氣溫變化變得日益急劇，學校必須彈性調整政策。"
+    },
+    {
+      "word": "dismemberment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "mutilation",
+        "severing"
+      ],
+      "zh": "肢解；分屍",
+      "ipa_uk": "/dɪsˈmem.bə.mənt/",
+      "ipa_us": "/dɪsˈmem.bɚ.mənt/",
+      "en_ex": "The high-profile dismemberment case drew intense public attention as the murder trial reached its final stage.",
+      "zh_ex": "隨著謀殺案審訊進入最後階段，這宗備受矚目的肢解案引發了社會廣泛關注。"
+    },
+    {
+      "word": "verdict",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "decision",
+        "judgment"
+      ],
+      "zh": "裁決；判決",
+      "ipa_uk": "/ˈvɜː.dɪkt/",
+      "ipa_us": "/ˈvɝː.dɪkt/",
+      "en_ex": "The jury has retired to consider their final verdict after hearing weeks of conflicting testimony.",
+      "zh_ex": "在聽取了數週互相矛盾的證詞後，陪審團已退庭商議最終裁決。"
+    },
+    {
+      "word": "allege",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "claim",
+        "assert"
+      ],
+      "zh": "指控；宣稱",
+      "ipa_uk": "/əˈledʒ/",
+      "ipa_us": "/əˈledʒ/",
+      "en_ex": "Prosecutors alleged that the victim was attacked and killed inside a rental village house.",
+      "zh_ex": "檢方指控受頭在一所出租村屋內遭受襲擊並被殺害。"
+    },
+    {
+      "word": "testimony",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "evidence",
+        "statement"
+      ],
+      "zh": "證言；證詞",
+      "ipa_uk": "/ˈtes.tɪ.mə.ni/",
+      "ipa_us": "/ˈtes.tə.moʊ.ni/",
+      "en_ex": "The judge advised the jury to carefully evaluate the reliability of each witness's testimony.",
+      "zh_ex": "法官建議陪審團仔細評估每位證人證詞的可靠性。"
+    },
+    {
+      "word": "conflicting",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "contradictory",
+        "inconsistent"
+      ],
+      "zh": "相矛盾的；衝突的",
+      "ipa_uk": "/kənˈflɪk.tɪŋ/",
+      "ipa_us": "/kənˈflɪk.tɪŋ/",
+      "en_ex": "Jurors must determine which account is accurate when presented with conflicting evidence from defendants.",
+      "zh_ex": "當面對被告提出的矛盾證據時，陪審員必須判斷哪種說法才是準確的。"
+    },
+    {
+      "word": "deliberation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "discussion",
+        "consultation"
+      ],
+      "zh": "深思熟慮；商議",
+      "ipa_uk": "/dɪˌlɪb.əˈreɪ.ʃən/",
+      "ipa_us": "/dɪˌlɪb.əˈreɪ.ʃən/",
+      "en_ex": "The judge provided a structured list of legal questions to guide the jury during their deliberations.",
+      "zh_ex": "法官提供了一份條理分明的法律問題清單，以引導陪審團進行商議。"
+    },
+    {
+      "word": "premeditated",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "calculated",
+        "planned"
+      ],
+      "zh": "預謀的；有計劃的",
+      "ipa_uk": "/ˌpriːˈmed.ɪ.teɪ.tɪd/",
+      "ipa_us": "/ˌpriːˈmed.ə.teɪ.t̬ɪd/",
+      "en_ex": "The prosecution argued that the crime was a premeditated plot involving multiple co-conspirators.",
+      "zh_ex": "控方主張該起犯罪是一起涉及多名同謀的預謀企圖。"
+    },
+    {
+      "word": "conspiracy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "collusion",
+        "scheme"
+      ],
+      "zh": "謀劃；陰謀",
+      "ipa_uk": "/kənˈspɪr.ə.si/",
+      "ipa_us": "/kənˈspɪr.ə.si/",
+      "en_ex": "The jury must determine whether all three defendants were actively involved in the unlawful conspiracy.",
+      "zh_ex": "陪審團必須判定三名被告是否都積極參與了該項非法謀劃。"
+    },
+    {
+      "word": "provoke",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "instigate",
+        "incite"
+      ],
+      "zh": "激怒；挑釁",
+      "ipa_uk": "/prəˈvəʊk/",
+      "ipa_us": "/prəˈvoʊk/",
+      "en_ex": "The defense questioned whether a reasonable person in that situation would have been provoked into violence.",
+      "zh_ex": "辯方質疑身處該境況下的合理普通人是否會被激怒而採取暴力。"
+    },
+    {
+      "word": "manslaughter",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "homicide",
+        "unintentional killing"
+      ],
+      "zh": "誤殺罪；過失致死",
+      "ipa_uk": "/ˈmænˌslɔː.tər/",
+      "ipa_us": "/ˈmænˌslɑː.t̬ɚ/",
+      "en_ex": "Depending on their findings regarding intent, the jury could convict the accused of murder or manslaughter.",
+      "zh_ex": "根據對犯罪意圖的裁定，陪審團可以判處被告謀殺罪或誤殺罪。"
+    },
+    {
+      "word": "probe",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "investigate",
+        "examine"
+      ],
+      "zh": "調查；探究",
+      "ipa_uk": "/prəʊb/",
+      "ipa_us": "/proʊb/",
+      "en_ex": "Congressional committees are probing potential national security threats associated with corporate leadership.",
+      "zh_ex": "國會委員會正在調查與企業領導層相關的潛在國家安全威脅。"
+    },
+    {
+      "word": "taken aback",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "startled",
+        "surprised"
+      ],
+      "zh": "感到吃驚；大吃一驚",
+      "ipa_uk": "/ˈteɪ.kən əˈbæk/",
+      "ipa_us": "/ˈteɪ.kən əˈbæk/",
+      "en_ex": "The executive admitted he was taken aback when he first heard about the security allegations.",
+      "zh_ex": "該主管承認，當他第一次聽到有關安全指控時感到非常吃驚。"
+    },
+    {
+      "word": "contradict",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "refute",
+        "counter"
+      ],
+      "zh": "反駁；與…矛盾",
+      "ipa_uk": "/ˌkɒn.trəˈdɪkt/",
+      "ipa_us": "/ˌkɑːn.trəˈdɪkt/",
+      "en_ex": "The chief legal counsel directly contradicted the testimony previously provided by the chief executive.",
+      "zh_ex": "首席法律顧問直接反駁了執行長此前提供的證詞。"
+    },
+    {
+      "word": "intervention",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "involvement",
+        "intercession"
+      ],
+      "zh": "干預；介入",
+      "ipa_uk": "/ˌɪn.təˈven.ʃən/",
+      "ipa_us": "/ˌɪn.t̬ɚˈven.ʃən/",
+      "en_ex": "Lawmakers are scrutinizing the administration's intervention to protect high-tech corporate interests.",
+      "zh_ex": "議員們正在審查政府為保護高科技企業利益所採取的干預措施。"
+    },
+    {
+      "word": "export control",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "trade restriction",
+        "export regulation"
+      ],
+      "zh": "出口管制",
+      "ipa_uk": "/ˈek.spɔːt kənˈtrəʊl/",
+      "ipa_us": "/ˈek.spɔːrt kənˈtroʊl/",
+      "en_ex": "Strict export control laws aim to prevent critical microchip technology from reaching foreign adversaries.",
+      "zh_ex": "嚴格的出口管制法規旨在防止關鍵微晶片技術落入外國對手手中。"
+    },
+    {
+      "word": "implication",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "consequence",
+        "ramification"
+      ],
+      "zh": "深遠影響；隱含意義",
+      "ipa_uk": "/ˌɪm.plɪˈkeɪ.ʃən/",
+      "ipa_us": "/ˌɪm.pləˈkeɪ.ʃən/",
+      "en_ex": "The committee discussed the severe national security implications of unauthorized technology transfers.",
+      "zh_ex": "委員會討論了未經授權技術轉讓對國家安全產生的嚴重影響。"
+    },
+    {
+      "word": "subpoena",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "summon",
+        "order"
+      ],
+      "zh": "傳喚；傳訊",
+      "ipa_uk": "/səˈpiː.nə/",
+      "ipa_us": "/səˈpiː.nə/",
+      "en_ex": "Senators threatened to subpoena key cabinet officials if they refused to testify in a public hearing.",
+      "zh_ex": "參議員威脅稱，如果內閣關鍵官員拒絕在公開聽證會上作證，將對其發出傳票。"
+    },
+    {
+      "word": "autonomous",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "self-driving",
+        "independent"
+      ],
+      "zh": "自主的；自動駕駛的",
+      "ipa_uk": "/ɔːˈtɒn.ə.məs/",
+      "ipa_us": "/ɑːˈtɑː.nə.məs/",
+      "en_ex": "Tech companies are rapidly advancing autonomous systems while working to ensure strict safety standards.",
+      "zh_ex": "科技公司在推動自主系統快速發展的同時，努力確保嚴格的安全標準。"
+    },
+    {
+      "word": "intensify",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "escalate",
+        "heighten"
+      ],
+      "zh": "加劇；強化",
+      "ipa_uk": "/ɪnˈten.sɪ.faɪ/",
+      "ipa_us": "/ɪnˈten.sə.faɪ/",
+      "en_ex": "Military forces intensified air strikes on urban centers as the armed conflict dragged into its fifth year.",
+      "zh_ex": "隨著武裝衝突拖入第五個年頭，軍隊加強了對城市中心的空襲。"
+    },
+    {
+      "word": "deliberate",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "intentional",
+        "calculated"
+      ],
+      "zh": "蓄意的；故意的",
+      "ipa_uk": "/dɪˈlɪb.ər.ət/",
+      "ipa_us": "/dɪˈlɪb.ɚ.ət/",
+      "en_ex": "The government condemned the missile strikes on residential zones as a deliberate act of violence.",
+      "zh_ex": "政府譴責對居民區的飛彈襲擊是蓄意的暴力行為。"
+    },
+    {
+      "word": "brazen",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "audacious",
+        "shameless"
+      ],
+      "zh": "悍然的；明目張膽的",
+      "ipa_uk": "/ˈbreɪ.zən/",
+      "ipa_us": "/ˈbreɪ.zən/",
+      "en_ex": "Officials described the daytime attack on diplomatic facilities as a brazen breach of international law.",
+      "zh_ex": "官員們將日間對外交設施的襲擊描述為明目張膽地違反國際法。"
+    },
+    {
+      "word": "despicable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "contemptible",
+        "vile"
+      ],
+      "zh": "卑劣的；令人鄙視的",
+      "ipa_uk": "/dɪˈspɪk.ə.bəl/",
+      "ipa_us": "/ˈdes.pɪ.kə.bəl/",
+      "en_ex": "Targeting civilian infrastructure during cold winter months was denounced as a despicable tactic.",
+      "zh_ex": "在寒冬季節針對民用基礎設施的襲擊被斥為卑劣手段。"
+    },
+    {
+      "word": "deter",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "discourage",
+        "dissuade"
+      ],
+      "zh": "威懾；阻嚇",
+      "ipa_uk": "/dɪˈtɜːr/",
+      "ipa_us": "/dɪˈtɝː/",
+      "en_ex": "Foreign leaders stated that continuous bombardment would not deter their commitment to supporting the nation.",
+      "zh_ex": "外國領導人表示，持續的轟炸不會阻嚇他們支持該國的承諾。"
+    },
+    {
+      "word": "infrastructure",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "facilities",
+        "systems"
+      ],
+      "zh": "基礎設施；基建",
+      "ipa_uk": "/ˈɪn.frəˌstrʌk.tʃər/",
+      "ipa_us": "/ˈɪn.frəˌstrʌk.tʃɚ/",
+      "en_ex": "Air strikes caused severe damage to key energy infrastructure, triggering widespread power outages.",
+      "zh_ex": "空襲對關鍵能源基礎設施造成嚴重破壞，引發大規模停電。"
+    },
+    {
+      "word": "desperate",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "frantic",
+        "reckless"
+      ],
+      "zh": "絕望的；孤注一擲的",
+      "ipa_uk": "/ˈdes.pər.ət/",
+      "ipa_us": "/ˈdes.pɚ.ət/",
+      "en_ex": "Alliance leaders remarked that the enemy had grown desperate after failing to achieve quick military victories.",
+      "zh_ex": "盟國領導人指出，敵人在未能取得快速軍事勝利後已變得孤注一擲。"
+    },
+    {
+      "word": "consensus",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "agreement",
+        "unanimity"
+      ],
+      "zh": "共識；一致意見",
+      "ipa_uk": "/kənˈsen.səs/",
+      "ipa_us": "/kənˈsen.səs/",
+      "en_ex": "There is currently no consensus among member states regarding direct military intervention in defense space.",
+      "zh_ex": "目前成員國之間對於在防衛空域進行直接軍事干預尚未達成共識。"
+    },
+    {
+      "word": "depart from",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "deviate from",
+        "diverge from"
+      ],
+      "zh": "背離；偏離（慣例）",
+      "ipa_uk": "/dɪˈpɑːt frɒm/",
+      "ipa_us": "/dɪˈpɑːrt frɑːm/",
+      "en_ex": "The decision to depart from established committee practice without explanation sparked public controversy.",
+      "zh_ex": "在未作解釋的情況下偏離委員會既定慣例的決定引發了公眾爭議。"
+    },
+    {
+      "word": "perceive",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "regard",
+        "view"
+      ],
+      "zh": "看待；感知",
+      "ipa_uk": "/pəˈsiːv/",
+      "ipa_us": "/pɚˈsiːv/",
+      "en_ex": "Critics argued that political interference poses a serious threat to the perceived independence of the award body.",
+      "zh_ex": "批評人士認為，政治干預對該頒獎機構公認的獨立性構成了嚴重威脅。"
+    },
+    {
+      "word": "citation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "commendation",
+        "tribute"
+      ],
+      "zh": "褒揚令；引文",
+      "ipa_uk": "/saɪˈteɪ.ʃən/",
+      "ipa_us": "/saɪˈteɪ.ʃən/",
+      "en_ex": "According to the official Nobel citation, the recipient was recognized for promoting international law.",
+      "zh_ex": "根據諾貝爾官方頒獎詞，得獎者因推動國際法而獲得表彰。"
+    },
+    {
+      "word": "state visit",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "official visit",
+        "diplomatic tour"
+      ],
+      "zh": "國事訪問",
+      "ipa_uk": "/steɪt ˈvɪz.ɪt/",
+      "ipa_us": "/steɪt ˈvɪz.ɪt/",
+      "en_ex": "The foreign leader embarked on a high-profile state visit to strengthen bilateral economic ties.",
+      "zh_ex": "該國領導人展開了備受矚目的國事訪問，以加強雙邊經濟聯繫。"
+    },
+    {
+      "word": "dedicate to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "devote to",
+        "commit to"
+      ],
+      "zh": "致力於；專用於",
+      "ipa_uk": "/ˈded.ɪ.keɪt tuː/",
+      "ipa_us": "/ˈded.ə.keɪt tuː/",
+      "en_ex": "Delegates toured an exhibition center dedicated to showcasing modern urban planning practices.",
+      "zh_ex": "代表團參觀了專門用於展示現代城市規劃實踐的展覽中心。"
+    },
+    {
+      "word": "specialty shop",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "boutique",
+        "niche store"
+      ],
+      "zh": "特產店；專賣店",
+      "ipa_uk": "/ˈspeʃ.əl.ti ʃɒp/",
+      "ipa_us": "/ˈspeʃ.əl.ti ʃɑːp/",
+      "en_ex": "During his cultural tour, the visiting leader stopped by local specialty shops along the historic street.",
+      "zh_ex": "在文化訪問期間，訪問團領導人造訪了沿歷史街區的當地特產店。"
+    },
+    {
+      "word": "preferential",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "favorable",
+        "advantageous"
+      ],
+      "zh": "優惠的；優先的",
+      "ipa_uk": "/ˌpref.ərˈen.ʃəl/",
+      "ipa_us": "/ˌpref.ɚˈen.ʃəl/",
+      "en_ex": "The government is drafting preferential policies to attract foreign investment to the innovation technology hub.",
+      "zh_ex": "政府正在草擬優惠政策，以吸引外資進入創科樞紐。"
+    },
+    {
+      "word": "supercharged",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "hyper-dynamic",
+        "accelerated"
+      ],
+      "zh": "高速發展的；高度緊張的",
+      "ipa_uk": "/ˈsuː.pəˌtʃɑːdʒd/",
+      "ipa_us": "/ˈsuː.pɚˌtʃɑːrdʒd/",
+      "en_ex": "Businesses must adapt to survive in today's supercharged and geopolitically complex global market.",
+      "zh_ex": "企業必須進行適應調整，才能在當前高速發展且地緣政治複雜的全球市場中求生存。"
+    },
+    {
+      "word": "fraught",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "laden",
+        "troubled"
+      ],
+      "zh": "充滿危險的；令人憂慮的",
+      "ipa_uk": "/frɔːt/",
+      "ipa_us": "/frɑːt/",
+      "en_ex": "Navigating trade partnerships has become increasingly difficult in a geopolitically fraught environment.",
+      "zh_ex": "在充滿地緣政治風險的環境中，協調貿易夥伴關係變得越來越困難。"
+    },
+    {
+      "word": "pivotal",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "crucial",
+        "vital"
+      ],
+      "zh": "關鍵的；樞紐的",
+      "ipa_uk": "/ˈpɪv.ə.təl/",
+      "ipa_us": "/ˈpɪv.ə.təl/",
+      "en_ex": "Hong Kong continues to play a pivotal role as a bridge connecting mainland companies with global capital.",
+      "zh_ex": "香港繼續發揮連接內地企業與全球資本的關鍵橋樑作用。"
+    },
+    {
+      "word": "go global",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "expand internationally",
+        "enter overseas markets"
+      ],
+      "zh": "走向全球；拓展國際市場",
+      "ipa_uk": "/ɡəʊ ˈɡləʊ.bəl/",
+      "ipa_us": "/ɡoʊ ˈɡloʊ.bəl/",
+      "en_ex": "The policy initiative actively assists mainland enterprises seeking to go global and scale their business.",
+      "zh_ex": "該政策倡議積極協助尋求走向全球並擴大規模的內地企業。"
+    },
+    {
+      "word": "kick off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "launch",
+        "commence"
+      ],
+      "zh": "展開；啟動",
+      "ipa_uk": "/kɪk ɒf/",
+      "ipa_us": "/kɪk ɑːf/",
+      "en_ex": "The international airport kicked off its holiday celebrations with festive displays and expanded passenger capacity.",
+      "zh_ex": "該國際機場透過節日裝飾和提升客運能力，展開了聖誕慶祝活動。"
+    },
+    {
+      "word": "unveil",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "reveal",
+        "introduce"
+      ],
+      "zh": "揭幕；公佈",
+      "ipa_uk": "/ʌnˈveɪl/",
+      "ipa_us": "/ʌnˈveɪl/",
+      "en_ex": "Airport authorities unveiled giant Christmas art installations to welcome arriving visitors.",
+      "zh_ex": "機場管理局揭幕了大型聖誕藝術裝置，以迎接抵港旅客。"
+    },
+    {
+      "word": "peak",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "climax",
+        "reach a high"
+      ],
+      "zh": "達到頂峰",
+      "ipa_uk": "/piːk/",
+      "ipa_us": "/piːk/",
+      "en_ex": "Passenger traffic is expected to peak around late December, with over twelve hundred daily flights.",
+      "zh_ex": "預計客運量將在12月下旬達到頂峰，每日航班超過1200架次。"
+    },
+    {
+      "word": "deploy",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "assign",
+        "station"
+      ],
+      "zh": "調配；部署",
+      "ipa_uk": "/dɪˈplɔɪ/",
+      "ipa_us": "/dɪˈplɔɪ/",
+      "en_ex": "Extra staff will be deployed across airport terminals to ensure smooth operations during peak travel days.",
+      "zh_ex": "在客運高峰日，機場航廈將調配額外人手，以確保營運順暢。"
+    },
+    {
+      "word": "at knifepoint",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "under threat of knife",
+        "held with blade"
+      ],
+      "zh": "在刀口威脅下",
+      "ipa_uk": "/æt ˈnaɪf.pɔɪnt/",
+      "ipa_us": "/æt ˈnaɪf.pɔɪnt/",
+      "en_ex": "A luxury watch dealer was robbed at knifepoint in broad daylight by masked assailants.",
+      "zh_ex": "一名奢華名錶商人在光天化日之下於刀口威脅下遭蒙面匪徒劫掠。"
+    },
+    {
+      "word": "review CCTV footage",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "examine surveillance video",
+        "check security footage"
+      ],
+      "zh": "調閱閉路電視畫面",
+      "ipa_uk": "/rɪˈvjuː ˌsiː.siː.tiːˈviː ˈfʊt.ɪdʒ/",
+      "ipa_us": "/rɪˈvjuː ˌsiː.siː.tiːˈviː ˈfʊt.ɪdʒ/",
+      "en_ex": "Detectives quickly identified the getaway vehicle after reviewing CCTV footage from nearby buildings.",
+      "zh_ex": "探員在調閱附近大樓的閉路電視畫面後，迅速鎖定了逃逸車輛。"
+    },
+    {
+      "word": "suspect",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "accused",
+        "alleged culprit"
+      ],
+      "zh": "嫌疑犯；疑犯",
+      "ipa_uk": "/ˈsʌs.pekt/",
+      "ipa_us": "/ˈsʌs.pekt/",
+      "en_ex": "Police recovered stolen luxury goods at the residence of one key suspect following a search warrant.",
+      "zh_ex": "警方在執行搜查令後，於一名主要疑犯的住所內收回了失竊的名貴物品。"
+    },
+    {
+      "word": "assist an offender",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "harbor a criminal",
+        "aid a suspect"
+      ],
+      "zh": "協助罪犯",
+      "ipa_uk": "/əˈsɪst ən əˈfen.dər/",
+      "ipa_us": "/əˈsɪst ən əˈfen.dɚ/",
+      "en_ex": "Several individuals were arrested on suspicion of assisting an offender to flee across the border.",
+      "zh_ex": "數人因涉嫌協助罪犯潛逃過境而被逮捕。"
+    },
+    {
+      "word": "flee",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "escape",
+        "abscond"
+      ],
+      "zh": "逃跑；潛逃",
+      "ipa_uk": "/fliː/",
+      "ipa_us": "/fliː/",
+      "en_ex": "Cross-border law enforcement cooperation helped intercept suspects who attempted to flee to the mainland.",
+      "zh_ex": "跨境執法合作協助攔截了企圖潛逃至內地的嫌疑犯。"
+    }
+  ]
+}
