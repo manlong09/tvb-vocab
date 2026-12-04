@@ -24,7 +24,7 @@ YouTube playlist RSS ──► English subtitles ──► Gemini selection & ta
 ```
 
 1. The update script reads the official TVB News at 7:30 playlist and checks the 7 most recent videos.
-2. For each day without a vocabulary file, it fetches the subtitles and sends them to Gemini for analysis.
+2. For each day without a vocabulary file, it fetches the subtitles and sends them to Gemini for analysis. The date is taken from the broadcast date in the video title (e.g. "3 DEC 2026"), because videos are sometimes uploaded after midnight.
 3. The result is saved as `data/YYYY-MM-DD.json` and the date index `data/index.json` is updated.
 4. Changes are committed and pushed to GitHub; GitHub Pages refreshes within one to two minutes.
 
@@ -106,11 +106,12 @@ Create a daily task in Windows Task Scheduler that runs `run_daily.bat`. Recomme
 |---|---|---|
 | `RECENT_VIDEOS_TO_CHECK` | `7` | Number of recent episodes checked on each run |
 | `MAX_LOOKBACK_DAYS` | `8` | Only videos from within this many days are processed |
-| `GEMINI_MODELS` | `gemini-3.6-flash`, `gemini-3.5-flash-lite`, `gemini-3.8-flash` | Tried in order; falls back to the next when one is busy, out of quota or retired (the `gemini-2.5` models are retired and no longer work) |
+| `GEMINI_MODELS` | `gemini-3.8-flash`, `gemini-3.6-flash`, `gemini-3.5-flash-lite` | Tried in order; falls back to the next when one is busy, out of quota or retired (the `gemini-2.5` models are retired and no longer work) |
 | `MAX_RETRIES_PER_MODEL` | `5` | Retries per model (waits of 10, 20, 40, 80 seconds) |
 | `TARGET_ITEMS` | `50` | Target number of items per day |
+| `AVOID_REPEAT_DAYS` | `14` | Avoid words already chosen in the previous N days (the model is told to skip them, and repeats are removed automatically) |
 | `MAX_EXPRESSION_WORDS` | `6` | Maximum words in a phrase; anything longer is treated as a full sentence and dropped |
-| `MIN_ITEMS` | `47` | Below this, the model is asked to top up or the next model is tried; existing files below this are regenerated on the next run (replaced only if the new result has more items) |
+| `MIN_ITEMS` | `45` | Below this, the model is asked to top up or the next model is tried; existing files below this are regenerated on the next run (replaced only if the new result has more items) |
 | `AUTO_GIT_PUSH` | `True` | Whether to push to GitHub automatically |
 
 ## Troubleshooting

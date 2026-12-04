@@ -24,7 +24,7 @@ YouTube 播放清單 RSS ──► 擷取英文字幕 ──► Gemini 選字及
 ```
 
 1. 更新程式讀取 TVB News at 7:30 官方播放清單，檢查最近 7 集影片。
-2. 尚未有詞彙檔的日子，會逐日擷取字幕並交由 Gemini 分析。
+2. 尚未有詞彙檔的日子，會逐日擷取字幕並交由 Gemini 分析。日期以影片標題中的播出日期（例如「3 DEC 2026」）為準，因為影片有時在午夜後才上載。
 3. 結果寫入 `data/YYYY-MM-DD.json`，並更新日期索引 `data/index.json`。
 4. 自動提交並推送至 GitHub，GitHub Pages 約一至兩分鐘後更新。
 
@@ -106,11 +106,12 @@ setx GEMINI_API_KEY "你的金鑰"
 |---|---|---|
 | `RECENT_VIDEOS_TO_CHECK` | `7` | 每次檢查最近多少集 |
 | `MAX_LOOKBACK_DAYS` | `8` | 只處理多少天內的影片 |
-| `GEMINI_MODELS` | `gemini-3.6-flash`、`gemini-3.5-flash-lite`、`gemini-3.8-flash` | 依次嘗試；前一個繁忙、額度用盡或已停用時改用下一個（`gemini-2.5` 系列已停用，不可再用） |
+| `GEMINI_MODELS` | `gemini-3.8-flash`、`gemini-3.6-flash`、`gemini-3.5-flash-lite` | 依次嘗試；前一個繁忙、額度用盡或已停用時改用下一個（`gemini-2.5` 系列已停用，不可再用） |
 | `MAX_RETRIES_PER_MODEL` | `5` | 每個模型重試次數（等候 10、20、40、80 秒） |
 | `TARGET_ITEMS` | `50` | 每日目標項目數 |
+| `AVOID_REPEAT_DAYS` | `14` | 避免選取最近 N 日已選過的詞彙（提示模型避開，並自動剔除重複項） |
 | `MAX_EXPRESSION_WORDS` | `6` | 片語最多字數；超過即視為完整句子，自動剔除 |
-| `MIN_ITEMS` | `47` | 少於此數會要求模型補足或改用下一個模型；已有詞彙檔少於此數，下次執行時會自動重新生成（新結果較多才會取代） |
+| `MIN_ITEMS` | `45` | 少於此數會要求模型補足或改用下一個模型；已有詞彙檔少於此數，下次執行時會自動重新生成（新結果較多才會取代） |
 | `AUTO_GIT_PUSH` | `True` | 是否自動推送至 GitHub |
 
 ## 疑難排解
