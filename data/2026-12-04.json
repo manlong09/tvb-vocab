@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-04",
+  "video_id": "tFavtF-9Sl4",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "蔡天鳳碎屍案三名被告謀殺罪名成立判處終身監禁 (Trio found guilty of murder and handed life sentences in Abby Choi butchery trial)",
+    "黃仁勳赴參議院聽證會坦承晶片走私及婚外情爭議 (Jensen Huang testifies at contentious Senate hearing over chip smuggling and personal conduct)",
+    "十三名食環署小販管理主任涉虛報工會事務曠工被捕 (Thirteen hawker control officers arrested over fraudulent union leave to skip duty)",
+    "公務員紀律機制今起修訂強化研訊程序及停薪扣減 (Civil service disciplinary mechanism overhauled with stricter interdiction pay cuts)",
+    "歐盟執委會初步裁定 Meta 監管詐騙廣告不力恐面臨巨額罰款 (European Commission warns Meta over scam ad failings under Digital Services Act)",
+    "菲律賓副總統莎拉就未申報財產案於參院彈劾審訊作證 (Philippine VP Sara Duterte testifies in Senate impeachment trial over undisclosed wealth)",
+    "超級厄爾尼諾現象肆虐多國刷新十二月極端高溫紀錄 (Super El Nino brings unprecedented December heatwaves to South Korea and Australia)",
+    "保安局率各紀律部隊舉行國家憲法日升旗儀式 (Security Bureau and disciplined services stage flag-raising ceremony for Constitution Day)"
+  ],
+  "items": [
+    {
+      "word": "mandatory",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "compulsory",
+        "obligatory"
+      ],
+      "zh": "強制的；法定的",
+      "ipa_uk": "/ˈmæn.də.tər.i/",
+      "ipa_us": "/ˈmæn.də.tɔːr.i/",
+      "en_ex": "All three defendants face mandatory life sentences following their conviction in the high-profile murder trial.",
+      "zh_ex": "三名被告在這起備受矚目的謀殺案中被定罪後，均面臨法定強制性的終身監禁。"
+    },
+    {
+      "word": "butchery",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "slaughter",
+        "carnage"
+      ],
+      "zh": "殘暴屠戮；屠殺",
+      "ipa_uk": "/ˈbʊtʃ.ər.i/",
+      "ipa_us": "/ˈbʊtʃ.ɚ.i/",
+      "en_ex": "The presiding judge condemned the gruesome killing not merely as murder, but as an act of utter butchery.",
+      "zh_ex": "主審法官痛斥這宗駭人聽聞的兇殺案不僅是謀殺，更是一場徹頭徹尾的殘暴屠殺。"
+    },
+    {
+      "word": "knit one's brows",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "frown deeply",
+        "furrow one's brow"
+      ],
+      "zh": "眉頭深鎖；皺眉",
+      "ipa_uk": "/nɪt wʌnz braʊz/",
+      "ipa_us": "/nɪt wʌnz braʊz/",
+      "en_ex": "The defendant knitten his brows in tense silence as the high court registrar announced the majority guilty verdict.",
+      "zh_ex": "當高等法院書記官宣布多數票有罪裁決時，被告眉頭深鎖、神情緊繃。"
+    },
+    {
+      "word": "desecration",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "defilement",
+        "profanation"
+      ],
+      "zh": "褻瀆；侮辱（遺體）",
+      "ipa_uk": "/ˌdes.ɪˈkreɪ.ʃən/",
+      "ipa_us": "/ˌdes.əˈkreɪ.ʃən/",
+      "en_ex": "The court heard that the victim's remains were subjected to horrific desecration by those she once trusted.",
+      "zh_ex": "法庭獲悉，受害者的遺體慘遭她昔日信任之人極其可怕的褻瀆與摧殘。"
+    },
+    {
+      "word": "arrogant",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "haughty",
+        "overbearing"
+      ],
+      "zh": "傲慢的；狂妄自大的",
+      "ipa_uk": "/ˈær.ə.ɡənt/",
+      "ipa_us": "/ˈær.ə.ɡənt/",
+      "en_ex": "The judge described the mastermind as exceptionally arrogant, deeming him the primary driving force behind the conspiracy.",
+      "zh_ex": "法官形容該名主謀極度傲慢狂妄，認為他是整起陰謀背後的主要推動者。"
+    },
+    {
+      "word": "well-deserved",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "fully justified",
+        "richly deserved"
+      ],
+      "zh": "罪有應得的；理所當然的",
+      "ipa_uk": "/ˌwel.dɪˈzɜːvd/",
+      "ipa_us": "/ˌwel.dɪˈzɝːvd/",
+      "en_ex": "Given his remorseless conduct, the heavy sentence handed down was regarded by the public as well-deserved.",
+      "zh_ex": "鑑於他毫無悔意的行徑，法庭判處的重刑被公眾普遍認為是罪有應得。"
+    },
+    {
+      "word": "meat grinder",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "mincing machine",
+        "meat mincer"
+      ],
+      "zh": "絞肉機",
+      "ipa_uk": "/ˈmiːt ˌɡraɪn.dər/",
+      "ipa_us": "/ˈmiːt ˌɡraɪn.dɚ/",
+      "en_ex": "Investigators discovered that tools such as an electric saw and a meat grinder were procured well before the killing.",
+      "zh_ex": "調查人員發現，電鋸和絞肉機等工具早在兇案發生之前便已購置妥當。"
+    },
+    {
+      "word": "concurrency",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "simultaneous execution",
+        "coexistence"
+      ],
+      "zh": "（刑期）同期執行；重合",
+      "ipa_uk": "/kənˈkʌr.ən.si/",
+      "ipa_us": "/kənˈkɝː.ən.si/",
+      "en_ex": "The lesser sentence for dismemberment was ordered to run in concurrency with the mandatory life sentence for murder.",
+      "zh_ex": "毀棄屍體的較輕刑期獲下令與謀殺罪的法定終身監禁同期執行。"
+    },
+    {
+      "word": "overwhelming",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "irrefutable",
+        "compelling"
+      ],
+      "zh": "壓倒性的；不容置疑的",
+      "ipa_uk": "/ˌəʊ.vəˈwel.mɪŋ/",
+      "ipa_us": "/ˌoʊ.vɚˈwel.mɪŋ/",
+      "en_ex": "Confronted by overwhelming forensic evidence from the prosecution, the defendant ultimately changed his plea during the trial.",
+      "zh_ex": "面對檢方提出的壓倒性法證證據，被告最終在審訊過程中改變了答辯意向。"
+    },
+    {
+      "word": "yield",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "produce",
+        "generate"
+      ],
+      "zh": "產生；得出（結果）",
+      "ipa_uk": "/jiːld/",
+      "ipa_us": "/jiːld/",
+      "en_ex": "More than fifty days of rigorous court hearings have yielded multiple conflicting accounts of how the crime occurred.",
+      "zh_ex": "歷經五十多天嚴格的法庭審訊，案件得出了數種關於作案經過的矛盾陳述。"
+    },
+    {
+      "word": "radish",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "6.5",
+      "synonyms": [
+        "daikon",
+        "root vegetable"
+      ],
+      "zh": "白蘿蔔；蘿蔔",
+      "ipa_uk": "/ˈræd.ɪʃ/",
+      "ipa_us": "/ˈræd.ɪʃ/",
+      "en_ex": "Human remains were gruesome discoveries made inside a large stockpot containing carrots and chopped radish.",
+      "zh_ex": "調查人員在一個裝有紅蘿蔔和切塊白蘿蔔的大湯鍋內，駭然發現了人體殘骸。"
+    },
+    {
+      "word": "allowance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "stipend",
+        "financial subsidy"
+      ],
+      "zh": "津貼；零用金",
+      "ipa_uk": "/əˈlaʊ.əns/",
+      "ipa_us": "/əˈlaʊ.əns/",
+      "en_ex": "Supported by a generous monthly allowance from her family, she financed her former in-laws' lavish living expenses.",
+      "zh_ex": "在家族每月提供的豐厚津貼資助下，她一直資助前夫一家奢華的日常生活開銷。"
+    },
+    {
+      "word": "luxuriously",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "opulently",
+        "sumptuously"
+      ],
+      "zh": "奢侈地；奢華地",
+      "ipa_uk": "/lʌɡˈʒʊə.ri.əs.li/",
+      "ipa_us": "/lʌɡˈʒʊr.i.əs.li/",
+      "en_ex": "The victims had lived luxuriously in upscale residential neighborhoods before bitter financial disagreements severed their familial ties.",
+      "zh_ex": "在因嚴重的金錢糾紛而斷絕家庭關係之前，受害者在高檔住宅區過著極其奢華的生活。"
+    },
+    {
+      "word": "stamp duty",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "property tax",
+        "transaction levy"
+      ],
+      "zh": "印花稅",
+      "ipa_uk": "/ˈstæmp ˌdjuː.ti/",
+      "ipa_us": "/ˈstæmp ˌduː.t̬i/",
+      "en_ex": "The luxury apartment was registered under an elder's name primarily to avoid exorbitant double stamp duty charges.",
+      "zh_ex": "這套豪宅登記在長輩名下，主要是為了規避高昂的雙倍印花稅費用。"
+    },
+    {
+      "word": "seven-seater",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "minivan",
+        "multi-purpose vehicle"
+      ],
+      "zh": "七人客車；七人車",
+      "ipa_uk": "/ˈsev.ənˌsiː.tər/",
+      "ipa_us": "/ˈsev.ənˌsiː.t̬ɚ/",
+      "en_ex": "The victim was ambushed shortly after entering the seven-seater that was scheduled to transport her to pick up her daughter.",
+      "zh_ex": "受害者登上原本接載她去接女兒的七人客車後不久，便遭遇了突襲。"
+    },
+    {
+      "word": "fracture",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "rupture",
+        "breakage"
+      ],
+      "zh": "骨折；裂縫",
+      "ipa_uk": "/ˈfræk.tʃər/",
+      "ipa_us": "/ˈfræk.tʃɚ/",
+      "en_ex": "Pathologists testified that the severe skull fractures corresponded directly to blunt impacts delivered by a heavy iron tool.",
+      "zh_ex": "病理學家作證稱，頭骨上的嚴重骨折與沉重鐵製工具造成的鈍擊直接吻合。"
+    },
+    {
+      "word": "in a fit of rage",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "in a sudden fury",
+        "in a burst of anger"
+      ],
+      "zh": "盛怒之下；暴怒之中",
+      "ipa_uk": "/ɪn ə fɪt əv reɪdʒ/",
+      "ipa_us": "/ɪn ə fɪt əv reɪdʒ/",
+      "en_ex": "The defense claimed the fatal blow occurred in a fit of rage, attempting to downplay pre-existing planning.",
+      "zh_ex": "辯方辯稱致命一擊是在盛怒之下造成的，試圖藉此淡化預謀犯罪的成分。"
+    },
+    {
+      "word": "collapse",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "faint",
+        "crumple"
+      ],
+      "zh": "倒下；昏厥",
+      "ipa_uk": "/kəˈlæps/",
+      "ipa_us": "/kəˈlæps/",
+      "en_ex": "The suspect asserted in court that he found the victim collapsed in the vehicle without knowing who struck her.",
+      "zh_ex": "疑犯在法庭上堅稱，他發現受害者倒在車內，自己根本不知道是誰動手襲擊了她。"
+    },
+    {
+      "word": "ball-peen hammer",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "machinist's hammer",
+        "round-peen hammer"
+      ],
+      "zh": "圓頭錘；金工錘",
+      "ipa_uk": "/ˌbɔːl.piːn ˈhæm.ər/",
+      "ipa_us": "/ˌbɑːl.piːn ˈhæm.ɚ/",
+      "en_ex": "Forensic experts recovered DNA matching the defendant on the ball-peen hammer used during the violent assault.",
+      "zh_ex": "法證專家在暴力襲擊中使用的圓頭錘上，採集到了與被告相吻合的 DNA。"
+    },
+    {
+      "word": "contentious",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "combative",
+        "controversial"
+      ],
+      "zh": "具爭議的；充滿火藥味的",
+      "ipa_uk": "/kənˈten.ʃəs/",
+      "ipa_us": "/kənˈten.ʃəs/",
+      "en_ex": "Lawmakers pressed the executive relentlessly throughout the contentious congressional hearing regarding sensitive corporate oversight.",
+      "zh_ex": "在充滿火藥味的國會聽證會上，議員們就敏感的公司監管問題向該高管步步進逼。"
+    },
+    {
+      "word": "leakage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "seepage",
+        "spillover"
+      ],
+      "zh": "外洩；滲漏（物資或技術）",
+      "ipa_uk": "/ˈliː.kɪdʒ/",
+      "ipa_us": "/ˈliː.kɪdʒ/",
+      "en_ex": "Despite stringent trade barriers, complex global supply chains still exhibit inevitable leakages into restricted foreign markets.",
+      "zh_ex": "儘管設有嚴格的貿易壁壘，複雜的全球供應鏈仍不可避免地出現流入受限外國市場的外洩情況。"
+    },
+    {
+      "word": "affiliate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "subsidiary",
+        "associate entity"
+      ],
+      "zh": "附屬公司；關聯機構",
+      "ipa_uk": "/əˈfɪl.i.ət/",
+      "ipa_us": "/əˈfɪl.i.ət/",
+      "en_ex": "Authorities are investigating whether foreign affiliates of multinational tech firms knowingly breached cross-border trade restrictions.",
+      "zh_ex": "當局正在調查跨國科技企業的海外附屬機構是否故意違反了跨境貿易限制。"
+    },
+    {
+      "word": "concede",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "admit",
+        "acknowledge"
+      ],
+      "zh": "（不得不）承認",
+      "ipa_uk": "/kənˈsiːd/",
+      "ipa_us": "/kənˈsiːd/",
+      "en_ex": "Under relentless cross-examination, the technology executive conceded that he failed to report the romance to his directors.",
+      "zh_ex": "在嚴厲的盤問下，這位科技高層不得不承認自己未曾向董事會通報這段戀情。"
+    },
+    {
+      "word": "zero in on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "focus sharply on",
+        "target directly"
+      ],
+      "zh": "鎖定；將焦點集中於",
+      "ipa_uk": "/ˈzɪə.rəʊ ɪn ɒn/",
+      "ipa_us": "/ˈzɪr.oʊ ɪn ɑːn/",
+      "en_ex": "Opposition senators zeroed in on potential conflicts of interest arising from generous political donations made by executives.",
+      "zh_ex": "反對黨參議員將焦點直接鎖定在企業高管巨額政治捐款所引發的潛在利益衝突上。"
+    },
+    {
+      "word": "pave the way for",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "facilitate",
+        "lay the groundwork for"
+      ],
+      "zh": "為……鋪平道路；促進",
+      "ipa_uk": "/peɪv ðə weɪ fɔːr/",
+      "ipa_us": "/peɪv ðə weɪ fɔːr/",
+      "en_ex": "A swift public intervention by presidential allies paved the way for the embattled chief to reclaim leadership.",
+      "zh_ex": "總統盟友迅速發起的公開干預，為這位深陷困境的領袖重奪領導權鋪平了道路。"
+    },
+    {
+      "word": "ballroom",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "6.5",
+      "synonyms": [
+        "dance hall",
+        "banquet hall"
+      ],
+      "zh": "宴會廳；舞廳",
+      "ipa_uk": "/ˈbɔːl.ruːm/",
+      "ipa_us": "/ˈbɑːl.ruːm/",
+      "en_ex": "Records disclosed a substantial corporate grant intended to finance the refurbishment of an expansive diplomatic ballroom.",
+      "zh_ex": "紀錄顯示，有一筆巨額企業捐款旨在資助翻修一間宏偉的外交宴會廳。"
+    },
+    {
+      "word": "saga",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "epic narrative",
+        "drawn-out affair"
+      ],
+      "zh": "一連串漫長事件；長篇傳奇故事",
+      "ipa_uk": "/ˈsɑː.ɡə/",
+      "ipa_us": "/ˈsɑː.ɡə/",
+      "en_ex": "The political saga involving tech espionage and board infighting continues to captivate investors across global markets.",
+      "zh_ex": "這場牽涉科技間諜活動與董事會內鬥的漫長風波，持續吸引著全球市場投資者的目光。"
+    },
+    {
+      "word": "converge",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "intersect",
+        "coincide"
+      ],
+      "zh": "交會；聚集",
+      "ipa_uk": "/kənˈvɜːdʒ/",
+      "ipa_us": "/kənˈvɝːdʒ/",
+      "en_ex": "The inquiry highlights how international security, commercial rivalry, and artificial intelligence converge in contemporary global politics.",
+      "zh_ex": "該調查突顯出國際安全、商業競爭與人工智能如何在當代全球政治中交會在一起。"
+    },
+    {
+      "word": "reverberate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "resonate",
+        "echo"
+      ],
+      "zh": "產生巨大反響；迴響",
+      "ipa_uk": "/rɪˈvɜː.bər.eɪt/",
+      "ipa_us": "/rɪˈvɝː.bə.reɪt/",
+      "en_ex": "Shockwaves from the semiconductor scandal reverberated through equity markets, triggering sharp sell-offs among institutional investors.",
+      "zh_ex": "半導體醜聞帶來的震撼在股市中產生劇烈反響，引發機構投資者急劇拋售。"
+    },
+    {
+      "word": "obtuse",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "8.0",
+      "synonyms": [
+        "imperceptive",
+        "slow-witted"
+      ],
+      "zh": "遲鈍的；愚笨的",
+      "ipa_uk": "/əbˈtʃuːs/",
+      "ipa_us": "/ɑːbˈtuːs/",
+      "en_ex": "Lawmakers expressed incredulity at how such a visionary founder could have been so remarkably obtuse regarding obvious conflicts.",
+      "zh_ex": "國會議員對如此具有遠見的創始人竟會對顯而易見的衝突如此麻木遲鈍，表示難以置信。"
+    },
+    {
+      "word": "commend",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "applaud",
+        "praise"
+      ],
+      "zh": "讚揚；稱讚",
+      "ipa_uk": "/kəˈmend/",
+      "ipa_us": "/kəˈmend/",
+      "en_ex": "Civil society groups commended the committee chairman for demanding comprehensive transparency during the high-stakes interrogation.",
+      "zh_ex": "公民社會團體稱讚委員會主席在這次關係重大的質詢中要求展現徹底的透明度。"
+    },
+    {
+      "word": "conquering hero",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "victorious champion",
+        "triumphant figure"
+      ],
+      "zh": "凱旋英雄",
+      "ipa_uk": "/ˈkɒŋ.kər.ɪŋ ˈhɪə.rəʊ/",
+      "ipa_us": "/ˈkɑːŋ.kɚ.ɪŋ ˈhɪr.oʊ/",
+      "en_ex": "The reinstated founder expected to return as a conquering hero, but instead confronted intense ethical skepticism.",
+      "zh_ex": "這位復職的創辦人原以為能以凱旋英雄的姿態回歸，不料卻面臨嚴重的道德質疑。"
+    },
+    {
+      "word": "skive off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "shirk duty",
+        "play truant"
+      ],
+      "zh": "擅離職守；逃避工作",
+      "ipa_uk": "/skaɪv ɒf/",
+      "ipa_us": "/skaɪv ɑːf/",
+      "en_ex": "Undercover surveillance revealed several municipal inspectors had routinely skived off work to pursue leisure activities during duty hours.",
+      "zh_ex": "臥底監視揭發數名市政巡查員經常在值勤時間擅離職守，從事休閒消遣。"
+    },
+    {
+      "word": "proceeding",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "legal action",
+        "inquest"
+      ],
+      "zh": "程序；法律訴訟",
+      "ipa_uk": "/prəˈsiː.dɪŋ/",
+      "ipa_us": "/proʊˈsiː.dɪŋ/",
+      "en_ex": "Internal disciplinary proceedings were immediately initiated against civil servants caught abusing municipal union leaves for personal gratification.",
+      "zh_ex": "針對被抓到利用公務員工會假期謀取個人玩樂的公務員，內部紀律程序已即刻展開。"
+    },
+    {
+      "word": "undue",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "excessive",
+        "disproportionate"
+      ],
+      "zh": "過度的；不當的",
+      "ipa_uk": "/ʌnˈdjuː/",
+      "ipa_us": "/ʌnˈduː/",
+      "en_ex": "Department heads promised to pursue departmental inquiries vigorously without causing undue interference to ongoing criminal probes.",
+      "zh_ex": "部門首長承諾全力推進部門內部調查，同時避免對正在進行的刑事偵查造成不當干擾。"
+    },
+    {
+      "word": "interdiction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "suspension from duty",
+        "proscription"
+      ],
+      "zh": "停職；阻絕",
+      "ipa_uk": "/ˌɪn.təˈdɪk.ʃən/",
+      "ipa_us": "/ˌɪn.t̬ɚˈdɪk.ʃən/",
+      "en_ex": "The revised framework empowers administrative bodies to enforce immediate interdiction upon staff undergoing serious corruption inquiries.",
+      "zh_ex": "修訂後的機制賦權行政機構，對正在接受嚴重貪腐調查的員工執行即刻停職。"
+    },
+    {
+      "word": "hefty",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "massive",
+        "substantial"
+      ],
+      "zh": "巨額的；可觀的",
+      "ipa_uk": "/ˈhef.ti/",
+      "ipa_us": "/ˈhef.t̬i/",
+      "en_ex": "Tech conglomerates risk paying hefty financial penalties if found negligent in curbing deceptive promotional campaigns.",
+      "zh_ex": "若被裁定在遏制欺詐性推廣宣傳方面存在疏忽，科技巨頭將面臨支付巨額罰金的風險。"
+    },
+    {
+      "word": "executive arm",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "governing apparatus",
+        "administrative organ"
+      ],
+      "zh": "執行機構；行政部門",
+      "ipa_uk": "/ɪɡˈzek.jə.tɪv ɑːm/",
+      "ipa_us": "/ɪɡˈzek.jə.t̬ɪv ɑːrm/",
+      "en_ex": "The European Commission functions as the executive arm of the bloc, actively enforcing digital compliance regulations.",
+      "zh_ex": "歐盟執委會作為該體系的執行機構，積極執行數位合規法規。"
+    },
+    {
+      "word": "malware",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "malicious software",
+        "spyware"
+      ],
+      "zh": "惡意軟體",
+      "ipa_uk": "/ˈmæl.weər/",
+      "ipa_us": "/ˈmæl.wer/",
+      "en_ex": "Unsuspecting internet users clicking fraudulent sponsored links risk contaminating their personal computing devices with harmful malware.",
+      "zh_ex": "毫無戒心的網民點擊詐騙贊助連結，可能會使個人電腦設備感染有害的惡意軟體。"
+    },
+    {
+      "word": "get hooked",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "become addicted",
+        "be captivated"
+      ],
+      "zh": "著迷；上癮",
+      "ipa_uk": "/ɡet hʊkt/",
+      "ipa_us": "/ɡet hʊkt/",
+      "en_ex": "Regulators accused digital platforms of optimizing recommendation algorithms intentionally so vulnerable teenagers get hooked effortlessly.",
+      "zh_ex": "監管機構指控數位平台刻意優化推薦演算法，好讓心智未成熟的青少年不知不覺就此上癮。"
+    },
+    {
+      "word": "amass",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "accumulate",
+        "hoard"
+      ],
+      "zh": "積聚；聚集（大量財富）",
+      "ipa_uk": "/əˈmæs/",
+      "ipa_us": "/əˈmæs/",
+      "en_ex": "The impeached official refuted allegations that she had illegally amassed substantial personal wealth during her tenure.",
+      "zh_ex": "遭到彈劾的官員否認了有關她在任期間非法積聚大量個人財富的指控。"
+    },
+    {
+      "word": "step down",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "resign",
+        "relinquish office"
+      ],
+      "zh": "退位；辭職",
+      "ipa_uk": "/step daʊn/",
+      "ipa_us": "/step daʊn/",
+      "en_ex": "Despite intensifying political outcry from civil rights activists, the vice president adamantly refused to step down.",
+      "zh_ex": "儘管民權活動人士的政治抗議聲浪日益高漲，該副總統仍堅決拒絕辭職下台。"
+    },
+    {
+      "word": "heatwave",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "hot spell",
+        "thermal wave"
+      ],
+      "zh": "熱浪",
+      "ipa_uk": "/ˈhiːt.weɪv/",
+      "ipa_us": "/ˈhiːt.weɪv/",
+      "en_ex": "Meteorological agencies issued emergency alerts across eastern provinces as an unseasonal heatwave shattered longstanding temperature records.",
+      "zh_ex": "隨著反常的熱浪打破長期高溫紀錄，氣象機構在東部各省發布了緊急預警。"
+    },
+    {
+      "word": "bushfire",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "wildfire",
+        "forest blaze"
+      ],
+      "zh": "林區大火；灌木叢火災",
+      "ipa_uk": "/ˈbʊʃ.faɪər/",
+      "ipa_us": "/ˈbʊʃ.faɪr/",
+      "en_ex": "Elevated temperatures accompanied by dry winds severely heightened destructive bushfire risks throughout southeastern Australia this week.",
+      "zh_ex": "本週氣溫飆升加上乾燥大風，嚴重加劇了澳洲東南部毀滅性林區大火的風險。"
+    },
+    {
+      "word": "meteorological",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "climatic",
+        "atmospheric"
+      ],
+      "zh": "氣象的；氣象學的",
+      "ipa_uk": "/ˌmiː.ti.ər.əˈlɒdʒ.ɪ.kəl/",
+      "ipa_us": "/ˌmiː.t̬i.ɚ.əˈlɑː.dʒɪ.kəl/",
+      "en_ex": "The global meteorological agency alerted international governments that supercharged climate shifts would fuel widespread disruption.",
+      "zh_ex": "全球氣象機構警告各國政府，異常加劇的氣候變遷將引發廣泛的混亂局面。"
+    },
+    {
+      "word": "guiding principle",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "cardinal rule",
+        "core tenet"
+      ],
+      "zh": "指導原則；方針",
+      "ipa_uk": "/ˈɡaɪ.dɪŋ ˈprɪn.sə.pəl/",
+      "ipa_us": "/ˈɡaɪ.dɪŋ ˈprɪn.sə.pəl/",
+      "en_ex": "The constitution stands as the ultimate guiding principle underpinning sound administration and public confidence in modern societies.",
+      "zh_ex": "憲法是鞏固現代社會健全行政管理與公眾信心的最高指導原則。"
+    },
+    {
+      "word": "consciously",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "deliberately",
+        "mindfully"
+      ],
+      "zh": "自覺地；有意識地",
+      "ipa_uk": "/ˈkɒn.ʃəs.li/",
+      "ipa_us": "/ˈkɑːn.ʃəs.li/",
+      "en_ex": "Citizens are encouraged to consciously respect institutional frameworks to preserve societal equilibrium and legal integrity.",
+      "zh_ex": "公眾受促自覺尊重體制架構，以維護社會平衡與法治尊嚴。"
+    },
+    {
+      "word": "in accordance with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "in compliance with",
+        "conforming to"
+      ],
+      "zh": "依照；與……一致",
+      "ipa_uk": "/ɪn əˈkɔː.dəns wɪð/",
+      "ipa_us": "/ɪn əˈkɔːr.dəns wɪð/",
+      "en_ex": "Civil servants must discharge their administrative duties strictly in accordance with statutory guidelines and ethical benchmarks.",
+      "zh_ex": "公務人員必須嚴格依照法定指引和道德標準履行其行政職責。"
+    },
+    {
+      "word": "reschedule",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "6.5",
+      "synonyms": [
+        "rearrange",
+        "defer"
+      ],
+      "zh": "重新安排時間；改期",
+      "ipa_uk": "/ˌriːˈʃedʒ.uːl/",
+      "ipa_us": "/ˌriːˈskedʒ.uːl/",
+      "en_ex": "Broadcasters announced that regular evening current affairs coverage would be temporarily rescheduled due to breaking news.",
+      "zh_ex": "電視台宣布，由於插播突發新聞，晚間例行時事報導的時間將暫時改期。"
+    }
+  ]
+}
