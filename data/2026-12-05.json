@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-05",
+  "video_id": "Rn783gSlF4M",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "美軍戰機霍爾木茲海峽墜毀飛行員獲救 美軍再摧毀無人艇 (US fighter jet crashes near Strait of Hormuz as military intercepts explosive sea drone)",
+    "特朗普出席台積電亞利桑那新廠動工禮 盛讚半導體產業 (Trump attends groundbreaking ceremony of TSMC chip plant in Arizona)",
+    "美國移民執法人員得州商場開槍傷人 引發濫用武力質疑 (ICE officer shoots man during pursuit at Texas mall amid immigration crackdown)",
+    "前國安顧問博爾頓洩密罪成 判囚六個月 (Former national security adviser John Bolton sentenced to six months for leaking classified files)",
+    "真主黨支持者貝魯特示威引發衝突 黎巴嫩軍方拘捕多人 (Hezbollah supporters clash with Lebanese forces in Beirut over weapons case)",
+    "中九龍幹線九龍灣段即將通車 運輸署籲市民預早規劃行程 (Kowloon Bay section of Central Kowloon Bypass opens to improve commuting efficiency)",
+    "香港會計師公會遭網絡攻擊洩私隱 政府擬修例引入行政罰款 (HKICPA hit by cyber attack as government proposes privacy law amendment)",
+    "青山醫院創院65載辦開放日 增設體驗館推廣精神健康 (Castle Peak Hospital holds open day for 65th anniversary to promote mental health awareness)"
+  ],
+  "items": [
+    {
+      "word": "under investigation",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "under scrutiny",
+        "being probed"
+      ],
+      "zh": "正在調查中",
+      "ipa_uk": "/ˈʌn.dər ɪnˌves.tɪˈɡeɪ.ʃən/",
+      "ipa_us": "/ˈʌn.dɚ ɪnˌves.təˈɡeɪ.ʃən/",
+      "en_ex": "The exact cause of the military aircraft crash remains under investigation by defense officials.",
+      "zh_ex": "國防官員表示，這架軍用軍機墜毀的確切原因目前仍在調查中。"
+    },
+    {
+      "word": "explosive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "volatile",
+        "detonating"
+      ],
+      "zh": "爆炸性的；易爆的",
+      "ipa_uk": "/ɪkˈspləʊ.sɪv/",
+      "ipa_us": "/ɪkˈsploʊ.sɪv/",
+      "en_ex": "Naval forces intercepted an unmanned vessel carrying explosive materials intended to disrupt shipping routes.",
+      "zh_ex": "海軍部隊攔截了一艘載有爆炸物、企圖破壞航運路線的無人船隻。"
+    },
+    {
+      "word": "impose",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "enforce",
+        "inflict"
+      ],
+      "zh": "實施；強制推行",
+      "ipa_uk": "/ɪmˈpəʊz/",
+      "ipa_us": "/ɪmˈpoʊz/",
+      "en_ex": "The coalition decided to impose strict trade restrictions to curb foreign maritime aggression effectively.",
+      "zh_ex": "聯軍決定實施嚴格的貿易限制，以有效遏制外國的海上侵略行為。"
+    },
+    {
+      "word": "squeeze",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "constrict",
+        "cripple"
+      ],
+      "zh": "施壓；擠壓（經濟）",
+      "ipa_uk": "/skwiːz/",
+      "ipa_us": "/skwiːz/",
+      "en_ex": "Tight economic measures continue to squeeze the nation's revenues and halt industrial growth.",
+      "zh_ex": "緊縮的經濟措施持續擠壓該國收入，並阻礙了工業增長。"
+    },
+    {
+      "word": "groundbreaking ceremony",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "commencement event",
+        "turning of the sod"
+      ],
+      "zh": "動工典禮；奠基儀式",
+      "ipa_uk": "/ˈɡraʊndˌbreɪ.kɪŋ ˈser.ɪ.mə.ni/",
+      "ipa_us": "/ˈɡraʊndˌbreɪ.kɪŋ ˈser.ə.moʊ.ni/",
+      "en_ex": "Dignitaries gathered at the groundbreaking ceremony to celebrate the construction of the microchip factory.",
+      "zh_ex": "政要們齊聚動工典禮，共同慶祝這座晶片製造廠的開工建設。"
+    },
+    {
+      "word": "draw focus on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "highlight",
+        "accentuate"
+      ],
+      "zh": "吸引焦點至；強調",
+      "ipa_uk": "/drɔː ˈfəʊ.kəs ɒn/",
+      "ipa_us": "/drɑː ˈfoʊ.kəs ɑːn/",
+      "en_ex": "The president aimed to draw focus on technological innovation and domestic manufacturing investments.",
+      "zh_ex": "總統旨在將外界焦點吸引至技術創新和本土製造業投資上。"
+    },
+    {
+      "word": "forge",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "shape",
+        "build"
+      ],
+      "zh": "開創；締造",
+      "ipa_uk": "/fɔːdʒ/",
+      "ipa_us": "/fɔːrdʒ/",
+      "en_ex": "Government leaders pledged that advanced future industries would be forged through local talent.",
+      "zh_ex": "政府領袖承諾，未來的先進產業將依靠本土人才來開創締造。"
+    },
+    {
+      "word": "seismic shift",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "radical transformation",
+        "fundamental change"
+      ],
+      "zh": "重大劇變；翻天覆地的轉變",
+      "ipa_uk": "/ˈsaɪz.mɪk ʃɪft/",
+      "ipa_us": "/ˈsaɪz.mɪk ʃɪft/",
+      "en_ex": "The expansion of domestic semiconductor production marks a seismic shift in global supply chains.",
+      "zh_ex": "本土半導體生產的擴張，標誌著全球供應鏈發生了翻天覆地的劇變。"
+    },
+    {
+      "word": "falter",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "stumble",
+        "weaken"
+      ],
+      "zh": "動搖；衰退",
+      "ipa_uk": "/ˈfɒl.tər/",
+      "ipa_us": "/ˈfɑːl.tɚ/",
+      "en_ex": "Without visionary leadership, even the most prosperous tech enterprises could begin to falter.",
+      "zh_ex": "若缺乏具前瞻性的領導，即便是最繁榮的科技企業也可能開始衰退。"
+    },
+    {
+      "word": "vital",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "indispensable",
+        "crucial"
+      ],
+      "zh": "至關重要的；生死攸關的",
+      "ipa_uk": "/ˈvaɪ.təl/",
+      "ipa_us": "/ˈvaɪ.t̬əl/",
+      "en_ex": "Maintaining domestic production of microprocessors is vital for protecting national economic security.",
+      "zh_ex": "維持微處理器的本土生產，對於保障國家經濟安全至關重要。"
+    },
+    {
+      "word": "pursue",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "chase",
+        "track"
+      ],
+      "zh": "追捕；追逐",
+      "ipa_uk": "/pəˈsjuː/",
+      "ipa_us": "/pɚˈsuː/",
+      "en_ex": "Federal agents attempted to pursue the suspect across a crowded shopping center parking lot.",
+      "zh_ex": "聯邦執法人員試圖在擁擠的購物中心停車場內追捕該名嫌疑人。"
+    },
+    {
+      "word": "in a string of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "in a series of",
+        "in a succession of"
+      ],
+      "zh": "一連串的",
+      "ipa_uk": "/ɪn ə strɪŋ ɒv/",
+      "ipa_us": "/ɪn ə strɪŋ əv/",
+      "en_ex": "The confrontation is the latest incident in a string of controversial law enforcement shootings.",
+      "zh_ex": "這次對峙是一連串引發爭議的執法開槍事件中的最新一起。"
+    },
+    {
+      "word": "impunity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "immunity",
+        "exemption"
+      ],
+      "zh": "免除懲罰；肆無忌憚",
+      "ipa_uk": "/ɪmˈpjuː.nə.ti/",
+      "ipa_us": "/ɪmˈpjuː.nə.t̬i/",
+      "en_ex": "Community leaders complained that armed immigration officers were patrolling neighborhood streets with impunity.",
+      "zh_ex": "社區領袖抱怨武裝移民官員在街區巡邏時肆無忌憚、不受制約。"
+    },
+    {
+      "word": "bleed out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "hemorrhage",
+        "lose blood fatally"
+      ],
+      "zh": "失血過多；流血致死",
+      "ipa_uk": "/bliːd aʊt/",
+      "ipa_us": "/bliːd aʊt/",
+      "en_ex": "Paramedics rushed to help the injured pedestrian before he could bleed out on the pavement.",
+      "zh_ex": "救護人員緊急趕赴現場救助傷者，以免他在人行道上失血過多。"
+    },
+    {
+      "word": "warrant",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "authorization",
+        "subpoena"
+      ],
+      "zh": "搜查令；拘捕令",
+      "ipa_uk": "/ˈwɒr.ənt/",
+      "ipa_us": "/ˈwɔːr.ənt/",
+      "en_ex": "Local officials questioned whether agents had secured a proper arrest warrant before the operation.",
+      "zh_ex": "地方官員質疑執法人員在採取行動前是否已取得合法的逮捕令。"
+    },
+    {
+      "word": "torso",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "trunk",
+        "midsection"
+      ],
+      "zh": "軀幹",
+      "ipa_uk": "/ˈtɔː.səʊ/",
+      "ipa_us": "/ˈtɔːr.soʊ/",
+      "en_ex": "The victim sustained serious injuries after receiving a severe gunshot wound to the upper torso.",
+      "zh_ex": "受害者上半身軀幹遭受嚴重槍傷，傷勢十分嚴重。"
+    },
+    {
+      "word": "decry",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "denounce",
+        "condemn"
+      ],
+      "zh": "公開譴責；斥責",
+      "ipa_uk": "/dɪˈkraɪ/",
+      "ipa_us": "/dɪˈkraɪ/",
+      "en_ex": "Legal scholars decried the reckless mishandling of classified documents as a hazard to defense.",
+      "zh_ex": "法律學者公開斥責不負責任處置機密文件的行為危及國防安全。"
+    },
+    {
+      "word": "reckless",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "rash",
+        "heedless"
+      ],
+      "zh": "魯莽的；不計後果的",
+      "ipa_uk": "/ˈrek.ləs/",
+      "ipa_us": "/ˈrek.ləs/",
+      "en_ex": "The defendant was criticized for reckless behavior that compromised sensitive state intelligence.",
+      "zh_ex": "被告因危及敏感國家情報的魯莽行為而遭到強烈批評。"
+    },
+    {
+      "word": "probation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "conditional release",
+        "suspended sentence"
+      ],
+      "zh": "緩刑；緩刑期",
+      "ipa_uk": "/prəˈbeɪ.ʃən/",
+      "ipa_us": "/proʊˈbeɪ.ʃən/",
+      "en_ex": "Defense lawyers pleaded for probation rather than an immediate custodial prison term.",
+      "zh_ex": "辯方律師請求判處緩刑，而非立即執行監禁刑罰。"
+    },
+    {
+      "word": "incarceration",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "imprisonment",
+        "detention"
+      ],
+      "zh": "監禁；下獄",
+      "ipa_uk": "/ɪnˌkɑː.sərˈeɪ.ʃən/",
+      "ipa_us": "/ɪnˌkɑːr.səˈreɪ.ʃən/",
+      "en_ex": "The court ruled that six months of incarceration was necessary to reflect the seriousness of the breach.",
+      "zh_ex": "法院裁定六個月的監禁是必要的，以體現該違法行為的嚴重性。"
+    },
+    {
+      "word": "remorse",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "contrition",
+        "repentance"
+      ],
+      "zh": "悔恨；懊悔",
+      "ipa_uk": "/rɪˈmɔːs/",
+      "ipa_us": "/rɪˈmɔːrs/",
+      "en_ex": "The former official expressed genuine remorse for failing to protect confidential data adequately.",
+      "zh_ex": "這位前官員對未能充分保護機密數據表達了真誠的悔意。"
+    },
+    {
+      "word": "adversary",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "rival",
+        "opponent"
+      ],
+      "zh": "對手；敵對國家",
+      "ipa_uk": "/ˈæd.və.sər.i/",
+      "ipa_us": "/ˈæd.vɚ.ser.i/",
+      "en_ex": "Governments must constantly safeguard sensitive defense materials against hostile foreign adversaries.",
+      "zh_ex": "各國政府必須時刻保護敏感防務物資，防止敵對外國勢力獲取。"
+    },
+    {
+      "word": "referral",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "transferral",
+        "delegation"
+      ],
+      "zh": "移交；轉介",
+      "ipa_uk": "/rɪˈfɜː.rəl/",
+      "ipa_us": "/rɪˈfɝː.əl/",
+      "en_ex": "The referral of the contentious arms smuggling case to a higher tribunal sparked fierce protests.",
+      "zh_ex": "這起爭議嚴重的軍火走私案被移交至更高審判機關，引發了激烈抗議。"
+    },
+    {
+      "word": "offense",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "crime",
+        "infraction"
+      ],
+      "zh": "犯罪；違法行為",
+      "ipa_uk": "/əˈfens/",
+      "ipa_us": "/əˈfens/",
+      "en_ex": "Specialized courts were established to handle severe offenses against national security and public order.",
+      "zh_ex": "設立專門法庭旨在審理危害國家安全及公共秩序的嚴重犯罪。"
+    },
+    {
+      "word": "militant",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "belligerent",
+        "combative"
+      ],
+      "zh": "好戰的；激進武裝的",
+      "ipa_uk": "/ˈmɪl.ɪ.tənt/",
+      "ipa_us": "/ˈmɪl.ə.tənt/",
+      "en_ex": "Armed factions affiliated with militant organizations staged roadblocks throughout the capital.",
+      "zh_ex": "隸屬於激進武裝組織的武裝派系在整個首都設立了路障。"
+    },
+    {
+      "word": "confrontation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "clash",
+        "conflict"
+      ],
+      "zh": "對抗；衝突",
+      "ipa_uk": "/ˌkɒn.frʌnˈteɪ.ʃən/",
+      "ipa_us": "/ˌkɑːn.frənˈteɪ.ʃən/",
+      "en_ex": "The ongoing military confrontation has disrupted normal civilian life across the metropolitan district.",
+      "zh_ex": "持續不斷的軍事對抗嚴重擾亂了大都會區平民的正常生活。"
+    },
+    {
+      "word": "detain",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "apprehend",
+        "custodialize"
+      ],
+      "zh": "拘留；扣留",
+      "ipa_uk": "/dɪˈteɪn/",
+      "ipa_us": "/dɪˈteɪn/",
+      "en_ex": "Soldiers managed to detain several suspects accused of hurling explosive projectiles at checkpoints.",
+      "zh_ex": "士兵成功拘留了數名被控向檢查站投擲爆炸物的嫌疑人。"
+    },
+    {
+      "word": "disarm",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "demilitarize",
+        "decommission weapons"
+      ],
+      "zh": "解除武裝；繳械",
+      "ipa_uk": "/dɪˈsɑːm/",
+      "ipa_us": "/dɪˈsɑːrm/",
+      "en_ex": "International negotiators urged the insurgent forces to disarm and participate in peaceful governance.",
+      "zh_ex": "國際談判代表敦促叛亂武裝力量解除武裝，參與和平治理。"
+    },
+    {
+      "word": "commissioning",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "inauguration",
+        "operational launch"
+      ],
+      "zh": "啟用；投產運作",
+      "ipa_uk": "/kəˈmɪʃ.ən.ɪŋ/",
+      "ipa_us": "/kəˈmɪʃ.ən.ɪŋ/",
+      "en_ex": "Officials celebrated the commissioning of the modern bypass with a ceremony on an open-top bus.",
+      "zh_ex": "官員們在一輛開篷巴士上舉行儀式，慶祝這條現代化繞道正式啟用。"
+    },
+    {
+      "word": "interchange",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "junction",
+        "intersection"
+      ],
+      "zh": "交流道；交匯處",
+      "ipa_uk": "/ˈɪn.tə.tʃeɪndʒ/",
+      "ipa_us": "/ˈɪn.t̬ɚ.tʃeɪndʒ/",
+      "en_ex": "Drivers can easily transition between major expressways using the newly constructed multi-level interchange.",
+      "zh_ex": "駕駛者可利用新建的多層交匯處，在各主要快速公路之間輕鬆切換。"
+    },
+    {
+      "word": "commuting",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "traveling to work",
+        "journeying"
+      ],
+      "zh": "通勤；上下班往返",
+      "ipa_uk": "/kəˈmjuː.tɪŋ/",
+      "ipa_us": "/kəˈmjuː.t̬ɪŋ/",
+      "en_ex": "Opening the tunnel significantly cuts down commuting time between residential hubs and business zones.",
+      "zh_ex": "隧道的開通大幅減少了住宅聚集區與商業區之間的通勤時間。"
+    },
+    {
+      "word": "strategic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "tactical",
+        "calculated"
+      ],
+      "zh": "具戰略意義的；關鍵的",
+      "ipa_uk": "/strəˈtiː.dʒɪk/",
+      "ipa_us": "/strəˈtiː.dʒɪk/",
+      "en_ex": "The administration promised to accelerate strategic infrastructure projects to enhance future city logistics.",
+      "zh_ex": "政府承諾加速推進具戰略意義的基建工程，以提升未來的城市物流。"
+    },
+    {
+      "word": "competitiveness",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "market edge",
+        "rivalry capability"
+      ],
+      "zh": "競爭力",
+      "ipa_uk": "/kəmˈpet.ɪ.tɪv.nəs/",
+      "ipa_us": "/kəmˈpet̬.ə.t̬ɪv.nəs/",
+      "en_ex": "Upgrading arterial highway networks is expected to bolster the territory's long-term economic competitiveness.",
+      "zh_ex": "升級幹線公路網絡預計將鞏固該地區長遠的經濟競爭力。"
+    },
+    {
+      "word": "span",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "extend across",
+        "stretch over"
+      ],
+      "zh": "跨越；延伸涵蓋",
+      "ipa_uk": "/spæn/",
+      "ipa_us": "/spæn/",
+      "en_ex": "The newly unified highway route will span more than a dozen kilometers across the metropolitan area.",
+      "zh_ex": "這條新貫通的公路幹線將橫跨整個都會區十多公里。"
+    },
+    {
+      "word": "reroute",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "divert",
+        "redirect"
+      ],
+      "zh": "改道；調整路線",
+      "ipa_uk": "/ˌriːˈruːt/",
+      "ipa_us": "/ˌriːˈraʊt/",
+      "en_ex": "Transport authorities will reroute multiple public bus services to utilize the newly opened tunnel.",
+      "zh_ex": "交通部門將調整多條公共巴士路線，以途經這條新開通的隧道。"
+    },
+    {
+      "word": "in a rush",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "in a hurry",
+        "pressed for time"
+      ],
+      "zh": "趕時間；匆忙",
+      "ipa_uk": "/ɪn ə rʌʃ/",
+      "ipa_us": "/ɪn ə rʌʃ/",
+      "en_ex": "Commuters who find themselves in a rush during morning peak hours will benefit from the express route.",
+      "zh_ex": "早高峰時段趕時間的通勤族將從這條快速路線中受惠。"
+    },
+    {
+      "word": "set aside",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "allocate",
+        "reserve"
+      ],
+      "zh": "預留；騰出",
+      "ipa_uk": "/set əˈsaɪd/",
+      "ipa_us": "/set əˈsaɪd/",
+      "en_ex": "Motorists are advised to set aside extra journey time while adjusting to the altered traffic arrangements.",
+      "zh_ex": "建議駕駛人士在適應新的交通安排期間預留額外的出行時間。"
+    },
+    {
+      "word": "dark web",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "encrypted network",
+        "hidden web"
+      ],
+      "zh": "暗網",
+      "ipa_uk": "/ˌdɑːk ˈweb/",
+      "ipa_us": "/ˌdɑːrk ˈweb/",
+      "en_ex": "Cybersecurity researchers discovered that confidential account records were being auctioned on the dark web.",
+      "zh_ex": "網絡安全研究人員發現，機密帳戶記錄正在暗網上被拍賣。"
+    },
+    {
+      "word": "correspondence",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "communication",
+        "mail"
+      ],
+      "zh": "通信地址；往來信函",
+      "ipa_uk": "/ˌkɒr.ɪˈspɒn.dəns/",
+      "ipa_us": "/ˌkɔːr.əˈspɑːn.dəns/",
+      "en_ex": "The compromised files exposed client phone numbers, identifications, and formal correspondence addresses.",
+      "zh_ex": "外洩的文件洩露了客戶的電話號碼、身分證件和正式通信地址。"
+    },
+    {
+      "word": "privacy commissioner",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "data ombudsman",
+        "data regulator"
+      ],
+      "zh": "私隱專員",
+      "ipa_uk": "/ˈprɪv.ə.si kəˈmɪʃ.ən.ər/",
+      "ipa_us": "/ˈpraɪ.və.si kəˈmɪʃ.ən.ɚ/",
+      "en_ex": "The privacy commissioner initiated a formal probe into the unexpected institutional information breach.",
+      "zh_ex": "私隱專員已對這起突發的機構信息外洩事件展開正式調查。"
+    },
+    {
+      "word": "ordinance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "statute",
+        "regulation"
+      ],
+      "zh": "條例；法規",
+      "ipa_uk": "/ˈɔː.dɪ.nəns/",
+      "ipa_us": "/ˈɔːr.dən.əns/",
+      "en_ex": "Lawmakers intend to amend the existing data protection ordinance to punish negligent corporate users.",
+      "zh_ex": "議員們打算修訂現行數據保護條例，以懲處有疏忽行為的企業用戶。"
+    },
+    {
+      "word": "tiered",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "graduated",
+        "hierarchical"
+      ],
+      "zh": "分級的；梯級式的",
+      "ipa_uk": "/tɪəd/",
+      "ipa_us": "/tɪrd/",
+      "en_ex": "Officials proposed a tiered penalty mechanism where fines are calculated based on organizational revenue.",
+      "zh_ex": "官員們提出了一項分級罰款機制，罰金將根據機構營收規模進行計算。"
+    },
+    {
+      "word": "psychiatric",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "mental health",
+        "psychological"
+      ],
+      "zh": "精神病學的；精神科的",
+      "ipa_uk": "/ˌsaɪ.kiˈæt.rɪk/",
+      "ipa_us": "/ˌsaɪ.kiˈæt.rɪk/",
+      "en_ex": "The historic psychiatric hospital welcomed public visitors to destigmatize treatments for emotional illnesses.",
+      "zh_ex": "這家歷史悠久的精神科醫院迎來公眾參觀，以消除大眾對情緒病治療的偏見。"
+    },
+    {
+      "word": "intellectual disability",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "cognitive impairment",
+        "mental handicap"
+      ],
+      "zh": "智力障礙；弱智",
+      "ipa_uk": "/ˌɪn.təlˈek.tʃu.əl ˌdɪs.əˈbɪl.ə.ti/",
+      "ipa_us": "/ˌɪn.t̬əlˈek.tʃu.əl ˌdɪs.əˈbɪl.ə.t̬i/",
+      "en_ex": "Specialized vocational training helps individuals diagnosed with intellectual disability live productive lives.",
+      "zh_ex": "專業的職業培訓幫助確診智力障礙的人士過上有意義的生活。"
+    },
+    {
+      "word": "art therapy",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "expressive therapy",
+        "creative healing"
+      ],
+      "zh": "藝術治療",
+      "ipa_uk": "/ˈɑːt ˌθer.ə.pi/",
+      "ipa_us": "/ˈɑːrt ˌθer.ə.pi/",
+      "en_ex": "Medical staff regularly use art therapy to encourage recovering patients to express complex feelings.",
+      "zh_ex": "醫護人員經常運用藝術治療，鼓勵康復中的患者表達複雜的情感。"
+    },
+    {
+      "word": "discharge",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "release",
+        "dismissal"
+      ],
+      "zh": "出院；釋放",
+      "ipa_uk": "/ˈdɪs.tʃɑːdʒ/",
+      "ipa_us": "/ˈdɪs.tʃɑːrdʒ/",
+      "en_ex": "Before hospital discharge, rehabilitating patients undergo targeted social adaptation assessments.",
+      "zh_ex": "在獲准出院之前，康復中的患者會接受針對性的社會適應能力評估。"
+    },
+    {
+      "word": "reintegrate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "assimilate back",
+        "re-establish"
+      ],
+      "zh": "重新融入（社會）",
+      "ipa_uk": "/riːˈɪn.tɪ.ɡreɪt/",
+      "ipa_us": "/riːˈɪn.t̬ə.ɡreɪt/",
+      "en_ex": "Supportive living programs assist former psychiatric patients to reintegrate smoothly into local communities.",
+      "zh_ex": "支援性生活項目協助前精神科病患順利重新融入當地社區。"
+    },
+    {
+      "word": "psychosis",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "8.0",
+      "synonyms": [
+        "mental derangement",
+        "severe mental disturbance"
+      ],
+      "zh": "精神病；思覺失調",
+      "ipa_uk": "/saɪˈkəʊ.sɪs/",
+      "ipa_us": "/saɪˈkoʊ.sɪs/",
+      "en_ex": "Advanced interactive simulations allow healthy individuals to experience sensory effects linked to psychosis.",
+      "zh_ex": "先進的互動模擬技術使健康人群能夠親身體驗與思覺失調相關的感官效應。"
+    },
+    {
+      "word": "hallucination",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "delusion",
+        "phantom sensation"
+      ],
+      "zh": "幻覺；幻聽幻視",
+      "ipa_uk": "/həˌluː.sɪˈneɪ.ʃən/",
+      "ipa_us": "/həˌluː.səˈneɪ.ʃən/",
+      "en_ex": "The simulation project illustrates how distressing experiencing a sudden auditory hallucination can be.",
+      "zh_ex": "該模擬項目展示了經歷突發性幻聽時會是多麼令人痛苦不安。"
+    },
+    {
+      "word": "inclusive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "welcoming",
+        "all-embracing"
+      ],
+      "zh": "包容的；兼收並蓄的",
+      "ipa_uk": "/ɪnˈkluː.sɪv/",
+      "ipa_us": "/ɪnˈkluː.sɪv/",
+      "en_ex": "Healthcare advocates urged residents to maintain an open and inclusive attitude toward mental health recovery.",
+      "zh_ex": "醫療倡導者敦促居民對精神健康康復者抱持開放與包容的態度。"
+    }
+  ]
+}
