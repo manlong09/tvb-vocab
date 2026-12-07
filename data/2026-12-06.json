@@ -1,0 +1,815 @@
+{
+  "date": "2026-12-06",
+  "video_id": "otbGNk0GqyI",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "中九龍幹線九龍灣段正式通車 (Central Kowloon Route Kowloon Bay section opens to traffic)",
+    "警方指黑客整合外洩個案以高價售予詐騙集團 (Police say hackers compile leaked data to sell to scam rings)",
+    "胡達堡槍擊案死囚遭行刑隊槍決 (Fort Hood shooter executed by firing squad in Texas)",
+    "印尼東爪哇市場凌晨倒塌釀至少三死 (Section of market building collapses in East Java, killing at least three)",
+    "天文台錄得攝氏24.4度刷新12月最高最低氣溫紀錄 (Observatory records highest minimum December temperature at 24.4°C)",
+    "前南韓副總理李周浩專訪倡導教育重視人際連結 (Former South Korean education minister promotes relational intelligence in education)"
+  ],
+  "items": [
+    {
+      "word": "trunk route",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "arterial road",
+        "major thoroughfare"
+      ],
+      "zh": "幹線公路；交通主幹道",
+      "ipa_uk": "/trʌŋk ruːt/",
+      "ipa_us": "/trʌŋk raʊt/",
+      "en_ex": "The new east-west trunk route has significantly improved cross-harbor connectivity during morning peak hours.",
+      "zh_ex": "這條全新的東西主幹線顯著改善了早高峰期間的過海交通連繫。"
+    },
+    {
+      "word": "compile",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "assemble",
+        "collate"
+      ],
+      "zh": "彙整；編撰",
+      "ipa_uk": "/kəmˈpaɪl/",
+      "ipa_us": "/kəmˈpaɪl/",
+      "en_ex": "Investigators discovered that cybercriminals were compiling sensitive customer profiles to resell on illicit underground markets.",
+      "zh_ex": "調查人員發現網絡犯罪分子正彙整敏感的客戶檔案，以便在非法地下市場轉售。"
+    },
+    {
+      "word": "firing squad",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "execution squad",
+        "firing party"
+      ],
+      "zh": "行刑隊；行刑槍決隊",
+      "ipa_uk": "/ˈfaɪə.rɪŋ skwɒd/",
+      "ipa_us": "/ˈfaɪr.ɪŋ skwɑːd/",
+      "en_ex": "The convicted military officer was put to death by a firing squad despite last-minute legal petitions.",
+      "zh_ex": "儘管提出了最後一刻的法律請願，該名定罪軍官仍遭行刑隊槍決處決。"
+    },
+    {
+      "word": "fork",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "junction",
+        "bifurcation"
+      ],
+      "zh": "岔路口；分岔處",
+      "ipa_uk": "/fɔːk/",
+      "ipa_us": "/fɔːrk/",
+      "en_ex": "Several drivers became confused at the highway fork due to the recently updated overhead directional signs.",
+      "zh_ex": "由於最近更新的高架方向指示牌，幾名駕駛在公路岔路口感到困惑。"
+    },
+    {
+      "word": "signage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "traffic signs",
+        "road markings"
+      ],
+      "zh": "標誌；路標系統",
+      "ipa_uk": "/ˈsaɪ.nɪdʒ/",
+      "ipa_us": "/ˈsaɪ.nɪdʒ/",
+      "en_ex": "Clear roadside signage is essential for preventing motorists from taking erroneous exits in complex tunnels.",
+      "zh_ex": "清晰的路旁標誌對於防止駕駛在複雜的隧道中走錯出口至關重要。"
+    },
+    {
+      "word": "traffic cone",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "pylon",
+        "safety cone"
+      ],
+      "zh": "交通錐；路雪糕筒",
+      "ipa_uk": "/ˈtræf.ɪk kəʊn/",
+      "ipa_us": "/ˈtræf.ɪk koʊn/",
+      "en_ex": "Highway workers set up bright orange traffic cones to guide vehicles safely away from the maintenance zone.",
+      "zh_ex": "公路養護工人擺放鮮橙色的交通錐，引導車輛安全避開維修區域。"
+    },
+    {
+      "word": "adequate",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "sufficient",
+        "satisfactory"
+      ],
+      "zh": "足夠的；合格的",
+      "ipa_uk": "/ˈæd.ə.kwət/",
+      "ipa_us": "/ˈæd.ə.kwət/",
+      "en_ex": "Engineers confirmed that directional signals inside the newly completed bypass were adequate for driver navigation.",
+      "zh_ex": "工程師確認新建成繞道內的指示信號足夠指引駕駛順利通行。"
+    },
+    {
+      "word": "nuisance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "annoyance",
+        "disturbance"
+      ],
+      "zh": "滋擾；討厭的事物",
+      "ipa_uk": "/ˈnjuː.səns/",
+      "ipa_us": "/ˈnuː.səns/",
+      "en_ex": "Excessive noise and unwanted sightseers created a severe public nuisance for the rural village residents.",
+      "zh_ex": "過度的噪音和不受歡迎的觀光客給這座鄉村居民帶來了嚴重的公共滋擾。"
+    },
+    {
+      "word": "joss paper",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "ghost money",
+        "incense paper"
+      ],
+      "zh": "冥紙；紙錢",
+      "ipa_uk": "/ˈdʒɒs ˌpeɪ.pər/",
+      "ipa_us": "/ˈdʒɑːs ˌpeɪ.pɚ/",
+      "en_ex": "Burning joss paper outside residential blocks late at night caused deep distress and annoyance to local neighbors.",
+      "zh_ex": "深夜在住宅大樓外焚燒冥紙對當地鄰居造成了極大的困擾與不安。"
+    },
+    {
+      "word": "take a hit",
+      "type": "phrase",
+      "pos": "v. phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "suffer a blow",
+        "decline"
+      ],
+      "zh": "遭受打擊；受到負面影響",
+      "ipa_uk": "/teɪk ə hɪt/",
+      "ipa_us": "/teɪk ə hɪt/",
+      "en_ex": "Property values in the neighborhood took a hit following sensationalized media reports of violent crimes.",
+      "zh_ex": "在暴力犯罪遭到媒體大肆渲染報導後，該社區的物業估值遭受了打擊。"
+    },
+    {
+      "word": "recoverable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "retrievable",
+        "reclaimable"
+      ],
+      "zh": "（法律上）可追討的；可收回的",
+      "ipa_uk": "/rɪˈkʌv.ər.ə.bəl/",
+      "ipa_us": "/rɪˈkʌv.ɚ.ə.bəl/",
+      "en_ex": "Legal experts clarified that purely psychological losses are seldom recoverable in tort cases without tangible harm.",
+      "zh_ex": "法律專家澄清，若無實質損害，純粹的心理損失在侵權訴訟中極少能獲得追償。"
+    },
+    {
+      "word": "tort law",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "civil liability law",
+        "law of torts"
+      ],
+      "zh": "侵權行為法",
+      "ipa_uk": "/tɔːt lɔː/",
+      "ipa_us": "/tɔːrt lɑː/",
+      "en_ex": "Under tort law, plaintiffs must establish a direct causal link between the defendant's conduct and their financial loss.",
+      "zh_ex": "根據侵權法，原告必須確立被告的行為與其經濟損失之間存在直接因果關係。"
+    },
+    {
+      "word": "unabated",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "relentless",
+        "undiminished"
+      ],
+      "zh": "未減退的；毫無衰減的",
+      "ipa_uk": "/ˌʌn.əˈbeɪ.tɪd/",
+      "ipa_us": "/ˌʌn.əˈbeɪ.t̬ɪd/",
+      "en_ex": "Targeted cyberattacks on regional infrastructure have continued unabated throughout the past three months.",
+      "zh_ex": "針對區域基礎設施的定向網絡攻擊在過去三個月內持續發生，絲毫沒有減退跡象。"
+    },
+    {
+      "word": "agentic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "8.0",
+      "synonyms": [
+        "autonomous",
+        "action-oriented"
+      ],
+      "zh": "具自主行動能力的；代理式的",
+      "ipa_uk": "/eɪˈdʒen.tɪk/",
+      "ipa_us": "/eɪˈdʒen.tɪk/",
+      "en_ex": "The evolution toward agentic artificial intelligence enables automated systems to execute complex attack sequences independently.",
+      "zh_ex": "向代理式人工智能的演進使自動化系統能夠獨立執行複雜的攻擊步驟。"
+    },
+    {
+      "word": "watertight",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "foolproof",
+        "flawless"
+      ],
+      "zh": "嚴密的；無懈可擊的",
+      "ipa_uk": "/ˈwɔː.tə.taɪt/",
+      "ipa_us": "/ˈwɑː.t̬ɚ.taɪt/",
+      "en_ex": "Constructing completely watertight digital defenses requires continuous investment and constant technical auditing.",
+      "zh_ex": "構建滴水不漏的數字防線需要持續的資金投入與經常性的技術審計。"
+    },
+    {
+      "word": "cut corners",
+      "type": "phrase",
+      "pos": "v. phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "skimp",
+        "economize recklessly"
+      ],
+      "zh": "偷工減料；走捷徑；圖省事",
+      "ipa_uk": "/kʌt ˈkɔː.nəz/",
+      "ipa_us": "/kʌt ˈkɔːr.nɚz/",
+      "en_ex": "Firms that cut corners on data security testing inevitably expose their clientele to devastating identity theft.",
+      "zh_ex": "在數據安全測試上偷工減料的企業，不可避免地會將客戶暴露於毀滅性的身份盜竊風險中。"
+    },
+    {
+      "word": "precision",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "accuracy",
+        "exactness"
+      ],
+      "zh": "精準；精準度",
+      "ipa_uk": "/prɪˈsɪʒ.ən/",
+      "ipa_us": "/prəˈsɪʒ.ən/",
+      "en_ex": "Fraudsters increasingly use algorithmic precision to craft deceptive phishing schemes targeted at specific executives.",
+      "zh_ex": "詐騙分子越來越多地運用演算法的精準度，量身定制針對特定企業高管的網絡釣魚騙局。"
+    },
+    {
+      "word": "tailored",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "customized",
+        "bespoke"
+      ],
+      "zh": "特製的；量身定做的",
+      "ipa_uk": "/ˈteɪ.ləd/",
+      "ipa_us": "/ˈteɪ.lɚd/",
+      "en_ex": "Online scammers rely on tailored phone scripts based on leaked personal profiles to deceive unsuspecting consumers.",
+      "zh_ex": "網絡詐騙分子依靠根據洩露個人檔案量身編寫的話術，來欺騙毫無防備的消費者。"
+    },
+    {
+      "word": "assert",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "contend",
+        "affirm"
+      ],
+      "zh": "斷言；堅稱",
+      "ipa_uk": "/əˈsɜːt/",
+      "ipa_us": "/əˈsɝːt/",
+      "en_ex": "The foreign minister asserted that his nation emerged significantly stronger after navigating prolonged regional conflicts.",
+      "zh_ex": "該國外長斷言，在度過長期的區域衝突後，其國家實力已顯著增強。"
+    },
+    {
+      "word": "unconditional",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "absolute",
+        "unqualified"
+      ],
+      "zh": "無條件的；絕對的",
+      "ipa_uk": "/ˌʌn.kənˈdɪʃ.ən.əl/",
+      "ipa_us": "/ˌʌn.kənˈdɪʃ.ən.əl/",
+      "en_ex": "Diplomats firmly rejected calls for unconditional surrender, insisting instead on a negotiated ceasefire framework.",
+      "zh_ex": "外交官員斷然拒絕無條件投降的要求，轉而堅持透過談判達成停火協議框架。"
+    },
+    {
+      "word": "regime change",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "government overthrow",
+        "political transition"
+      ],
+      "zh": "政權更迭",
+      "ipa_uk": "/reɪˈʒiːm tʃeɪndʒ/",
+      "ipa_us": "/reɪˈʒiːm tʃeɪndʒ/",
+      "en_ex": "External attempts to impose sudden regime change frequently result in severe instability across bordering states.",
+      "zh_ex": "外部強加突發政權更迭的企圖，往往會導致接壤國家面臨劇烈的動盪局勢。"
+    },
+    {
+      "word": "strait",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "channel",
+        "sound"
+      ],
+      "zh": "海峽",
+      "ipa_uk": "/streɪt/",
+      "ipa_us": "/streɪt/",
+      "en_ex": "Free navigation through the strategic maritime strait remains vital for sustaining international commercial trade.",
+      "zh_ex": "確保該戰略性海上通道與海峽的自由航行，對維持國際商業貿易至關重要。"
+    },
+    {
+      "word": "blank round",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "blank cartridge",
+        "dummy round"
+      ],
+      "zh": "空包彈",
+      "ipa_uk": "/blæŋk raʊnd/",
+      "ipa_us": "/blæŋk raʊnd/",
+      "en_ex": "In traditional military executions, several rifles are deliberately loaded with blank rounds to protect shooters emotionally.",
+      "zh_ex": "在傳統的軍事槍決中，幾支步槍會特意裝填空包彈，以保護行刑人員免受心理創傷。"
+    },
+    {
+      "word": "ammunition",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "munitions",
+        "cartridges"
+      ],
+      "zh": "彈藥；子彈",
+      "ipa_uk": "/ˌæm.jəˈnɪʃ.ən/",
+      "ipa_us": "/ˌæm.jəˈnɪʃ.ən/",
+      "en_ex": "Military authorities confirmed that only four rifles in the detachment contained live ammunition during the execution.",
+      "zh_ex": "軍方當局證實，在行刑過程中，分隊中只有四支步槍裝有實彈。"
+    },
+    {
+      "word": "closure",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "resolution",
+        "peace of mind"
+      ],
+      "zh": "心靈的釋懷；事件告一段落",
+      "ipa_uk": "/ˈkləʊ.ʒər/",
+      "ipa_us": "/ˈkloʊ.ʒɚ/",
+      "en_ex": "Families of the deceased expressed that witness of the sentence brought emotional closure after fifteen years of sorrow.",
+      "zh_ex": "遇難者家屬表示，見證判決執行在歷經十五年的悲痛後為他們帶來了心靈的釋懷。"
+    },
+    {
+      "word": "dance a jig",
+      "type": "phrase",
+      "pos": "v. phr.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "rejoice openly",
+        "celebrate gleefully"
+      ],
+      "zh": "跳吉格舞；歡天喜地慶祝",
+      "ipa_uk": "/dɑːns ə dʒɪɡ/",
+      "ipa_us": "/dæns ə dʒɪɡ/",
+      "en_ex": "While acknowledging the verdict, survivors reminded the public that taking human life is never reason to dance a jig.",
+      "zh_ex": "雖然認可判決，但倖存者提醒公眾，剝奪人的生命絕非手舞足蹈大肆慶祝的理由。"
+    },
+    {
+      "word": "yo-yo",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "fluctuate wildly",
+        "vacillate"
+      ],
+      "zh": "搖擺不定；劇烈起伏",
+      "ipa_uk": "/ˈjəʊ.jəʊ/",
+      "ipa_us": "/ˈjoʊ.joʊ/",
+      "en_ex": "Prolonged appeals caused the emotional well-being of the victims' relatives to yo-yo dramatically for over a decade.",
+      "zh_ex": "曠日持久的上訴使受害者家屬的情緒十多年來劇烈起伏、深受折磨。"
+    },
+    {
+      "word": "livestream",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "6.5",
+      "synonyms": [
+        "broadcast live",
+        "stream online"
+      ],
+      "zh": "網絡直播",
+      "ipa_uk": "/ˈlaɪv.striːm/",
+      "ipa_us": "/ˈlaɪv.striːm/",
+      "en_ex": "The defense agency immediately scrapped plans to livestream the controversial execution following intense civil outcry.",
+      "zh_ex": "在民眾強烈抗議後，國防部門立即取消了網絡直播這一具爭議行刑過程的計畫。"
+    },
+    {
+      "word": "outcry",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "clamor",
+        "protest"
+      ],
+      "zh": "強烈抗議；公憤",
+      "ipa_uk": "/ˈaʊt.kraɪ/",
+      "ipa_us": "/ˈaʊt.kraɪ/",
+      "en_ex": "The proposal to televise state executions triggered widespread ethical outcry across legal communities.",
+      "zh_ex": "在電視上轉播國家執行死刑的提議，在法律界引發了廣泛的道德抗議與公憤。"
+    },
+    {
+      "word": "scrap",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "abandon",
+        "discard"
+      ],
+      "zh": "取消；廢棄",
+      "ipa_uk": "/skræp/",
+      "ipa_us": "/skræp/",
+      "en_ex": "Government leaders decided to scrap the broadcast policy after evaluating severe constitutional and moral ramifications.",
+      "zh_ex": "政府首腦在評估了嚴重的憲法與道德影響後，決定廢除該項廣播政策。"
+    },
+    {
+      "word": "wheel loader",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "front-end loader",
+        "earthmover"
+      ],
+      "zh": "輪式裝載機；鏟泥車",
+      "ipa_uk": "/wiːl ˈləʊ.dər/",
+      "ipa_us": "/wiːl ˈloʊ.dɚ/",
+      "en_ex": "Heavy wheel loaders were deployed to clear massive slabs of concrete from the disaster site.",
+      "zh_ex": "重型輪式裝載機被調派前往災難現場，清理巨大的混凝土塊。"
+    },
+    {
+      "word": "rubble",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "ruins",
+        "wreckage"
+      ],
+      "zh": "瓦礫；碎石堆",
+      "ipa_uk": "/ˈrʌb.əl/",
+      "ipa_us": "/ˈrʌb.əl/",
+      "en_ex": "Emergency workers searched through unstable rubble in hopes of extracting trapped survivors safely.",
+      "zh_ex": "緊急救援人員在搖搖欲墜的瓦礫堆中搜救，希望安全救出被困的倖存者。"
+    },
+    {
+      "word": "onlooker",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "bystander",
+        "spectator"
+      ],
+      "zh": "旁觀者；圍觀民眾",
+      "ipa_uk": "/ˈɒnˌlʊk.ər/",
+      "ipa_us": "/ˈɑːnˌlʊk.ɚ/",
+      "en_ex": "Anxious onlookers stood behind the police cordon as rescue crews attempted to breach the collapsed storefront.",
+      "zh_ex": "焦急的圍觀群眾站在警戒線外，此時搜救人員正試圖破拆倒塌的商鋪。"
+    },
+    {
+      "word": "premise",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "compound",
+        "site"
+      ],
+      "zh": "場所；房產設施",
+      "ipa_uk": "/ˈprem.ɪs/",
+      "ipa_us": "/ˈprem.ɪs/",
+      "en_ex": "Firefighters thoroughly inspected the entire market premise to ensure no secondary cave-in occurred during salvage operations.",
+      "zh_ex": "消防員徹底檢查了整個市場場所，以確保在搜救過程中不會發生二次塌陷。"
+    },
+    {
+      "word": "regency",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "administrative district",
+        "prefecture"
+      ],
+      "zh": "（印尼等國的）縣；行政區",
+      "ipa_uk": "/ˈriː.dʒən.si/",
+      "ipa_us": "/ˈriː.dʒən.si/",
+      "en_ex": "The local government in the regency ordered structural safety inspections on all municipal markets built before 2000.",
+      "zh_ex": "該縣地方政府下令對2000年前建成的所有市政市場進行建築結構安全檢查。"
+    },
+    {
+      "word": "dormitory",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "residence hall",
+        "boarding quarters"
+      ],
+      "zh": "集體寢室；宿舍",
+      "ipa_uk": "/ˈdɔː.mɪ.tər.i/",
+      "ipa_us": "/ˈdɔːr.mə.tɔːr.i/",
+      "en_ex": "Safety regulations were strengthened nationwide following the fatal structural collapse of a school dormitory last year.",
+      "zh_ex": "去年一所學校宿舍發生致命的結構性倒塌後，全國範圍內強化了安全法規。"
+    },
+    {
+      "word": "southerly",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "southward",
+        "meridional"
+      ],
+      "zh": "南方的；向南的；偏南的",
+      "ipa_uk": "/ˈsʌð.əl.i/",
+      "ipa_us": "/ˈsʌð.ɚ.li/",
+      "en_ex": "A mild and humid southerly airstream brought unseasonably warm weather to coastal regions over the weekend.",
+      "zh_ex": "一股溫和潮濕的偏南氣流在週末為沿海地區帶來了反常的溫暖天氣。"
+    },
+    {
+      "word": "cold front",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "frigid boundary",
+        "polar front"
+      ],
+      "zh": "冷鋒",
+      "ipa_uk": "/kəʊld frʌnt/",
+      "ipa_us": "/koʊld frʌnt/",
+      "en_ex": "Meteorologists predicted that an approaching cold front would sharply depress coastal temperatures by midweek.",
+      "zh_ex": "氣象學家預測，即將逼近的冷鋒將在週中令沿海氣溫急劇下降。"
+    },
+    {
+      "word": "subsequent",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "consecutive",
+        "ensuing"
+      ],
+      "zh": "隨後的；後續的",
+      "ipa_uk": "/ˈsʌb.sɪ.kwənt/",
+      "ipa_us": "/ˈsʌb.sɪ.kwənt/",
+      "en_ex": "Under the influence of the subsequent monsoon, local weather became noticeably cooler and drier.",
+      "zh_ex": "在隨後的季候風影響下，本地天氣顯著變得涼爽乾燥。"
+    },
+    {
+      "word": "pivot",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "shift",
+        "reorient"
+      ],
+      "zh": "轉向；改變核心方向",
+      "ipa_uk": "/ˈpɪv.ət/",
+      "ipa_us": "/ˈpɪv.ət/",
+      "en_ex": "Educational reformers urged universities to pivot from rote memorization toward developing collaborative problem-solving skills.",
+      "zh_ex": "教育改革家敦促各大學從死記硬背轉向培養協同解決問題的能力。"
+    },
+    {
+      "word": "fault line",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "dividing line",
+        "fissure"
+      ],
+      "zh": "斷層線；分歧界面",
+      "ipa_uk": "/ˈfɒlt ˌlaɪn/",
+      "ipa_us": "/ˈfɑːlt ˌlaɪn/",
+      "en_ex": "Modern policymakers must carefully navigate the philosophical fault line between algorithmic efficiency and human empathy.",
+      "zh_ex": "現代政策制定者必須謹慎處理演算法效率與人類同理心之間的理念分歧與界限。"
+    },
+    {
+      "word": "pipeline",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "conduit",
+        "channel"
+      ],
+      "zh": "傳送管道；輸送渠道",
+      "ipa_uk": "/ˈpaɪp.laɪn/",
+      "ipa_us": "/ˈpaɪp.laɪn/",
+      "en_ex": "Scholars emphasize that tertiary education should be an enriching social community rather than a mere factual pipeline.",
+      "zh_ex": "學者強調，高等教育應該是一個充實的社交社群，而不應僅僅是知識傳授的管道。"
+    },
+    {
+      "word": "sandbox",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "testing ground",
+        "experimental environment"
+      ],
+      "zh": "沙盒；試驗環境",
+      "ipa_uk": "/ˈsænd.bɒks/",
+      "ipa_us": "/ˈsænd.bɑːks/",
+      "en_ex": "Educators can employ generative technology as a dynamic sandbox to teach students conflict resolution and negotiation.",
+      "zh_ex": "教育工作者可將生成技術作為動態試驗沙盒，以向學生傳授衝突解決與談判技巧。"
+    },
+    {
+      "word": "offload",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "delegate",
+        "unburden"
+      ],
+      "zh": "卸下；分擔（繁瑣工作）",
+      "ipa_uk": "/ˌɒfˈləʊd/",
+      "ipa_us": "/ˌɑːfˈloʊd/",
+      "en_ex": "Teachers can offload repetitive administrative duties to automated software, allowing more time for personal student guidance.",
+      "zh_ex": "教師可以將重複性的行政工作分擔給自動化軟件，從而留出更多時間進行個人學生輔導。"
+    },
+    {
+      "word": "candid",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "frank",
+        "forthright"
+      ],
+      "zh": "坦率的；直言不諱的",
+      "ipa_uk": "/ˈkæn.dɪd/",
+      "ipa_us": "/ˈkæn.dɪd/",
+      "en_ex": "The former minister was refreshingly candid about the severe psychological toll imposed by intense examination pressures.",
+      "zh_ex": "這位前部長對激烈的考試壓力所帶來的嚴重心理代價直言不諱。"
+    },
+    {
+      "word": "bedrock",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "foundation",
+        "cornerstone"
+      ],
+      "zh": "基石；根基",
+      "ipa_uk": "/ˈbed.rɒk/",
+      "ipa_us": "/ˈbed.rɑːk/",
+      "en_ex": "A rigorous curriculum and dedicated parental involvement constitute the historic bedrock of East Asian education systems.",
+      "zh_ex": "嚴格的課程與投入的家長參與，構成了東亞教育體系的歷史基石。"
+    },
+    {
+      "word": "ivory tower",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "academia",
+        "cloistered world"
+      ],
+      "zh": "象牙塔；脫離現實的學術界",
+      "ipa_uk": "/ˌaɪ.və.ri ˈtaʊ.ər/",
+      "ipa_us": "/ˌaɪ.vɚ.i ˈtaʊ.ɚ/",
+      "en_ex": "Government subsidies seek to bridge the stubborn gap separating the academic ivory tower from the competitive commercial market.",
+      "zh_ex": "政府補貼旨在彌合脫離現實的學術象牙塔與競爭激烈的商業市場之間的頑固差距。"
+    },
+    {
+      "word": "spate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "series",
+        "outpouring"
+      ],
+      "zh": "接二連三（不愉快事件）的大量爆發",
+      "ipa_uk": "/speɪt/",
+      "ipa_us": "/speɪt/",
+      "en_ex": "Authorities launched a sweeping inquiry following a recent spate of sophisticated cheating incidents in nationwide civil service examinations.",
+      "zh_ex": "在近期全國公務員考試中接連發生多起高科技作弊事件後，有關部門展開了全面調查。"
+    },
+    {
+      "word": "stamp out",
+      "type": "phrase",
+      "pos": "v. phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "eradicate",
+        "extinguish"
+      ],
+      "zh": "撲滅；徹底根除",
+      "ipa_uk": "/stæmp aʊt/",
+      "ipa_us": "/stæmp aʊt/",
+      "en_ex": "Testing boards announced stricter digital surveillance in an uncompromising attempt to stamp out examination fraud.",
+      "zh_ex": "考試委員會宣佈了更嚴格的數碼監控措施，堅決試圖徹底杜絕考場作弊行為。"
+    },
+    {
+      "word": "formative assessment",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "continuous evaluation",
+        "developmental assessment"
+      ],
+      "zh": "形成性評量；過程性評估",
+      "ipa_uk": "/ˈfɔː.mə.tɪv əˈses.mənt/",
+      "ipa_us": "/ˈfɔːr.mə.t̬ɪv əˈses.mənt/",
+      "en_ex": "Experts argue that switching toward formative assessment allows teachers to track authentic individual development over time.",
+      "zh_ex": "專家認為，轉向形成性評量可使教師能夠隨時間推移持續追蹤學生真實的個人成長。"
+    }
+  ]
+}
