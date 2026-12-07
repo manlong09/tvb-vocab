@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-07",
+  "video_id": "fVMcKjXYrXU",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "將藍隧道及跨灣連接路首個工作日交通大致順暢 (Traffic flows smoothly on Route 6 on its first working day)",
+    "漁護署擬向破邊洲爽約登山者實施罰則及徵費 (AFCD plans penalties and charges for no-show hikers at Po Pin Chau)",
+    "國務院副總理張國清兼任上海市委書記 (Vice Premier Zhang Guoqing appointed as Shanghai party chief)",
+    "也門胡塞武裝無人機襲擊沙特利雅得地標摩天大樓 (Houthi drone strike hits Riyadh skyscraper amid rising tensions)",
+    "美參院民主黨領袖舒默宣布2028年不再尋求連任 (US Senate Leader Chuck Schumer announces he will not seek reelection in 2028)",
+    "意法極右翼領袖羅馬會晤尋求重塑歐洲政治版圖 (Meloni and Le Pen meet in Rome to forge European conservative alliances)",
+    "藥監局醫療器械及藥物監管中心正式成立 (Centre for Medical Products Regulation opens to advance regulatory reforms)",
+    "理大推穆斯林友善旅遊指數並倡改善無障礙設施 (PolyU launches Muslim-friendly tourism index to enhance city appeal)"
+  ],
+  "items": [
+    {
+      "word": "abruptly",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "suddenly",
+        "unexpectedly"
+      ],
+      "zh": "突然地；唐突地",
+      "ipa_uk": "/əˈbrʌpt.li/",
+      "ipa_us": "/əˈbrʌpt.li/",
+      "en_ex": "A private vehicle abruptly changed lanes near the tunnel entrance, causing trailing drivers to brake sharply.",
+      "zh_ex": "一輛私家車在隧道入口處突然變道，導致後方司機急剎車。"
+    },
+    {
+      "word": "hesitate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "falter",
+        "dither"
+      ],
+      "zh": "猶豫；躊躇",
+      "ipa_uk": "/ˈhez.ɪ.teɪt/",
+      "ipa_us": "/ˈhez.ə.teɪt/",
+      "en_ex": "Motorists unfamiliar with the newly opened junction tended to hesitate before choosing their exit routes.",
+      "zh_ex": "不熟悉新開通交匯處的司機在選擇出口路線前往往猶豫不決。"
+    },
+    {
+      "word": "affordability",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "feasibility",
+        "cost-effectiveness"
+      ],
+      "zh": "負擔能力；可負擔性",
+      "ipa_uk": "/əˌfɔː.dəˈbɪl.ə.ti/",
+      "ipa_us": "/əˌfɔːr.dəˈbɪl.ə.t̬i/",
+      "en_ex": "Officials promised to closely assess public affordability and traffic diversion before adjusting tunnel toll rates.",
+      "zh_ex": "官員承諾在調整隧道收費標準前，將密切評估公眾負擔能力及分流成效。"
+    },
+    {
+      "word": "pilot",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "trial",
+        "test"
+      ],
+      "zh": "試行；試辦",
+      "ipa_uk": "/ˈpaɪ.lət/",
+      "ipa_us": "/ˈpaɪ.lət/",
+      "en_ex": "The conservation department decided to pilot a reservation quota system during the peak holiday periods.",
+      "zh_ex": "漁護署決定在假日高峰期間試行名額預約登記制度。"
+    },
+    {
+      "word": "crowd flow",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "visitor volume",
+        "pedestrian traffic"
+      ],
+      "zh": "人流；客流",
+      "ipa_uk": "/kraʊd fləʊ/",
+      "ipa_us": "/kraʊd floʊ/",
+      "en_ex": "Park rangers implemented strict measures to manage crowd flow along fragile coastal hiking trails.",
+      "zh_ex": "郊野公園巡邏員實施嚴格措施，以引導和管理脆弱海岸步道的人流。"
+    },
+    {
+      "word": "no-show",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "absentee",
+        "defaulter"
+      ],
+      "zh": "預約未到者；爽約者",
+      "ipa_uk": "/ˈnəʊ.ʃəʊ/",
+      "ipa_us": "/ˈnoʊ.ʃoʊ/",
+      "en_ex": "Authorities introduced a penalty system after a substantial rate of no-shows wasted valuable booking quotas.",
+      "zh_ex": "在大量預約未到者浪費寶貴預約名額後，當局引入了懲處機制。"
+    },
+    {
+      "word": "outweigh",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "surpass",
+        "overshadow"
+      ],
+      "zh": "大於；超過",
+      "ipa_uk": "/ˌaʊtˈweɪ/",
+      "ipa_us": "/ˌaʊtˈweɪ/",
+      "en_ex": "The administrative costs of processing small refundable deposits would ultimately outweigh the collected revenue.",
+      "zh_ex": "處理小額可退還押金的行政成本最終將超過所收取的款項。"
+    },
+    {
+      "word": "scenic spot",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "tourist attraction",
+        "sightseeing destination"
+      ],
+      "zh": "景區；景點",
+      "ipa_uk": "/ˈsiː.nɪk spɒt/",
+      "ipa_us": "/ˈsiː.nɪk spɑːt/",
+      "en_ex": "Hikers flocking to this famous scenic spot caused severe ecological strain on nearby natural habitats.",
+      "zh_ex": "湧向這個著名景區的遠足者對周圍的自然棲息地造成了嚴重的生態壓力。"
+    },
+    {
+      "word": "appointment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "designation",
+        "nomination"
+      ],
+      "zh": "任命；委派",
+      "ipa_uk": "/əˈpɔɪnt.mənt/",
+      "ipa_us": "/əˈpɔɪnt.mənt/",
+      "en_ex": "The unexpected political appointment was officially announced following high-level personnel reshuffles in the municipality.",
+      "zh_ex": "在該直轄市高層人事調整後，這項出人意料的政治任命正式公佈。"
+    },
+    {
+      "word": "skyscraper",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "6.5",
+      "synonyms": [
+        "high-rise",
+        "tower"
+      ],
+      "zh": "摩天大樓",
+      "ipa_uk": "/ˈskaɪˌskreɪ.pər/",
+      "ipa_us": "/ˈskaɪˌskreɪ.pɚ/",
+      "en_ex": "The iconic downtown skyscraper sustained superficial exterior damage after being struck by an unmanned aircraft.",
+      "zh_ex": "這座標誌性的市中心摩天大樓在遭到無人機襲擊後，外牆受到了輕微損壞。"
+    },
+    {
+      "word": "high-profile",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "prominent",
+        "conspicuous"
+      ],
+      "zh": "引人注目的；備受關注的",
+      "ipa_uk": "/ˌhaɪˈprəʊ.faɪl/",
+      "ipa_us": "/ˌhaɪˈproʊ.faɪl/",
+      "en_ex": "Militants have repeatedly carried out coordinated attacks against high-profile commercial and diplomatic targets.",
+      "zh_ex": "武裝分子屢次針對備受矚目的商業及外交目標發動協同襲擊。"
+    },
+    {
+      "word": "generational",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "epochal",
+        "age-group"
+      ],
+      "zh": "世代的；代際的",
+      "ipa_uk": "/ˌdʒen.əˈreɪ.ʃən.əl/",
+      "ipa_us": "/ˌdʒen.əˈreɪ.ʃən.əl/",
+      "en_ex": "The veteran politician decided to retire to facilitate a necessary generational shift within party leadership.",
+      "zh_ex": "這位政壇老手決定退休，以促進黨內領導層不可或缺的世代更替。"
+    },
+    {
+      "word": "make way for",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "yield to",
+        "clear the path for"
+      ],
+      "zh": "讓位給；為…騰出空間",
+      "ipa_uk": "/meɪk weɪ fɔː/",
+      "ipa_us": "/meɪk weɪ fɔːr/",
+      "en_ex": "Senior lawmakers agreed to make way for emerging young candidates before the upcoming legislative election.",
+      "zh_ex": "資深議員同意在即將舉行的立法選舉前，為新興的年輕候選人讓位。"
+    },
+    {
+      "word": "gratitude",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "thankfulness",
+        "appreciation"
+      ],
+      "zh": "感激；謝意",
+      "ipa_uk": "/ˈɡræt.ɪ.tʃuːd/",
+      "ipa_us": "/ˈɡræt̬.ə.tuːd/",
+      "en_ex": "In his farewell address, the long-serving leader expressed immense gratitude toward his constituents and colleagues.",
+      "zh_ex": "在他的告別演說中，這位長年服務的領袖對選民和同僚表達了由衷的感激。"
+    },
+    {
+      "word": "emboldened",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "encouraged",
+        "heartened"
+      ],
+      "zh": "受到鼓舞的；壯大膽子的",
+      "ipa_uk": "/ɪmˈbəʊl.dənd/",
+      "ipa_us": "/ɪmˈboʊl.dənd/",
+      "en_ex": "Emboldened by favorable polling numbers, populist leaders sought to challenge conventional parliamentary coalitions.",
+      "zh_ex": "受到有利民調結果的鼓舞，民粹派領袖試圖挑戰傳統的議會聯盟。"
+    },
+    {
+      "word": "strained",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "tense",
+        "fraught"
+      ],
+      "zh": "緊張的；惡化的（關係）",
+      "ipa_uk": "/streɪnd/",
+      "ipa_us": "/streɪnd/",
+      "en_ex": "Diplomats attempted to mend strained relations between neighboring capitals following years of bitter policy disputes.",
+      "zh_ex": "在多年的激烈政策爭端之後，外交官們試圖修復鄰國首都之間緊張的關係。"
+    },
+    {
+      "word": "reshape",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "transform",
+        "reconfigure"
+      ],
+      "zh": "重塑；改變…的格局",
+      "ipa_uk": "/ˌriːˈʃeɪp/",
+      "ipa_us": "/ˌriːˈʃeɪp/",
+      "en_ex": "The upcoming national elections are expected to fundamentally reshape the ideological balance of power across Europe.",
+      "zh_ex": "即將舉行的全國大選預計將從根本上重塑全歐洲的意識形態權力平衡。"
+    },
+    {
+      "word": "invoke",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "cite",
+        "conjure up"
+      ],
+      "zh": "喚起；援引（歷史或概念）",
+      "ipa_uk": "/ɪnˈvəʊk/",
+      "ipa_us": "/ɪnˈvoʊk/",
+      "en_ex": "The candidate invoked memorable historical symbols to rally patriotic sentiments among enthusiastic supporters.",
+      "zh_ex": "該候選人援引了令人難忘的歷史象徵，以喚起熱情支持者的愛國情懷。"
+    },
+    {
+      "word": "renaissance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "revival",
+        "resurgence"
+      ],
+      "zh": "復興；新生",
+      "ipa_uk": "/rəˈneɪ.səns/",
+      "ipa_us": "/ˈren.ə.sɑːns/",
+      "en_ex": "The party manifesto called for a cultural renaissance that celebrates classical heritage and national identity.",
+      "zh_ex": "該黨宣言呼籲進行一場弘揚古典遺產和民族認同的文化復興。"
+    },
+    {
+      "word": "appeal for",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "call for",
+        "plead for"
+      ],
+      "zh": "呼籲；懇求",
+      "ipa_uk": "/əˈpiːl fɔː/",
+      "ipa_us": "/əˈpiːl fɔːr/",
+      "en_ex": "Grassroots organizers issued a passionate appeal for solidarity among fragmented working-class communities.",
+      "zh_ex": "基層組織者發出熱切呼籲，倡議分化的勞工社區團結一致。"
+    },
+    {
+      "word": "chart a course",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "set a direction",
+        "map out a strategy"
+      ],
+      "zh": "確立方向；開拓航向",
+      "ipa_uk": "/tʃɑːt ə kɔːs/",
+      "ipa_us": "/tʃɑːrt ə kɔːrs/",
+      "en_ex": "Allied premiers convened behind closed doors to chart a new economic course for member nations.",
+      "zh_ex": "結盟的各國總理閉門開會，共同為成員國確立新的經濟發展方向。"
+    },
+    {
+      "word": "thaw",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "rapprochement",
+        "warming"
+      ],
+      "zh": "解凍；關係緩和",
+      "ipa_uk": "/θɔː/",
+      "ipa_us": "/θɑː/",
+      "en_ex": "The bilateral summit marked a diplomatic thaw between administrations previously embroiled in heated public rhetoric.",
+      "zh_ex": "該雙邊峰會標誌著此前捲入激烈口水戰的兩國政府迎來了外交解凍。"
+    },
+    {
+      "word": "coward",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "craven",
+        "poltroon"
+      ],
+      "zh": "懦夫；膽怯者",
+      "ipa_uk": "/ˈkaʊ.əd/",
+      "ipa_us": "/ˈkaʊ.ɚd/",
+      "en_ex": "Harsh political critics labeled the prime minister a coward for yielding to multilateral border directives.",
+      "zh_ex": "嚴厲的政治評論家痛斥總理向多邊邊界指令妥協是個懦夫。"
+    },
+    {
+      "word": "dividing line",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "demarcation line",
+        "boundary"
+      ],
+      "zh": "分界線；分歧焦點",
+      "ipa_uk": "/dɪˈvaɪ.dɪŋ laɪn/",
+      "ipa_us": "/dɪˈvaɪ.dɪŋ laɪn/",
+      "en_ex": "Foreign policy regarding the ongoing territorial conflict became the chief dividing line during coalition talks.",
+      "zh_ex": "圍繞這場領土衝突的外交政策，成了聯合政府組建談判期間的主要分歧所在。"
+    },
+    {
+      "word": "staunchly",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "resolutely",
+        "steadfastly"
+      ],
+      "zh": "堅定地；堅定不移地",
+      "ipa_uk": "/ˈstɔːntʃ.li/",
+      "ipa_us": "/ˈstɑːntʃ.li/",
+      "en_ex": "The cabinet staunchly defended its military commitments despite mounting domestic opposition and fiscal constraints.",
+      "zh_ex": "儘管國內反對聲浪高漲且面臨財政緊張，內閣仍堅定不移地捍衛其軍事承諾。"
+    },
+    {
+      "word": "reiterate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "restate",
+        "reaffirm"
+      ],
+      "zh": "重申；反覆強調",
+      "ipa_uk": "/riˈɪt.ər.eɪt/",
+      "ipa_us": "/riˈɪt̬.ə.reɪt/",
+      "en_ex": "The envoy reiterated the government’s willingness to participate in constructive regional ceasefire negotiations.",
+      "zh_ex": "特使重申了政府願意參與建設性地區停火談判的立場。"
+    },
+    {
+      "word": "fruitful",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "productive",
+        "rewarding"
+      ],
+      "zh": "富有成效的；收穫豐碩的",
+      "ipa_uk": "/ˈfruːt.fəl/",
+      "ipa_us": "/ˈfruːt.fəl/",
+      "en_ex": "Ministers concluded a fruitful exchange of views concerning cross-border security protocols and economic agreements.",
+      "zh_ex": "部長們就跨境安全協議與經濟協定結束了富有成效的意見交換。"
+    },
+    {
+      "word": "stretcher",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "gurney",
+        "litter"
+      ],
+      "zh": "擔架",
+      "ipa_uk": "/ˈstretʃ.ər/",
+      "ipa_us": "/ˈstretʃ.ɚ/",
+      "en_ex": "Emergency medical crews gently carried several immobile passengers off the wrecked vehicle on stretchers.",
+      "zh_ex": "緊急醫療救援人員用擔架小心地將數名無法動彈的傷者抬出殘破的車輛。"
+    },
+    {
+      "word": "neck brace",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "cervical collar",
+        "neck support"
+      ],
+      "zh": "頸托；頸部固定套",
+      "ipa_uk": "/nek breɪs/",
+      "ipa_us": "/nek breɪs/",
+      "en_ex": "Paramedics quickly fitted an elderly casualty with a neck brace to prevent further spinal injuries.",
+      "zh_ex": "醫護人員迅速為一名年長的傷者戴上頸托，以防脊椎進一步受損。"
+    },
+    {
+      "word": "windscreen",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "windshield",
+        "front glass"
+      ],
+      "zh": "擋風玻璃",
+      "ipa_uk": "/ˈwɪnd.skriːn/",
+      "ipa_us": "/ˈwɪnd.skriːn/",
+      "en_ex": "Flying road debris shattered the public bus windscreen, severely impairing the driver’s immediate visibility.",
+      "zh_ex": "飛濺的道路碎石擊碎了巴士的擋風玻璃，嚴重影響了司機的即時視線。"
+    },
+    {
+      "word": "shattered",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "fractured",
+        "splintered"
+      ],
+      "zh": "粉碎的；破碎的",
+      "ipa_uk": "/ˈʃæt.əd/",
+      "ipa_us": "/ˈʃæt̬.ɚd/",
+      "en_ex": "Shattered glass was strewn across the intersection after two double-decker buses collided at the signals.",
+      "zh_ex": "兩輛雙層巴士在交通信號燈處相撞後，粉碎的玻璃散落在十字路口四周。"
+    },
+    {
+      "word": "rear-end",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "collide from behind",
+        "ram"
+      ],
+      "zh": "追尾；碰撞後尾",
+      "ipa_uk": "/ˌrɪərˈend/",
+      "ipa_us": "/ˌrɪrˈend/",
+      "en_ex": "An inbound commuter bus violently rear-ended a stationary vehicle waiting at a pedestrian crossing.",
+      "zh_ex": "一輛進城載客巴士猛烈追尾了一輛停在行人過路處前等候的車輛。"
+    },
+    {
+      "word": "regulatory",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "supervisory",
+        "administrative"
+      ],
+      "zh": "監管的；規定的",
+      "ipa_uk": "/ˌreɡ.jəˈleɪ.tər.i/",
+      "ipa_us": "/ˈreɡ.jə.lə.tɔːr.i/",
+      "en_ex": "The statutory center was launched to spearhead long-overdue regulatory reforms across the healthcare industry.",
+      "zh_ex": "該法定中心的成立旨在引領整個醫療行業醞釀已久的監管改革。"
+    },
+    {
+      "word": "milestone",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "breakthrough",
+        "benchmark"
+      ],
+      "zh": "里程碑；轉折點",
+      "ipa_uk": "/ˈmaɪl.stəʊn/",
+      "ipa_us": "/ˈmaɪl.stoʊn/",
+      "en_ex": "Opening the specialized drug evaluation center represents a monumental milestone for regional pharmaceutical governance.",
+      "zh_ex": "設立專業藥品審評中心，代表了地區藥物治理領域的一大重要里程碑。"
+    },
+    {
+      "word": "pharmaceutical",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "medicinal",
+        "therapeutic"
+      ],
+      "zh": "藥物的；製藥的",
+      "ipa_uk": "/ˌfɑː.məˈsjuː.tɪ.kəl/",
+      "ipa_us": "/ˌfɑːr.məˈsuː.t̬ɪ.kəl/",
+      "en_ex": "Strict oversight guarantees that every approved pharmaceutical item adheres to exacting global quality standards.",
+      "zh_ex": "嚴格的監管確保了每一項核准的藥品都符合苛刻的全球質量標準。"
+    },
+    {
+      "word": "halal",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 15,
+      "band": "7.0",
+      "synonyms": [
+        "lawful",
+        "permissible"
+      ],
+      "zh": "符合伊斯蘭教規的；清真的",
+      "ipa_uk": "/həˈlɑːl/",
+      "ipa_us": "/həˈlɑːl/",
+      "en_ex": "The hospitality sector is striving to expand halal certified dining options to cater to visiting pilgrims.",
+      "zh_ex": "酒店旅遊業正努力拓展經清真認證的餐飲選擇，以迎合到訪的朝聖旅客。"
+    },
+    {
+      "word": "ablution",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "ritual washing",
+        "purification"
+      ],
+      "zh": "淨體禮；淨身儀式設施",
+      "ipa_uk": "/əˈbluː.ʃən/",
+      "ipa_us": "/əˈbluː.ʃən/",
+      "en_ex": "International transit terminals have installed designated prayer rooms and ablution facilities for Muslim travelers.",
+      "zh_ex": "國際交通樞紐為穆斯林旅客配備了專用的祈禱室與淨身設施。"
+    },
+    {
+      "word": "amenity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "facility",
+        "convenience"
+      ],
+      "zh": "生活便利設施；禮遇配套",
+      "ipa_uk": "/əˈmiː.nə.ti/",
+      "ipa_us": "/əˈmen.ə.t̬i/",
+      "en_ex": "Providing culturally sensitive religious amenities in downtown hotels can noticeably boost customer loyalty.",
+      "zh_ex": "在市區酒店提供兼顧文化習俗的宗教配套設施，能顯著提升客戶忠誠度。"
+    },
+    {
+      "word": "consolidate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "fortify",
+        "reinforce"
+      ],
+      "zh": "鞏固；強化",
+      "ipa_uk": "/kənˈsɒl.ɪ.deɪt/",
+      "ipa_us": "/kənˈsɑː.lə.deɪt/",
+      "en_ex": "Targeted marketing initiatives will consolidate the city's enviable reputation as a prime inclusive travel hub.",
+      "zh_ex": "針對性的營銷舉措將鞏固該城市作為主要包容性旅遊樞紐的卓越聲譽。"
+    },
+    {
+      "word": "wasp",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 17,
+      "band": "6.5",
+      "synonyms": [
+        "hornet",
+        "vespid"
+      ],
+      "zh": "黃蜂；胡蜂",
+      "ipa_uk": "/wɒsp/",
+      "ipa_us": "/wɑːsp/",
+      "en_ex": "Disturbed wasp colonies may aggressively sting nearby pedestrians who inadvertently wander into their nesting territories.",
+      "zh_ex": "受到驚擾的黃蜂群可能會主動螫咬無意走入其築巢領地周圍的行人。"
+    },
+    {
+      "word": "exterminate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 17,
+      "band": "7.5",
+      "synonyms": [
+        "eradicate",
+        "wipe out"
+      ],
+      "zh": "撲滅；消滅",
+      "ipa_uk": "/ɪkˈstɜː.mɪ.neɪt/",
+      "ipa_us": "/ɪkˈstɝː.mə.neɪt/",
+      "en_ex": "Sanitation crews often resort to toxic chemical sprays to exterminate hazardous insect infestations in parks.",
+      "zh_ex": "衛生隊伍往往求助於有毒化學噴劑，來消滅公園中構成危險的昆蟲侵害。"
+    },
+    {
+      "word": "insecticide",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "pesticide",
+        "chemical repellent"
+      ],
+      "zh": "殺蟲劑",
+      "ipa_uk": "/ɪnˈsek.tɪ.saɪd/",
+      "ipa_us": "/ɪnˈsek.tə.saɪd/",
+      "en_ex": "The indiscriminate application of chemical insecticide poses a grave hazard to beneficial wild pollinators.",
+      "zh_ex": "無差別施用化學殺蟲劑，對有益的野生授粉昆蟲構成了嚴重威脅。"
+    },
+    {
+      "word": "disrupt",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "disturb",
+        "upend"
+      ],
+      "zh": "擾亂；破壞",
+      "ipa_uk": "/dɪsˈrʌpt/",
+      "ipa_us": "/dɪsˈrʌpt/",
+      "en_ex": "Culling entire bee populations can severely disrupt the local ecological food chain and biodiversity.",
+      "zh_ex": "捕殺整個蜜蜂種群會嚴重擾亂當地的生態食物鏈與生物多樣性。"
+    },
+    {
+      "word": "relocate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 17,
+      "band": "6.5",
+      "synonyms": [
+        "resettle",
+        "transfer"
+      ],
+      "zh": "遷移；遷移安置",
+      "ipa_uk": "/ˌriː.ləʊˈkeɪt/",
+      "ipa_us": "/ˌriːˈloʊ.keɪt/",
+      "en_ex": "Environmentally conscious experts advocate trained technicians to relocate beehives humanely rather than gassing them.",
+      "zh_ex": "注重環保的專家主張由受訓技術人員人道地遷移蜂巢，而非放毒氣滅殺。"
+    },
+    {
+      "word": "swarm",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 17,
+      "band": "7.0",
+      "synonyms": [
+        "cluster",
+        "throng"
+      ],
+      "zh": "一大群（昆蟲）；蜂群",
+      "ipa_uk": "/swɔːm/",
+      "ipa_us": "/swɔːrm/",
+      "en_ex": "A massive swarm of wild bees settled under the elevated overpass, alarming passing motorists.",
+      "zh_ex": "一大群野生蜜蜂在高架橋下築巢聚集，引起了過往車輛駕駛員的恐慌。"
+    },
+    {
+      "word": "apiary",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 17,
+      "band": "8.0",
+      "synonyms": [
+        "bee yard",
+        "beehive farm"
+      ],
+      "zh": "養蜂場；養蜂場處所",
+      "ipa_uk": "/ˈeɪ.pi.ə.ri/",
+      "ipa_us": "/ˈeɪ.pi.er.i/",
+      "en_ex": "Rescued honeybees were carefully transported to a protected countryside apiary where colonies could thrive peacefully.",
+      "zh_ex": "獲救的蜜蜂被小心護送到鄉間受保護的養蜂場，讓蜂群得以安穩繁衍。"
+    },
+    {
+      "word": "prey on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 17,
+      "band": "7.0",
+      "synonyms": [
+        "feed on",
+        "hunt"
+      ],
+      "zh": "捕食；獵食",
+      "ipa_uk": "/preɪ ɒn/",
+      "ipa_us": "/preɪ ɑːn/",
+      "en_ex": "Certain aggressive wasp species prey on destructive garden caterpillars, functioning as effective natural pest controls.",
+      "zh_ex": "某些進攻性強的黃蜂會捕食花園中具破壞力的毛毛蟲，起到了天然害蟲防治的作用。"
+    },
+    {
+      "word": "keep in check",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "contain",
+        "curb"
+      ],
+      "zh": "控制住；加以抑制",
+      "ipa_uk": "/kiːp ɪn tʃek/",
+      "ipa_us": "/kiːp ɪn tʃek/",
+      "en_ex": "Natural predator organisms play an indispensable biological role by keeping herbivorous insect numbers in check.",
+      "zh_ex": "自然界捕食者發揮著不可或缺的生物學作用，能有效控制食草昆蟲的數量。"
+    },
+    {
+      "word": "pest control",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "vermin eradication",
+        "extermination service"
+      ],
+      "zh": "害蟲防治；滅蟲工作",
+      "ipa_uk": "/pest kənˈtrəʊl/",
+      "ipa_us": "/pest kənˈtroʊl/",
+      "en_ex": "Municipal pest control officers should receive specialized instruction to handle native bees without excessive poisoning.",
+      "zh_ex": "市政害蟲防治人員應當接受專業指導，在不濫用毒藥的情況下處理本土蜜蜂。"
+    },
+    {
+      "word": "protective gear",
+      "type": "phrase",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "protective equipment",
+        "safety attire"
+      ],
+      "zh": "防護裝備；防護服",
+      "ipa_uk": "/prəˈtek.tɪv ɡɪər/",
+      "ipa_us": "/prəˈtek.tɪv ɡɪr/",
+      "en_ex": "Field workers must don complete protective gear before attempting to dislodge active hornet nests manually.",
+      "zh_ex": "野外作業人員在試圖以人手摘除活動中的虎頭蜂巢前，必須穿戴整套防護裝備。"
+    }
+  ]
+}
