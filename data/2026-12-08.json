@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-08",
+  "video_id": "jaJ9bBpNtrU",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "行政會議批准三家專營巴士加價 (ExCo approves bus fare hikes for three franchised operators)",
+    "錦繡花園嚴重漏水專家小組確認源於水管老化 (Expert panel confirms aging pipes cause severe water loss in Fairview Park)",
+    "香港首度主辦國家和地區奧委會協會大會 (Hong Kong hosts ANOC General Assembly for the first time)",
+    "英偉達法律總顧問國會作證否認收購案妥協涉國安風險 (Nvidia general counsel testifies on China concessions amid security concerns)",
+    "紐約華裔廚師地鐵遇襲身亡涉案十七歲青年被控謀殺 (Teenager indicted for murder in deadly subway beating of Chinese chef in New York)",
+    "英國向烏克蘭提供更多暴風影巡航導彈 (UK announces fresh delivery of Storm Shadow missiles to Ukraine)",
+    "比利時殺夫女囚與未成年女兒調包成功越獄 (Convicted Belgian murderer escapes high-security prison by swapping places with daughter)",
+    "立法會法案委員會完成審議野生動物保護條例草案 (LegCo bills committee completes scrutiny of Wild Animals Protection Bill)"
+  ],
+  "items": [
+    {
+      "word": "burden",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "strain",
+        "hardship"
+      ],
+      "zh": "負擔；重擔",
+      "ipa_uk": "/ˈbɜː.dən/",
+      "ipa_us": "/ˈbɝː.dən/",
+      "en_ex": "Commuters will face a heavier financial burden following the approval of bus fare hikes next month.",
+      "zh_ex": "在下個月巴士加價方案獲批後，通勤者將面臨更沉重的財政負擔。"
+    },
+    {
+      "word": "turn down",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "reject",
+        "decline"
+      ],
+      "zh": "拒絕；否決",
+      "ipa_uk": "/tɜːn daʊn/",
+      "ipa_us": "/tɝːn daʊn/",
+      "en_ex": "While several bus operators were granted fare hikes, one company saw its application turned down entirely.",
+      "zh_ex": "雖然數家巴士營辦商獲准加價，但有一家公司的申請遭到全盤否決。"
+    },
+    {
+      "word": "vet",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "scrutinize",
+        "evaluate"
+      ],
+      "zh": "審查；審核",
+      "ipa_uk": "/vet/",
+      "ipa_us": "/vet/",
+      "en_ex": "The government stressed that officials carefully vetted each fare hike application against passenger volume trends.",
+      "zh_ex": "政府強調，官員在審核每項加價申請時，均審慎對照了客運量趨勢。"
+    },
+    {
+      "word": "take into account",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "consider",
+        "bear in mind"
+      ],
+      "zh": "考慮到；將…列入考慮",
+      "ipa_uk": "/teɪk ˈɪn.tuː əˈkaʊnt/",
+      "ipa_us": "/teɪk ˈɪn.tuː əˈkaʊnt/",
+      "en_ex": "Authorities must take into account rising fuel costs and public affordability before approving any adjustments.",
+      "zh_ex": "當局在批准任何調整之前，必須將不斷上漲的燃油成本與公眾負擔能力納入考量。"
+    },
+    {
+      "word": "sustainability",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "viability",
+        "feasibility"
+      ],
+      "zh": "持續經營能力；永續性",
+      "ipa_uk": "/səˌsteɪ.nəˈbɪl.ə.ti/",
+      "ipa_us": "/səˌsteɪ.nəˈbɪl.ə.t̬i/",
+      "en_ex": "The approved fare rates aim to balance financial sustainability for transport operators with public livelihood concerns.",
+      "zh_ex": "獲批的票價水平旨在平衡交通營辦商的財務可持續性與市民的民生訴求。"
+    },
+    {
+      "word": "livelihood",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "subsistence",
+        "living"
+      ],
+      "zh": "生計；民生",
+      "ipa_uk": "/ˈlaɪv.li.hʊd/",
+      "ipa_us": "/ˈlaɪv.li.hʊd/",
+      "en_ex": "Frequent public transport fare increases inevitably exert considerable pressure on the daily livelihoods of working families.",
+      "zh_ex": "公共交通工具頻繁加價，不可避免地對工薪家庭的日常生活造成相當大的壓力。"
+    },
+    {
+      "word": "forecast",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "predict",
+        "project"
+      ],
+      "zh": "預測；預算",
+      "ipa_uk": "/ˈfɔː.kɑːst/",
+      "ipa_us": "/ˈfɔːr.kæst/",
+      "en_ex": "Adopting an objective adjustment formula would help bus operators forecast annual operational budgets more accurately.",
+      "zh_ex": "採用客觀的調整機制有助於巴士營辦商更精確地預測年度營運預算。"
+    },
+    {
+      "word": "median",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "midpoint",
+        "middle"
+      ],
+      "zh": "中位數的；居中的",
+      "ipa_uk": "/ˈmiː.di.ən/",
+      "ipa_us": "/ˈmiː.di.ən/",
+      "en_ex": "Lawmakers proposed pegging fare revisions to median wages in the transport sector to ensure fairness.",
+      "zh_ex": "議員建議將票價調整與運輸業工資中位數掛鉤，以確保公允。"
+    },
+    {
+      "word": "consumption",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 18,
+      "band": "6.5",
+      "synonyms": [
+        "usage",
+        "utilization"
+      ],
+      "zh": "消耗量；用水量",
+      "ipa_uk": "/kənˈsʌmp.ʃən/",
+      "ipa_us": "/kənˈsʌmp.ʃən/",
+      "en_ex": "Investigators confirmed that freshwater consumption at the artificial lake and nearby commercial facilities remained normal.",
+      "zh_ex": "調查人員確認，人工湖及周邊商業設施的淡水消耗量維持在正常水平。"
+    },
+    {
+      "word": "widespread",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "pervasive",
+        "extensive"
+      ],
+      "zh": "普遍的；廣泛分佈的",
+      "ipa_uk": "/ˌwaɪdˈspred/",
+      "ipa_us": "/ˌwaɪdˈspred/",
+      "en_ex": "A recent survey revealed widespread leakage across aging underground pipelines throughout the entire residential estate.",
+      "zh_ex": "最近的勘查顯示，整個大型住宅屋苑老舊地下管道普遍存在滲漏問題。"
+    },
+    {
+      "word": "equivalent",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "comparable",
+        "commensurate"
+      ],
+      "zh": "等同的；相當於…的",
+      "ipa_uk": "/ɪˈkwɪv.əl.ənt/",
+      "ipa_us": "/ɪˈkwɪv.əl.ənt/",
+      "en_ex": "The volume of wasted water each day is equivalent to one and a half standard swimming pools.",
+      "zh_ex": "每天浪費的自來水量相當於一個半標準游泳池的容量。"
+    },
+    {
+      "word": "flagship",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "premier",
+        "foremost"
+      ],
+      "zh": "旗艦級的；頂級的",
+      "ipa_uk": "/ˈflæɡ.ʃɪp/",
+      "ipa_us": "/ˈflæɡ.ʃɪp/",
+      "en_ex": "The newly completed stadium is expected to stage numerous international competitions and flagship sporting tournaments.",
+      "zh_ex": "這座新落成的體育場預計將舉辦多項國際賽事和旗艦級體育錦標賽。"
+    },
+    {
+      "word": "reinforce",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "strengthen",
+        "fortify"
+      ],
+      "zh": "增強；鞏固",
+      "ipa_uk": "/ˌriː.ɪnˈfɔːs/",
+      "ipa_us": "/ˌriː.ɪnˈfɔːrs/",
+      "en_ex": "Hosting prominent global assemblies will reinforce the city's standing as a world-class venue for mega events.",
+      "zh_ex": "舉辦備受矚目的全球大會將鞏固該市作為世界級盛事舉辦地的地位。"
+    },
+    {
+      "word": "have what it takes",
+      "type": "phrase",
+      "pos": "idiom",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "possess the ability",
+        "meet the grade"
+      ],
+      "zh": "具備所需條件；有足夠能力",
+      "ipa_uk": "/hæv wɒt ɪt teɪks/",
+      "ipa_us": "/hæv wɑːt ɪt teɪks/",
+      "en_ex": "Visiting delegates remarked that the metropolis undoubtedly has what it takes to organize major athletic summits.",
+      "zh_ex": "與會代表表示，這座大都會無疑具備籌辦大型體育高峰會的必備實力。"
+    },
+    {
+      "word": "hospitality",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "welcoming",
+        "cordiality"
+      ],
+      "zh": "款待；酒店款待業",
+      "ipa_uk": "/ˌhɒs.pɪˈtæl.ə.ti/",
+      "ipa_us": "/ˌhɑː.spəˈtæl.ə.t̬i/",
+      "en_ex": "Organizers hope to showcase the city's transport infrastructure and warm hospitality to attract more global tournaments.",
+      "zh_ex": "主辦方希望展現該市的交通基礎設施與熱情好客，以吸引更多全球體育賽事。"
+    },
+    {
+      "word": "transcript",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "official record",
+        "verbatim"
+      ],
+      "zh": "文字記錄；筆錄",
+      "ipa_uk": "/ˈtræn.skrɪpt/",
+      "ipa_us": "/ˈtræn.skrɪpt/",
+      "en_ex": "A newly released transcript of congressional testimony detailed the secret regulatory concessions made during the acquisition.",
+      "zh_ex": "新公布的國會證詞逐字稿詳細記錄了在收購過程中作出的非公開監管妥協。"
+    },
+    {
+      "word": "concession",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "compromise",
+        "allowance"
+      ],
+      "zh": "妥協；讓步",
+      "ipa_uk": "/kənˈseʃ.ən/",
+      "ipa_us": "/kənˈseʃ.ən/",
+      "en_ex": "The technology giant made a significant regulatory concession to obtain commercial approval from overseas market regulators.",
+      "zh_ex": "這家科技巨頭作出了重大監管讓步，以獲得海外市場監管機構的商業批准。"
+    },
+    {
+      "word": "redact",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "censor",
+        "sanitize"
+      ],
+      "zh": "刪除；遮蔽編訂（機密資訊）",
+      "ipa_uk": "/rɪˈdækt/",
+      "ipa_us": "/rɪˈdækt/",
+      "en_ex": "Crucial clauses detailing the foreign business agreement were heavily redacted in documents released to lawmakers.",
+      "zh_ex": "在向議員公布的文件中，詳細記載該外國商業協議的關鍵條款被大量塗黑遮蔽。"
+    },
+    {
+      "word": "impede",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "hinder",
+        "obstruct"
+      ],
+      "zh": "阻礙；妨礙",
+      "ipa_uk": "/ɪmˈpiːd/",
+      "ipa_us": "/ɪmˈpiːd/",
+      "en_ex": "Regulators threatened to block the international merger if it impeded the growth of domestic semiconductor companies.",
+      "zh_ex": "監管機構威脅稱，如果該跨國合併案阻礙本土半導體企業的發展，將予以阻止。"
+    },
+    {
+      "word": "cut off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "6.5",
+      "synonyms": [
+        "sever",
+        "disconnect"
+      ],
+      "zh": "切斷；阻斷",
+      "ipa_uk": "/kʌt ɒf/",
+      "ipa_us": "/kʌt ɑːf/",
+      "en_ex": "Officials feared that transferring engineering operations abroad might cut off domestic clients from critical hardware technologies.",
+      "zh_ex": "官員擔心將工程業務轉移到國外可能會切斷國內客戶獲取關鍵硬體技術的管道。"
+    },
+    {
+      "word": "strike a deal",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "reach an agreement",
+        "conclude a pact"
+      ],
+      "zh": "達成協議；促成交易",
+      "ipa_uk": "/straɪk ə diːl/",
+      "ipa_us": "/straɪk ə diːl/",
+      "en_ex": "The multinational enterprise had to strike a deal with antitrust officials before completing the cross-border acquisition.",
+      "zh_ex": "這家跨國企業在完成跨境收購之前，必須先與反壟斷官員達成協議。"
+    },
+    {
+      "word": "object to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "protest against",
+        "take issue with"
+      ],
+      "zh": "反對；對…提出抗議",
+      "ipa_uk": "/əbˈdʒekt tuː/",
+      "ipa_us": "/əbˈdʒekt tuː/",
+      "en_ex": "The general counsel objected to the characterization of their regulatory understandings as strictly confidential backroom deals.",
+      "zh_ex": "總法律顧問反對將他們的監管諒解定性為高度保密的幕後交易。"
+    },
+    {
+      "word": "revelation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "disclosure",
+        "unveiling"
+      ],
+      "zh": "揭露；曝光的真相",
+      "ipa_uk": "/ˌrev.əˈleɪ.ʃən/",
+      "ipa_us": "/ˌrev.əˈleɪ.ʃən/",
+      "en_ex": "The unexpected revelation regarding personal misconduct sparked intense scrutiny from legislative oversight committees this week.",
+      "zh_ex": "關於個人不當行為的出人意料揭露，本週引發了立法監督委員會的嚴格審查。"
+    },
+    {
+      "word": "assurance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "guarantee",
+        "pledge"
+      ],
+      "zh": "保證；擔保",
+      "ipa_uk": "/əˈʃɔː.rəns/",
+      "ipa_us": "/əˈʃʊr.əns/",
+      "en_ex": "The vice president offered strong assurances that the chief executive was not the subject of any national security probe.",
+      "zh_ex": "副總統給予強力保證，強調該執行長並非任何國家安全調查的對象。"
+    },
+    {
+      "word": "anonymous",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "unnamed",
+        "unidentified"
+      ],
+      "zh": "匿名的；不具名的",
+      "ipa_uk": "/əˈnɒn.ɪ.məs/",
+      "ipa_us": "/əˈnɑː.nə.məs/",
+      "en_ex": "Legal authorities cautioned against convicting prominent executives based solely on anonymous media leaks rather than credible evidence.",
+      "zh_ex": "司法部門警告，不可僅憑匿名媒體洩密而非可靠證據來判定知名高層有罪。"
+    },
+    {
+      "word": "indict",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "charge formally",
+        "prosecute"
+      ],
+      "zh": "起訴；控告",
+      "ipa_uk": "/ɪnˈdaɪt/",
+      "ipa_us": "/ɪnˈdaɪt/",
+      "en_ex": "A grand jury voted to indict the teenage suspect on second-degree murder charges following the subway attack.",
+      "zh_ex": "在大都會地鐵襲擊事件發生後，大陪審團投票決定以二級謀殺罪起訴這名青少年嫌疑人。"
+    },
+    {
+      "word": "arraignment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "hearing",
+        "indictment reading"
+      ],
+      "zh": "提審；傳訊提堂",
+      "ipa_uk": "/əˈreɪn.mənt/",
+      "ipa_us": "/əˈreɪn.mənt/",
+      "en_ex": "Dozens of outraged residents rallied outside the courthouse during the juvenile defendant's formal arraignment.",
+      "zh_ex": "在該未成年被告正式提審期間，數十名憤怒的居民聚集在法院外集會聲援。"
+    },
+    {
+      "word": "file a protest",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "lodge a complaint",
+        "register an objection"
+      ],
+      "zh": "提出抗議；遞交抗議照會",
+      "ipa_uk": "/faɪl ə ˈprəʊ.test/",
+      "ipa_us": "/faɪl ə ˈproʊ.test/",
+      "en_ex": "Diplomatic representatives filed a formal protest demanding that foreign law enforcement severely punish those responsible for the fatal beating.",
+      "zh_ex": "外交代表提出正式抗議，要求外國執法機構嚴懲這起致命毆打事件的責任人。"
+    },
+    {
+      "word": "stance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "posture",
+        "standpoint"
+      ],
+      "zh": "立場；態度",
+      "ipa_uk": "/stɑːns/",
+      "ipa_us": "/stæns/",
+      "en_ex": "The visiting leader urged Western democracies to adopt a markedly tougher stance against ongoing territorial aggression.",
+      "zh_ex": "到訪的領導人敦促西方民主國家對持續的領土侵略採取明顯更加強硬的立場。"
+    },
+    {
+      "word": "take a break",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 16,
+      "band": "6.5",
+      "synonyms": [
+        "pause",
+        "rest briefly"
+      ],
+      "zh": "暫時休息；小憩",
+      "ipa_uk": "/teɪk ə breɪk/",
+      "ipa_us": "/teɪk ə breɪk/",
+      "en_ex": "Both statesmen took a brief break from tense geopolitical negotiations to participate in an exhibition table tennis match.",
+      "zh_ex": "兩位政治家在緊張的地緣政治談判中稍作休息，參加了一場乒乓球表演賽。"
+    },
+    {
+      "word": "amputee",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "mutilated person",
+        "disabled veteran"
+      ],
+      "zh": "被截肢者",
+      "ipa_uk": "/ˌæm.pjəˈtiː/",
+      "ipa_us": "/ˌæm.pjəˈtiː/",
+      "en_ex": "The leaders played a recreational table tennis game alongside two military amputees recovering from front-line injuries.",
+      "zh_ex": "兩國領導人與兩名在前線受傷康復的軍人截肢者一起進行了一場休閒乒乓球賽。"
+    },
+    {
+      "word": "hybrid attack",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "asymmetric assault",
+        "unconventional strike"
+      ],
+      "zh": "混合戰攻擊；混合式襲擊",
+      "ipa_uk": "/ˈhaɪ.brɪd əˈtæk/",
+      "ipa_us": "/ˈhaɪ.brɪd əˈtæk/",
+      "en_ex": "Intelligence agencies issued urgent alerts regarding potential Russian hybrid attacks targeting European financial and communication networks.",
+      "zh_ex": "情報機構就俄羅斯針對歐洲金融與通訊網路的潛在混合戰攻擊發出緊急警報。"
+    },
+    {
+      "word": "backstop",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "guarantee",
+        "underwrite"
+      ],
+      "zh": "作後盾；提供兜底保障",
+      "ipa_uk": "/ˈbæk.stɒp/",
+      "ipa_us": "/ˈbæk.stɑːp/",
+      "en_ex": "The president appealed directly to Washington to backstop binding security commitments immediately rather than deferring until wartime ends.",
+      "zh_ex": "該總統直接呼籲華盛頓立即為具有約束力的安全承諾提供兜底保障，而非推遲至戰事結束。"
+    },
+    {
+      "word": "annex",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "appropriate",
+        "seize"
+      ],
+      "zh": "兼併；吞併（領土）",
+      "ipa_uk": "/əˈneks/",
+      "ipa_us": "/əˈneks/",
+      "en_ex": "International allies reaffirmed that they would never recognize the southern peninsula unlawfully annexed over a decade ago.",
+      "zh_ex": "國際盟友重申，他們絕不會承認十多年前被非法兼併的南部半島。"
+    },
+    {
+      "word": "pay off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "yield results",
+        "succeed"
+      ],
+      "zh": "取得回報；收效",
+      "ipa_uk": "/peɪ ɒf/",
+      "ipa_us": "/peɪ ɑːf/",
+      "en_ex": "Allied nations pledged continuous weapons deliveries to ensure the adversary's harsh winter campaign would not pay off.",
+      "zh_ex": "盟國承諾持續提供武器，以確保對手嚴酷的冬季軍事攻勢不會得逞收效。"
+    },
+    {
+      "word": "swap",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "exchange",
+        "switch"
+      ],
+      "zh": "交換；調換",
+      "ipa_uk": "/swɒp/",
+      "ipa_us": "/swɑːp/",
+      "en_ex": "The convicted felon pulled off a startling escape after swapping clothes with her visiting teenage daughter.",
+      "zh_ex": "該重罪犯在與前來探監的十幾歲女兒調換衣物後，上演了一場驚人的越獄。"
+    },
+    {
+      "word": "on the lam",
+      "type": "phrase",
+      "pos": "idiom",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "on the run",
+        "at large"
+      ],
+      "zh": "在逃；亡命天涯",
+      "ipa_uk": "/ɒn ðə læm/",
+      "ipa_us": "/ɑːn ðə læm/",
+      "en_ex": "Federal detectives are pursuing the escaped murderer who remains on the lam alongside her accomplice boyfriend.",
+      "zh_ex": "聯邦警探正在追捕越獄的殺人犯，她目前與同夥男友一同在逃。"
+    },
+    {
+      "word": "underage",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "minor",
+        "juvenile"
+      ],
+      "zh": "未成年的",
+      "ipa_uk": "/ˌʌn.dəˈreɪdʒ/",
+      "ipa_us": "/ˌʌn.dɚˈeɪdʒ/",
+      "en_ex": "Investigators are questioning how prison security allowed two underage visitors to orchestrate such an audacious breakout.",
+      "zh_ex": "調查人員正在訊問監獄安保人員何以讓兩名未成年訪客策劃如此大膽的越獄。"
+    },
+    {
+      "word": "brutal",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "vicious",
+        "savage"
+      ],
+      "zh": "殘忍的；野蠻的",
+      "ipa_uk": "/ˈbruː.təl/",
+      "ipa_us": "/ˈbruː.t̬əl/",
+      "en_ex": "The inmate was serving a lengthy thirty-year sentence for her involvement in the brutal killing of her former spouse.",
+      "zh_ex": "該囚犯因涉嫌殘忍殺害前夫而正在服長達三十年的刑期。"
+    },
+    {
+      "word": "minimalist",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "spare",
+        "unadorned"
+      ],
+      "zh": "極簡主義的；簡約的",
+      "ipa_uk": "/ˈmɪn.ɪ.məl.ɪst/",
+      "ipa_us": "/ˈmɪn.ə.məl.ɪst/",
+      "en_ex": "The renowned street artist unveiled a minimalist mural in central London honoring the late legendary film actor.",
+      "zh_ex": "這位著名的街頭藝術家在倫敦市中心揭曉了一幅極簡風格的壁畫，以紀念已故的傳奇電影演員。"
+    },
+    {
+      "word": "crop up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "appear unexpectedly",
+        "spring up"
+      ],
+      "zh": "突然出現；湧現",
+      "ipa_uk": "/krɒp ʌp/",
+      "ipa_us": "/krɑːp ʌp/",
+      "en_ex": "Enigmatic stencil paintings often crop up on plain brick walls near government administrative buildings without advance warning.",
+      "zh_ex": "神秘的模版塗鴉常常在毫無預警的情況下，突然出現在政府行政大樓附近的樸素磚牆上。"
+    },
+    {
+      "word": "a nod to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "an homage to",
+        "a tribute to"
+      ],
+      "zh": "向…致敬；對…的呼應",
+      "ipa_uk": "/ə nɒd tuː/",
+      "ipa_us": "/ə nɑːd tuː/",
+      "en_ex": "Using surveillance cameras as spectacles was a clever nod to the classic espionage character portrayed by the actor.",
+      "zh_ex": "將監控攝影機用作眼鏡，巧妙地致敬了該演員所塑造的經典間諜角色。"
+    },
+    {
+      "word": "broken-down",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "inoperable",
+        "faulty"
+      ],
+      "zh": "拋錨的；壞掉的",
+      "ipa_uk": "/ˌbrəʊ.kənˈdaʊn/",
+      "ipa_us": "/ˌbroʊ.kənˈdaʊn/",
+      "en_ex": "A double-decker bus collided with a broken-down delivery van parked alongside the road, leaving several passengers injured.",
+      "zh_ex": "一輛雙層巴士與一輛停在路邊拋錨的客貨車相撞，導致數名乘客受傷。"
+    },
+    {
+      "word": "veer",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "swerve",
+        "deviate"
+      ],
+      "zh": "急轉向；偏離航向",
+      "ipa_uk": "/vɪər/",
+      "ipa_us": "/vɪr/",
+      "en_ex": "After clipping the stationary vehicle, the crowded bus veered uncontrollably and mounted the central concrete barrier.",
+      "zh_ex": "巴士在刮蹭靜止車輛後失控轉向，直接騎上了中央混凝土分界石壆。"
+    },
+    {
+      "word": "clip",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "graze",
+        "brush against"
+      ],
+      "zh": "微撞；擦撞",
+      "ipa_uk": "/klɪp/",
+      "ipa_us": "/klɪp/",
+      "en_ex": "The driver stated that his vehicle was legally stopped when the incoming bus clipped its rear corner.",
+      "zh_ex": "司機表示，他的車輛當時合法停靠，駛來的巴士擦碰到了他的車尾。"
+    },
+    {
+      "word": "cabin",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "passenger compartment",
+        "interior"
+      ],
+      "zh": "車廂；座艙",
+      "ipa_uk": "/ˈkæb.ɪn/",
+      "ipa_us": "/ˈkæb.ɪn/",
+      "en_ex": "Commuters inside the bus cabin were violently hurled against metal seatbacks during the sudden traffic collision.",
+      "zh_ex": "在突發的交通碰撞中，巴士車廂內的通勤乘客被猛烈甩向金屬座椅靠背。"
+    },
+    {
+      "word": "carcass",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 17,
+      "band": "7.5",
+      "synonyms": [
+        "remains",
+        "corpse"
+      ],
+      "zh": "（動物的）屍體",
+      "ipa_uk": "/ˈkɑː.kəs/",
+      "ipa_us": "/ˈkɑːr.kəs/",
+      "en_ex": "Marine biologists examined the carcass of the Bryde's whale to ascertain whether speedboat propeller strikes caused its death.",
+      "zh_ex": "海洋生物學家檢查了布氏鯨的屍體，以查明快艇螺旋槳撞擊是否為其死因。"
+    },
+    {
+      "word": "empower",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "authorize",
+        "enable"
+      ],
+      "zh": "授權；賦予權力",
+      "ipa_uk": "/ɪmˈpaʊ.ər/",
+      "ipa_us": "/ɪmˈpaʊ.ɚ/",
+      "en_ex": "The proposed legislative amendment will empower conservation directors to designate temporary marine restricted areas without delay.",
+      "zh_ex": "建議的法例修訂將授權漁護署署長迅速劃定臨時海洋禁區。"
+    },
+    {
+      "word": "statutory",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "legal",
+        "legislative"
+      ],
+      "zh": "法定的；依法制定的",
+      "ipa_uk": "/ˈstætʃ.ə.tər.i/",
+      "ipa_us": "/ˈstætʃ.ə.tɔːr.i/",
+      "en_ex": "Granting statutory status to wildlife guidelines enables prosecutors to present documented violations as legal evidence in court.",
+      "zh_ex": "賦予野生動物指引法定地位，使控方能夠將違規記錄作為法庭上的法定證據出示。"
+    },
+    {
+      "word": "substantiate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "corroborate",
+        "authenticate"
+      ],
+      "zh": "證實；證明…屬實",
+      "ipa_uk": "/səbˈstæn.ʃi.eɪt/",
+      "ipa_us": "/səbˈstæn.ʃi.eɪt/",
+      "en_ex": "Enforcement officers submitted photographic evidence to substantiate allegations that tour operators willfully harassed marine mammals.",
+      "zh_ex": "執法人員提交了照片證據，以證實觀光業者故意騷擾海洋哺乳動物的指控。"
+    }
+  ]
+}
