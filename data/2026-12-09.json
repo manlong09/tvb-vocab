@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-09",
+  "video_id": "8pfpFw0jy7A",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "國際機場合作系統故障致航班大亂 (Global Airport System Malfunction Causes Flight Disruptions)",
+    "渣打網上銀行疑受黑客試探暫停服務 (Standard Chartered Suspends Digital Services Over Suspected Cyber Probe)",
+    "海洋公園去年度虧損擴大至近四億元 (Ocean Park Deficit Widens to $380 Million Despite Panda Craze)",
+    "紐約地鐵華人遇襲引發亞裔社區抗議浪潮 (Brutal Subway Assault on Chinese Immigrant Sparks Outcry Among Asian Americans)",
+    "德國極右翼另類選擇黨首度執政州政府 (Far-Right AfD Takes Power in German State for First Time)",
+    "英國擬立法禁止十六歲以下使用社交媒體 (UK Proposes Ban on Social Media Accounts for Under-16s)",
+    "香港天文台發布歷來最晚黃色暴雨警告 (Hong Kong Issues Latest Amber Rainstorm Warning on Record Amid El Niño)",
+    "匡智會聯同佳士得慈善展出特教生藝術創作 (Exhibition Showcases Artworks by Special Needs Students at Christie's)"
+  ],
+  "items": [
+    {
+      "word": "malfunction",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "break down",
+        "falter"
+      ],
+      "zh": "發生故障；運作失常",
+      "ipa_uk": "/ˌmælˈfʌŋk.ʃən/",
+      "ipa_us": "/ˌmælˈfʌŋk.ʃən/",
+      "en_ex": "The airport check-in systems briefly malfunctioned, forcing airline staff to process passengers manually.",
+      "zh_ex": "機場登機手續系統短暫發生故障，迫使航空公司人員以人工方式為旅客辦理手續。"
+    },
+    {
+      "word": "buffer",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "cushion",
+        "leeway"
+      ],
+      "zh": "緩衝時間；緩衝物",
+      "ipa_uk": "/ˈbʌf.ər/",
+      "ipa_us": "/ˈbʌf.ɚ/",
+      "en_ex": "Many passengers arrived at the terminal early to give themselves an adequate time buffer.",
+      "zh_ex": "許多旅客提早抵達客運大樓，為自己預留充裕的緩衝時間。"
+    },
+    {
+      "word": "simultaneous",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "concurrent",
+        "synchronous"
+      ],
+      "zh": "同時發生的；同步的",
+      "ipa_uk": "/ˌsɪm.əlˈteɪ.ni.əs/",
+      "ipa_us": "/ˌsaɪ.məlˈteɪ.ni.əs/",
+      "en_ex": "Major airports in Japan and Indonesia experienced simultaneous disruptions due to the shared software failure.",
+      "zh_ex": "由於共用軟件出現故障，日本與印尼的主要機場同時出現服務中斷。"
+    },
+    {
+      "word": "infiltrate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "penetrate",
+        "intrude"
+      ],
+      "zh": "滲透；潛入",
+      "ipa_uk": "/ˈɪn.fɪl.treɪt/",
+      "ipa_us": "/ˈɪn.fɪl.treɪt/",
+      "en_ex": "Cybersecurity investigators warned that foreign hackers had attempted to infiltrate the airline database system.",
+      "zh_ex": "網絡安全調查人員警告，外國黑客曾企圖滲透航空公司的資料庫系統。"
+    },
+    {
+      "word": "vendor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "supplier",
+        "provider"
+      ],
+      "zh": "供應商；服務提供商",
+      "ipa_uk": "/ˈven.dər/",
+      "ipa_us": "/ˈven.dɚ/",
+      "en_ex": "Airlines rely heavily on a single software vendor to coordinate complex global ticketing operations.",
+      "zh_ex": "航空公司高度依賴單一軟件供應商來協調複雜的全球票務運作。"
+    },
+    {
+      "word": "backup plan",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "contingency plan",
+        "fallback option"
+      ],
+      "zh": "備用方案；後備計劃",
+      "ipa_uk": "/ˈbæk.ʌp plæn/",
+      "ipa_us": "/ˈbæk.ʌp plæn/",
+      "en_ex": "Experts questioned whether major carriers had an adequate backup plan when servers suddenly failed.",
+      "zh_ex": "專家質疑主要航空公司在伺服器突然故障時，是否備有充足的後備計劃。"
+    },
+    {
+      "word": "glitch",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "bug",
+        "defect"
+      ],
+      "zh": "小故障；技術性問題",
+      "ipa_uk": "/ɡlɪtʃ/",
+      "ipa_us": "/ɡlɪtʃ/",
+      "en_ex": "A minor technical glitch disrupted baggage drop systems and cancelled dozens of domestic flights.",
+      "zh_ex": "一場微小的技術故障擾亂了行李託運系統，並導致數十班內陸航班取消。"
+    },
+    {
+      "word": "kiosk",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "terminal",
+        "booth"
+      ],
+      "zh": "自助服務機；亭",
+      "ipa_uk": "/ˈkiː.ɒsk/",
+      "ipa_us": "/ˈkiː.ɑːsk/",
+      "en_ex": "Self-service check-in kiosks were temporarily suspended as ground staff switched to manual operations.",
+      "zh_ex": "隨著地勤人員轉為手動操作，自助登機手續服務機暫停運作。"
+    },
+    {
+      "word": "prolonged",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "extended",
+        "protracted"
+      ],
+      "zh": "延長的；曠日持久的",
+      "ipa_uk": "/prəˈlɒŋd/",
+      "ipa_us": "/prəˈlɑːŋd/",
+      "en_ex": "The central bank noted that the technical outage caused a prolonged recovery time for banking services.",
+      "zh_ex": "中央銀行指出，該次技術中斷導致銀行服務的修復時間大幅延長。"
+    },
+    {
+      "word": "deficit",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "shortfall",
+        "deficiency"
+      ],
+      "zh": "赤字；虧損",
+      "ipa_uk": "/ˈdef.ɪ.sɪt/",
+      "ipa_us": "/ˈdef.ə.sɪt/",
+      "en_ex": "The theme park annual deficit widened substantially due to massive depreciation and rising operational expenses.",
+      "zh_ex": "由於巨額折舊及營運開支上升，該主題公園的年度赤字大幅擴大。"
+    },
+    {
+      "word": "craze",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "6.5",
+      "synonyms": [
+        "fad",
+        "mania"
+      ],
+      "zh": "狂熱；風行一時的愛好",
+      "ipa_uk": "/kreɪz/",
+      "ipa_us": "/kreɪz/",
+      "en_ex": "The giant panda craze significantly boosted merchandise sales across multiple retail shops in the city.",
+      "zh_ex": "大熊貓狂熱顯著帶動了該市多家零售店的主題商品銷售。"
+    },
+    {
+      "word": "year-on-year",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "annual comparison",
+        "annually compared"
+      ],
+      "zh": "與去年同期相比；按年計算",
+      "ipa_uk": "/ˌjɪər.ɒnˈjɪər/",
+      "ipa_us": "/ˌjɪr.ɑːnˈjɪr/",
+      "en_ex": "Total admission figures fell sharply year-on-year despite widespread promotional discounts across international travel markets.",
+      "zh_ex": "儘管國際旅遊市場推出了廣泛的促銷折扣，整體入場人次仍按年大幅下跌。"
+    },
+    {
+      "word": "depreciation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "devaluation",
+        "amortization"
+      ],
+      "zh": "折舊；貶值",
+      "ipa_uk": "/dɪˌpriː.ʃiˈeɪ.ʃən/",
+      "ipa_us": "/dɪˌpriː.ʃiˈeɪ.ʃən/",
+      "en_ex": "Heavy depreciation on aging physical rides and buildings contributed heavily to the commercial resort losses.",
+      "zh_ex": "老舊遊樂設施及建築物的沉重折舊，是該商業度假區虧損的主要原因。"
+    },
+    {
+      "word": "amortization",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "debt repayment",
+        "write-down"
+      ],
+      "zh": "分期償還；無形資產攤銷",
+      "ipa_uk": "/əˌmɔː.taɪˈzeɪ.ʃən/",
+      "ipa_us": "/ˌæm.ɚ.t̬əˈzeɪ.ʃən/",
+      "en_ex": "Accountants factored in amortization costs alongside capital investments when assessing the ultimate viability of projects.",
+      "zh_ex": "會計師在評估項目的最終可行性時，將攤銷成本與資本投資一併計入。"
+    },
+    {
+      "word": "surplus",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "excess",
+        "overage"
+      ],
+      "zh": "盈餘；過剩",
+      "ipa_uk": "/ˈsɜː.pləs/",
+      "ipa_us": "/ˈsɝː.pləs/",
+      "en_ex": "Excluding long-term financial liabilities, the tourist attraction achieved a modest operating surplus this year.",
+      "zh_ex": "若不計入長期財政負債，該旅遊景點今年實現了微薄的營運盈餘。"
+    },
+    {
+      "word": "write-off",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "cancellation",
+        "debt forgiveness"
+      ],
+      "zh": "銷帳；報廢損失",
+      "ipa_uk": "/ˈraɪt.ɒf/",
+      "ipa_us": "/ˈraɪt.ɑːf/",
+      "en_ex": "A massive write-off of obsolete mechanical assets forced the entertainment firm into an operating deficit.",
+      "zh_ex": "對過時機械資產的大額銷帳，迫使這家娛樂企業陷入營運赤字。"
+    },
+    {
+      "word": "break even",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "reach parity",
+        "balance the books"
+      ],
+      "zh": "收支平衡；保本",
+      "ipa_uk": "/breɪk ˈiː.vən/",
+      "ipa_us": "/breɪk ˈiː.vən/",
+      "en_ex": "Management must explore aggressive revenue streams if the leisure park intends to break even soon.",
+      "zh_ex": "如果休閒公園打算在短期內達到收支平衡，管理層必須開拓進取的收入來源。"
+    },
+    {
+      "word": "diversify",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "expand",
+        "branch out"
+      ],
+      "zh": "使多樣化；多元化經營",
+      "ipa_uk": "/daɪˈvɜː.sɪ.faɪ/",
+      "ipa_us": "/daɪˈvɝː.sə.faɪ/",
+      "en_ex": "Economists suggest tourism enterprises should diversify into ecological research to improve financial stability.",
+      "zh_ex": "經濟學家建議旅遊企業應朝生態研究多元化發展，以提升財務穩健度。"
+    },
+    {
+      "word": "resilient",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "adaptable",
+        "robust"
+      ],
+      "zh": "有適應力的；具韌性的",
+      "ipa_uk": "/rɪˈzɪl.i.ənt/",
+      "ipa_us": "/rɪˈzɪl.i.ənt/",
+      "en_ex": "Expanding revenue channels makes traditional businesses far more resilient against international economic downturns.",
+      "zh_ex": "拓寬營收渠道能讓傳統企業在面對國際經濟衰退時更具韌性。"
+    },
+    {
+      "word": "in the red",
+      "type": "phrase",
+      "pos": "idiom",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "unprofitable",
+        "loss-making"
+      ],
+      "zh": "出現虧損；負債",
+      "ipa_uk": "/ɪn ðə red/",
+      "ipa_us": "/ɪn ðə red/",
+      "en_ex": "The newly established water theme park remained substantially in the red for another operating year.",
+      "zh_ex": "這座新成立的水上主題樂園在另一個營運年度中仍處於嚴重虧損狀態。"
+    },
+    {
+      "word": "uptick",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "upsurge",
+        "increase"
+      ],
+      "zh": "上升；微幅增長",
+      "ipa_uk": "/ˈʌp.tɪk/",
+      "ipa_us": "/ˈʌp.tɪk/",
+      "en_ex": "Community leaders expressed deep alarm over an uptick of racially motivated incidents in urban transit.",
+      "zh_ex": "社區領袖對市區交通網絡中出於種族動機的事件有所上升深表警惕。"
+    },
+    {
+      "word": "solidarity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "unity",
+        "cohesion"
+      ],
+      "zh": "團結；同舟共濟",
+      "ipa_uk": "/ˌsɒl.ɪˈdær.ə.ti/",
+      "ipa_us": "/ˌsɑː.ləˈder.ə.t̬i/",
+      "en_ex": "An overwhelming outpouring of solidarity spanned across the country following the violent assault on immigrants.",
+      "zh_ex": "在移民遭遇暴力襲擊後，一股壓倒性的團結聲浪席捲全國各地。"
+    },
+    {
+      "word": "impending",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "imminent",
+        "looming"
+      ],
+      "zh": "即將發生的；逼近的",
+      "ipa_uk": "/ɪmˈpen.dɪŋ/",
+      "ipa_us": "/ɪmˈpen.dɪŋ/",
+      "en_ex": "Security forces prepared measures ahead of the impending civil rights demonstration across the suspension bridge.",
+      "zh_ex": "保安部隊在這場即將在懸索橋上展開的民權示威前做好了防範措施。"
+    },
+    {
+      "word": "hurl",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "flinging",
+        "shout"
+      ],
+      "zh": "猛投；厲聲叫罵",
+      "ipa_uk": "/hɜːl/",
+      "ipa_us": "/hɝːl/",
+      "en_ex": "The assailant entered the store and immediately began hurling insults at defenseless shop employees.",
+      "zh_ex": "襲擊者衝進店內，隨即對手無寸鐵的店員厲聲辱罵。"
+    },
+    {
+      "word": "slur",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "insult",
+        "aspersion"
+      ],
+      "zh": "詆毀之詞；誹謗",
+      "ipa_uk": "/slɜːr/",
+      "ipa_us": "/slɝː/",
+      "en_ex": "Activists condemned the racial slur directed at minority workers, urging strict legal consequences.",
+      "zh_ex": "維權人士譴責針對少數族裔工人的種族侮辱性言論，並呼籲嚴加追究法律責任。"
+    },
+    {
+      "word": "trash",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "vandalize",
+        "wreck"
+      ],
+      "zh": "搗毀；肆意破壞",
+      "ipa_uk": "/træʃ/",
+      "ipa_us": "/træʃ/",
+      "en_ex": "Surveillance footage captured the enraged suspect attempting to trash the local commercial establishment.",
+      "zh_ex": "閉路電視片段拍下憤怒的嫌疑人企圖搗毀當地商業店鋪的過程。"
+    },
+    {
+      "word": "assailant",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "attacker",
+        "aggressor"
+      ],
+      "zh": "攻擊者；襲擊者",
+      "ipa_uk": "/əˈseɪ.lənt/",
+      "ipa_us": "/əˈseɪ.lənt/",
+      "en_ex": "A courageous bystander intervened swiftly to prevent the violent assailant from causing catastrophic bodily injury.",
+      "zh_ex": "一位見義勇為的旁觀者迅速介入，阻止該名暴力襲擊者造成災難性的人身傷害。"
+    },
+    {
+      "word": "rant",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "rave",
+        "declaim"
+      ],
+      "zh": "咆哮；大聲抱怨",
+      "ipa_uk": "/rænt/",
+      "ipa_us": "/rænt/",
+      "en_ex": "Witnesses observed the individual rant about foreign cultures before physically attacking pedestrians.",
+      "zh_ex": "目擊者看到該人在對外來文化大聲咆哮洩憤後，便對行人動手襲擊。"
+    },
+    {
+      "word": "trauma",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "agony",
+        "ordeal"
+      ],
+      "zh": "創傷；心理陰影",
+      "ipa_uk": "/ˈtrɔː.mə/",
+      "ipa_us": "/ˈtraʊ.mə/",
+      "en_ex": "Community residents continue to carry the collective psychological trauma of past unprovoked public assaults.",
+      "zh_ex": "社區居民仍背負著過去毫無緣由的公共襲擊所帶來的集體心理創傷。"
+    },
+    {
+      "word": "calculus",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "calculation",
+        "weighing"
+      ],
+      "zh": "權衡考量；深思熟慮的算計",
+      "ipa_uk": "/ˈkæl.kjə.ləs/",
+      "ipa_us": "/ˈkæl.kjə.ləs/",
+      "en_ex": "Immigrant families are forced into an uneasy calculus between personal security and financial necessity.",
+      "zh_ex": "移民家庭被迫在人身安全與生計迫切需求之間進行艱難的權衡考量。"
+    },
+    {
+      "word": "tangible",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "palpable",
+        "concrete"
+      ],
+      "zh": "實質的；切實可見的",
+      "ipa_uk": "/ˈtæn.dʒə.bəl/",
+      "ipa_us": "/ˈtæn.dʒə.bəl/",
+      "en_ex": "Advocates stressed that demonstrations would achieve little without tangible policy amendments and legal protections.",
+      "zh_ex": "倡導者強調，如果沒有實質的政策修正案與法律保障，示威將難以取得實效。"
+    },
+    {
+      "word": "lodge representations",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "make representations",
+        "lodge a protest"
+      ],
+      "zh": "提出交涉；表達正式抗議",
+      "ipa_uk": "/lɒdʒ ˌreprɪzenˈteɪʃənz/",
+      "ipa_us": "/lɑːdʒ ˌreprəzenˈteɪʃənz/",
+      "en_ex": "Diplomats lodged formal representations with police authorities over violent encounters involving their nationals abroad.",
+      "zh_ex": "外交官就其國民在海外遭遇暴力事件一事，向警方提出了正式交涉。"
+    },
+    {
+      "word": "apprehend",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "arrest",
+        "capture"
+      ],
+      "zh": "逮捕；拘押",
+      "ipa_uk": "/ˌæp.rɪˈhend/",
+      "ipa_us": "/ˌæp.rəˈhend/",
+      "en_ex": "Patrolling officers moved quickly to apprehend the violent attacker shortly after the assault occurred.",
+      "zh_ex": "襲擊事件發生後不久，巡邏警員迅速行動逮捕了該名暴力攻擊者。"
+    },
+    {
+      "word": "tremor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "shockwave",
+        "shudder"
+      ],
+      "zh": "震動；恐慌衝擊",
+      "ipa_uk": "/ˈtrem.ər/",
+      "ipa_us": "/ˈtrem.ɚ/",
+      "en_ex": "The political victory sent tremors through immigrant neighborhoods, raising acute anxieties over impending deportations.",
+      "zh_ex": "這場政治勝利在移民社區引發了恐慌震動，使人們對即將面臨的驅逐出境倍感憂慮。"
+    },
+    {
+      "word": "fringe",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "periphery",
+        "margin"
+      ],
+      "zh": "邊緣；邊緣組織",
+      "ipa_uk": "/frɪndʒ/",
+      "ipa_us": "/frɪndʒ/",
+      "en_ex": "Mainstream democratic coalitions have deliberately kept radical nationalist factions on the political fringes for decades.",
+      "zh_ex": "數十年來，主流民主聯盟刻意將激進的民族主義派別排斥在政治邊緣。"
+    },
+    {
+      "word": "eke out",
+      "type": "phrase",
+      "pos": "phr. v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "squeeze out",
+        "scrap through"
+      ],
+      "zh": "艱難獲得；竭力爭取",
+      "ipa_uk": "/iːk aʊt/",
+      "ipa_us": "/iːk aʊt/",
+      "en_ex": "The controversial nominee managed to eke out a narrow victory during the second ballot round.",
+      "zh_ex": "這位爭議候選人在第二輪投票中設法艱難奪得微弱的勝利。"
+    },
+    {
+      "word": "tinge",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "tint",
+        "imbue"
+      ],
+      "zh": "給…微染；帶有少許色彩",
+      "ipa_uk": "/tɪndʒ/",
+      "ipa_us": "/tɪndʒ/",
+      "en_ex": "His campaign rhetoric was tinged with nostalgia for an era of strict cultural assimilation.",
+      "zh_ex": "他的競選言辭中帶有一絲對昔日強制文化同化時代的懷舊情緒。"
+    },
+    {
+      "word": "deportation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "expulsion",
+        "banishment"
+      ],
+      "zh": "驅逐出境；遣送",
+      "ipa_uk": "/ˌdiː.pɔːˈteɪ.ʃən/",
+      "ipa_us": "/ˌdiː.pɔːrˈteɪ.ʃən/",
+      "en_ex": "Voters demonstrated immense dissatisfaction as the administration promised an unprecedented deportation campaign against undocumented workers.",
+      "zh_ex": "由於執政者承諾針對無證勞工發動空前的驅逐出境運動，選民表現出了極大不滿。"
+    },
+    {
+      "word": "swear in",
+      "type": "phrase",
+      "pos": "phr. v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "inaugurate",
+        "install"
+      ],
+      "zh": "使宣誓就職",
+      "ipa_uk": "/sweər ɪn/",
+      "ipa_us": "/swer ɪn/",
+      "en_ex": "Several dissident legislators walked out abruptly while the regional parliament prepared to swear in the governor.",
+      "zh_ex": "當地方議會準備為該名州長主持宣誓就職儀式時，數名持異見的議員突然離席。"
+    },
+    {
+      "word": "firewall",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "barrier",
+        "bulwark"
+      ],
+      "zh": "防火牆；阻隔防線",
+      "ipa_uk": "/ˈfaɪə.wɔːl/",
+      "ipa_us": "/ˈfaɪr.wɑːl/",
+      "en_ex": "Centrist politicians pledged to maintain a strict ideological firewall against populist groups across regional parliaments.",
+      "zh_ex": "中間派政治家承諾在各地方議會對民粹組織維持嚴格的意識形態阻隔防線。"
+    },
+    {
+      "word": "defector",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "turncoat",
+        "apostate"
+      ],
+      "zh": "叛逃者；背離原本政黨者",
+      "ipa_uk": "/dɪˈfek.tər/",
+      "ipa_us": "/dɪˈfek.tɚ/",
+      "en_ex": "Secret ballots revealed that unexpected political defectors had assisted the opposition party in securing executive dominance.",
+      "zh_ex": "秘密投票顯示，出人意料的政黨變節者協助反對黨確保了執政主導權。"
+    },
+    {
+      "word": "devaluation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "depreciation",
+        "debasement"
+      ],
+      "zh": "貶損；降低價值",
+      "ipa_uk": "/ˌdiːˌvæl.juˈeɪ.ʃən/",
+      "ipa_us": "/ˌdiːˌvæl.juˈeɪ.ʃən/",
+      "en_ex": "Conservatives claimed progressive initiatives represented a systematic devaluation of traditional family structures within education.",
+      "zh_ex": "保守派人士聲稱，進步派措施代表了在教育範疇對傳統家庭結構的蓄意貶損。"
+    },
+    {
+      "word": "verification",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "authentication",
+        "confirmation"
+      ],
+      "zh": "驗證；確認",
+      "ipa_uk": "/ˌver.ɪ.fɪˈkeɪ.ʃən/",
+      "ipa_us": "/ˌver.ə.fəˈkeɪ.ʃən/",
+      "en_ex": "Social networking platforms will be legally required to enforce age verification measures for adolescent safety.",
+      "zh_ex": "社交網絡平台將被依法要求落實年齡驗證措施，以保障青少年安全。"
+    },
+    {
+      "word": "deactivate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "6.5",
+      "synonyms": [
+        "disable",
+        "decommission"
+      ],
+      "zh": "關閉；停用",
+      "ipa_uk": "/diːˈæk.tɪ.veɪt/",
+      "ipa_us": "/diːˈæk.tə.veɪt/",
+      "en_ex": "Online companies must systematically deactivate digital profiles registered by minors beneath the prescribed statutory limit.",
+      "zh_ex": "互聯網公司必須有系統地停用由低於法定年齡限制的未成年人所註冊的帳號。"
+    },
+    {
+      "word": "lay regulations",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "table regulations",
+        "introduce rules"
+      ],
+      "zh": "提交規例；頒布法規",
+      "ipa_uk": "/leɪ ˌreɡ.jəˈleɪ.ʃənz/",
+      "ipa_us": "/leɪ ˌreɡ.jəˈleɪ.ʃənz/",
+      "en_ex": "The government intends to lay tough regulations before parliament to limit adolescent exposure to digital feeds.",
+      "zh_ex": "政府打算向議會提交嚴格規例，以限制青少年接觸網絡資訊流的機會。"
+    },
+    {
+      "word": "non-compliant",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "defiant",
+        "disobedient"
+      ],
+      "zh": "違規的；未依循指引的",
+      "ipa_uk": "/ˌnɒn.kəmˈplaɪ.ənt/",
+      "ipa_us": "/ˌnɑːn.kəmˈplaɪ.ənt/",
+      "en_ex": "Regulators introduced severe financial penalties to penalize non-compliant corporations flouting children protection laws.",
+      "zh_ex": "監管當局引入了嚴厲的財務處罰，以制裁違反兒童保護法的違規企業。"
+    },
+    {
+      "word": "downpour",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "deluge",
+        "torrent"
+      ],
+      "zh": "傾盆大雨；豪雨",
+      "ipa_uk": "/ˈdaʊn.pɔːr/",
+      "ipa_us": "/ˈdaʊn.pɔːr/",
+      "en_ex": "Morning commuters were severely caught in an unexpected heavy downpour as severe storms hit coastal districts.",
+      "zh_ex": "當劇烈風暴襲擊沿海地區時，晨早通勤者猝不及防地遇上了一場突如其來的豪雨。"
+    },
+    {
+      "word": "air current",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "airstream",
+        "wind flow"
+      ],
+      "zh": "氣流",
+      "ipa_uk": "/eər ˈkʌr.ənt/",
+      "ipa_us": "/er ˈkɝː.ənt/",
+      "en_ex": "A strong humid southerly air current influenced local weather conditions, leading to unusually warm winter temperatures.",
+      "zh_ex": "一股強勁潮濕的偏南氣流影響了本地天氣狀況，導致出現反常溫暖的冬季氣溫。"
+    },
+    {
+      "word": "ceramicist",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "potter",
+        "clay artist"
+      ],
+      "zh": "陶藝家；陶瓷製作者",
+      "ipa_uk": "/səˈræm.ɪ.sɪst/",
+      "ipa_us": "/səˈræm.ɪ.sɪst/",
+      "en_ex": "The accomplished ceramicist instructed special education learners how to mold raw clay into dynamic expressive structures.",
+      "zh_ex": "這位造詣深厚的陶藝家指導特教學生如何將原泥塑造成生動富表現力的結構作品。"
+    },
+    {
+      "word": "palate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "7.5",
+      "synonyms": [
+        "taste",
+        "appetite"
+      ],
+      "zh": "味覺；品味能力",
+      "ipa_uk": "/ˈpæl.ət/",
+      "ipa_us": "/ˈpæl.ət/",
+      "en_ex": "Local street delicacies delight the palate while reflecting the profound historical essence of municipal culture.",
+      "zh_ex": "本土街頭美食在愉悅味蕾的同時，亦反映出城市文化的深厚歷史底蘊。"
+    }
+  ]
+}
