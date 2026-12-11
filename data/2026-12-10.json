@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-10",
+  "video_id": "kJIzuDcP7lk",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "美聯儲加息四分一厘 本港主要銀行相應上調最優惠利率 (US Federal Reserve raises interest rate by a quarter point as Hong Kong banks follow with prime rate hikes)",
+    "渣打銀行疑遭網絡攻擊 金管局證實未有客戶資料外洩 (Standard Chartered hit by suspected cyberattack with no data leakage confirmed by HKMA)",
+    "金管局成立工作小組 探索引入後量子密碼技術防禦黑客 (Hong Kong Monetary Authority forms working group to explore post-quantum cryptography)",
+    "美國眾議院通過法案 擬全面封殺中國汽車進入美市場至2042年 (US House passes legislation seeking to ban Chinese automobiles until 2042)",
+    "紐約地鐵華裔廚師遇害案 檢方指證據不足以控以仇恨犯罪引發修法呼籲 (Lack of evidence for hate crime in NYC subway murder spurs calls to tighten juvenile laws)",
+    "新西蘭航空調查指逾萬架空中巴士客機存在引擎開關故障隱患 (Aviation investigators discover potential engine switch defects in over 13,000 Airbus planes)",
+    "戴安娜王妃標誌性「復仇之裙」 紐約拍賣會以逾七百萬美元成交 (Princess Diana's iconic revenge dress fetches nearly 7.2 million dollars at New York auction)",
+    "網約車專屬保費出爐 全球首屆人工智能峰會於香港揭幕 (Ride-hailing insurance premiums revealed as inaugural AI summit opens in Hong Kong)"
+  ],
+  "items": [
+    {
+      "word": "unanimously",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "collectively",
+        "without dissent"
+      ],
+      "zh": "全體一致地",
+      "ipa_uk": "/juːˈnæn.ɪ.məs.li/",
+      "ipa_us": "/juːˈnæn.ə.məs.li/",
+      "en_ex": "The committee voted unanimously to implement stricter financial regulations across all commercial lending institutions.",
+      "zh_ex": "委員會全體一致表決通過，對所有商業借貸機構實施更嚴格的金融監管。"
+    },
+    {
+      "word": "cool the economy",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "curb growth",
+        "moderate demand"
+      ],
+      "zh": "為經濟降溫",
+      "ipa_uk": "/kuːl ði ɪˈkɒn.ə.mi/",
+      "ipa_us": "/kuːl ði ɪˈkɑː.nə.mi/",
+      "en_ex": "Central banks frequently raise interest rates to cool the economy and suppress persistent inflationary pressures.",
+      "zh_ex": "央行頻繁調高利率以給經濟降溫並壓制持續的通脹壓力。"
+    },
+    {
+      "word": "underlying",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "fundamental",
+        "intrinsic"
+      ],
+      "zh": "潛在的；根本的",
+      "ipa_uk": "/ˌʌn.dəˈlaɪ.ɪŋ/",
+      "ipa_us": "/ˌʌn.dɚˈlaɪ.ɪŋ/",
+      "en_ex": "Policymakers must address the underlying economic vulnerabilities before implementing further fiscal stimulus measures.",
+      "zh_ex": "決策者在落實進一步財政刺激措施前，必須解決根本的經濟脆弱問題。"
+    },
+    {
+      "word": "stumble",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "falter",
+        "plunge"
+      ],
+      "zh": "跌撞；（市場等）重挫動搖",
+      "ipa_uk": "/ˈstʌm.bəl/",
+      "ipa_us": "/ˈstʌm.bəl/",
+      "en_ex": "Stock indices began to stumble after tech corporations reported weaker quarterly revenue forecasts than expected.",
+      "zh_ex": "在科技企業公布遜於預期的季度收入預測後，股票指數開始大幅震盪下滑。"
+    },
+    {
+      "word": "follow suit",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "emulate",
+        "conform"
+      ],
+      "zh": "跟進；仿效",
+      "ipa_uk": "/ˈfɒl.əʊ suːt/",
+      "ipa_us": "/ˈfɑː.loʊ suːt/",
+      "en_ex": "When major commercial lenders adjusted borrowing costs, smaller credit institutions immediately followed suit.",
+      "zh_ex": "當大型商業借貸機構調整借貸成本時，較小規模的信用機構立即跟進。"
+    },
+    {
+      "word": "negative equity",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "underwater mortgage",
+        "deficit value"
+      ],
+      "zh": "負資產（物業市值低於按揭未償還餘額）",
+      "ipa_uk": "/ˈneɡ.ə.tɪv ˈek.wɪ.ti/",
+      "ipa_us": "/ˈneɡ.ə.t̬ɪv ˈek.wə.t̬i/",
+      "en_ex": "A prolonged housing downturn left thousands of recent homebuyers trapped in negative equity.",
+      "zh_ex": "持續的樓市低迷令數千名近期置業者陷入負資產的困境。"
+    },
+    {
+      "word": "irregular",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "6.5",
+      "synonyms": [
+        "anomalous",
+        "abnormal"
+      ],
+      "zh": "異常的；不合常規的",
+      "ipa_uk": "/ɪˈreɡ.jə.lər/",
+      "ipa_us": "/ɪˈreɡ.jə.lɚ/",
+      "en_ex": "Automated security software flagged irregular network activity originating from several overseas IP addresses.",
+      "zh_ex": "自動化安全軟件標記了源自數個海外IP地址的異常網絡活動。"
+    },
+    {
+      "word": "speculation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "conjecture",
+        "surmise"
+      ],
+      "zh": "推測；揣測",
+      "ipa_uk": "/ˌspek.jəˈleɪ.ʃən/",
+      "ipa_us": "/ˌspek.jəˈleɪ.ʃən/",
+      "en_ex": "The unexpected shutdown of online portal services triggered widespread speculation regarding foreign hacker interference.",
+      "zh_ex": "在線服務門戶的意外關閉引發了關於外國黑客干擾的廣泛猜測。"
+    },
+    {
+      "word": "bear the loss",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "absorb damages",
+        "incur losses"
+      ],
+      "zh": "承擔損失",
+      "ipa_uk": "/beər ðə lɒs/",
+      "ipa_us": "/ber ðə lɑːs/",
+      "en_ex": "Financial institutions pledged to bear the loss whenever fraudulent overseas ATM transactions victimized innocent cardholders.",
+      "zh_ex": "金融機構承諾，每當無辜持卡人遭受海外ATM詐騙交易侵害時，銀行將承擔損失。"
+    },
+    {
+      "word": "tutorial",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "6.5",
+      "synonyms": [
+        "instruction session",
+        "guided seminar"
+      ],
+      "zh": "指導課程；輔導培訓",
+      "ipa_uk": "/tʃuːˈtɔː.ri.əl/",
+      "ipa_us": "/tuːˈtɔːr.i.əl/",
+      "en_ex": "Regulators designed specialized tutorials to educate corporate staff about recognizing sophisticated phishing campaigns.",
+      "zh_ex": "監管機構設計了專題指導課程，培訓企業員工識別複雜的網絡釣魚攻擊。"
+    },
+    {
+      "word": "cryptography",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "8.0",
+      "synonyms": [
+        "ciphering",
+        "encryption methodology"
+      ],
+      "zh": "密碼學；密碼技術",
+      "ipa_uk": "/krɪpˈtɒɡ.rə.fi/",
+      "ipa_us": "/krɪpˈtɑː.ɡrə.fi/",
+      "en_ex": "Modern banking systems rely heavily on advanced cryptography to safeguard sensitive client credentials during transmission.",
+      "zh_ex": "現代銀行系統高度依賴先進的密碼技術，以保護傳輸過程中的敏感客戶憑證。"
+    },
+    {
+      "word": "withstand",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "resist",
+        "endure"
+      ],
+      "zh": "經受；抵擋",
+      "ipa_uk": "/wɪðˈstænd/",
+      "ipa_us": "/wɪðˈstænd/",
+      "en_ex": "Engineers are creating resilient communication frameworks capable of withstanding attacks from future quantum computers.",
+      "zh_ex": "工程師正在構建能夠抵禦未來量子計算機攻擊的彈性通信架構。"
+    },
+    {
+      "word": "in its infancy",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "rudimentary",
+        "nascent"
+      ],
+      "zh": "處於起步階段；剛萌芽",
+      "ipa_uk": "/ɪn ɪts ˈɪn.fən.si/",
+      "ipa_us": "/ɪn ɪts ˈɪn.fən.si/",
+      "en_ex": "Practical quantum computing remains in its infancy despite rapid experimental breakthroughs in academic laboratories.",
+      "zh_ex": "儘管學術實驗室取得了迅速的突破，但實用量子計算仍處於萌芽階段。"
+    },
+    {
+      "word": "readiness",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "preparedness",
+        "equipment"
+      ],
+      "zh": "準備就緒狀態",
+      "ipa_uk": "/ˈred.i.nəs/",
+      "ipa_us": "/ˈred.i.nəs/",
+      "en_ex": "The survey evaluated the digital readiness of regional banks encountering emerging technological threats.",
+      "zh_ex": "該調查評估了地區銀行面對新興技術威脅時的數字化準備程度。"
+    },
+    {
+      "word": "pertaining to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "concerning",
+        "regarding"
+      ],
+      "zh": "與……相關；關於",
+      "ipa_uk": "/pəˈteɪ.nɪŋ tuː/",
+      "ipa_us": "/pɚˈteɪ.nɪŋ tuː/",
+      "en_ex": "All directives pertaining to internal network security must be updated according to revised international protocols.",
+      "zh_ex": "所有與內部網絡安全相關的指示必須根據修訂後的國際協議進行更新。"
+    },
+    {
+      "word": "sound the alarm",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "raise the alert",
+        "issue a warning"
+      ],
+      "zh": "發出警報；敲響警鐘",
+      "ipa_uk": "/saʊnd ði əˈlɑːm/",
+      "ipa_us": "/saʊnd ði əˈlɑːrm/",
+      "en_ex": "Domestic manufacturers sounded the alarm over aggressive foreign pricing strategies threatening local manufacturing facilities.",
+      "zh_ex": "國內製造商針對威脅本地生產設施的激進外國定價策略敲響了警鐘。"
+    },
+    {
+      "word": "fast-track",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "expedite",
+        "accelerate"
+      ],
+      "zh": "快速推進；加速辦理",
+      "ipa_uk": "/ˈfɑːst.træk/",
+      "ipa_us": "/ˈfæst.træk/",
+      "en_ex": "Parliamentary leaders agreed to fast-track emergency economic legislation to avert imminent cross-border supply chain disruptions.",
+      "zh_ex": "議會領袖同意加快緊急經濟立法程序，以避免即將發生的跨境供應鏈中斷。"
+    },
+    {
+      "word": "adjourn",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "recess",
+        "suspend proceedings"
+      ],
+      "zh": "休會；延期",
+      "ipa_uk": "/əˈdʒɜːn/",
+      "ipa_us": "/əˈdʒɝːn/",
+      "en_ex": "The legislative assembly adjourned its final session before lawmakers could resolve disputes regarding vehicle import prohibitions.",
+      "zh_ex": "立法機構在議員解決有關汽車進口禁令的爭端前宣布休會。"
+    },
+    {
+      "word": "perpetrate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "commit",
+        "execute"
+      ],
+      "zh": "犯下（罪行）；實施（不法行為）",
+      "ipa_uk": "/ˈpɜː.pə.treɪt/",
+      "ipa_us": "/ˈpɝː.pə.treɪt/",
+      "en_ex": "Violent crimes perpetrated on public transit systems often induce widespread panic throughout urban commuter hubs.",
+      "zh_ex": "在大眾運輸系統中犯下的暴力罪行往往會在城市通勤樞紐中引發普遍恐慌。"
+    },
+    {
+      "word": "re-examine",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "reconsider",
+        "reevaluate"
+      ],
+      "zh": "重新審查；重新審視",
+      "ipa_uk": "/ˌriː.ɪɡˈzæm.ɪn/",
+      "ipa_us": "/ˌriː.ɪɡˈzæm.ɪn/",
+      "en_ex": "Criminologists urged lawmakers to re-examine existing sentencing guidelines for habitual juvenile offenders.",
+      "zh_ex": "犯罪學家敦促立法者重新審視現行針對青少年慣犯的量刑準則。"
+    },
+    {
+      "word": "crowdfunding",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "public funding",
+        "grassroots donation"
+      ],
+      "zh": "眾籌；群眾募資",
+      "ipa_uk": "/ˈkraʊdˌfʌn.dɪŋ/",
+      "ipa_us": "/ˈkraʊdˌfʌn.dɪŋ/",
+      "en_ex": "Online crowdfunding campaigns quickly gathered substantial financial resources to assist the bereaved victim's family.",
+      "zh_ex": "在線眾籌活動迅速籌集了可觀的財政資源，以協助遇害者的家屬。"
+    },
+    {
+      "word": "statute",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "legislation",
+        "enactment"
+      ],
+      "zh": "成文法；法令",
+      "ipa_uk": "/ˈstætʃ.uːt/",
+      "ipa_us": "/ˈstætʃ.uːt/",
+      "en_ex": "State statutes require prosecutors to establish discriminatory motivation clearly to substantiate enhanced penalty classifications.",
+      "zh_ex": "州法令要求檢察官明確證明歧視動機，以落實加重刑罰的分類。"
+    },
+    {
+      "word": "animus",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "hostility",
+        "animosity"
+      ],
+      "zh": "敵意；仇恨意圖",
+      "ipa_uk": "/ˈæn.ɪ.məs/",
+      "ipa_us": "/ˈæn.ə.məs/",
+      "en_ex": "Attorneys argued that distinct racial animus must be evident before charging defendants with official hate crimes.",
+      "zh_ex": "律師辯稱，在指控被告犯有官方仇恨罪之前，必須有明顯的種族敵意證據。"
+    },
+    {
+      "word": "motivating factor",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "driving force",
+        "primary incentive"
+      ],
+      "zh": "誘因；動機因素",
+      "ipa_uk": "/ˈməʊ.tɪ.veɪ.tɪŋ ˈfæk.tər/",
+      "ipa_us": "/ˈmoʊ.t̬ə.veɪ.t̬ɪŋ ˈfæk.tɚ/",
+      "en_ex": "Investigating detectives concluded personal vengeance rather than ethnic bias was the substantial motivating factor.",
+      "zh_ex": "負責調查的探員斷定，個人報復而非種族偏見是實質的動機因素。"
+    },
+    {
+      "word": "come to terms with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "accept",
+        "reconcile with"
+      ],
+      "zh": "接受；妥協適應（不幸現實）",
+      "ipa_uk": "/kʌm tuː tɜːmz wɪð/",
+      "ipa_us": "/kʌm tuː tɝːmz wɪð/",
+      "en_ex": "Relatives struggled to come to terms with the violent loss of their sole breadwinner under such tragic circumstances.",
+      "zh_ex": "親屬在如此悲慘的境遇下，難以接受失去家庭唯一經濟支柱的殘酷現實。"
+    },
+    {
+      "word": "autopsy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "post-mortem",
+        "necropsy"
+      ],
+      "zh": "屍體解剖；驗屍報告",
+      "ipa_uk": "/ˈɔː.tɒp.si/",
+      "ipa_us": "/ˈɑː.tɑːp.si/",
+      "en_ex": "The official autopsy revealed severe cranial trauma inconsistent with an accidental fall on the platform.",
+      "zh_ex": "正式的驗屍報告顯示嚴重的顱骨創傷，與在月台上意外跌倒的情況不符。"
+    },
+    {
+      "word": "juvenile",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "adolescent",
+        "underage"
+      ],
+      "zh": "青少年的；未成年的",
+      "ipa_uk": "/ˈdʒuː.vən.aɪl/",
+      "ipa_us": "/ˈdʒuː.və.nəl/",
+      "en_ex": "Reformers debate whether violent juvenile offenders should be rehabilitated through community programs or detention centers.",
+      "zh_ex": "改革倡導者對暴力青少年罪犯應通過社區項目重塑還是拘留中心管教展開辯論。"
+    },
+    {
+      "word": "avenue",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "channel",
+        "recourse"
+      ],
+      "zh": "途徑；方法",
+      "ipa_uk": "/ˈæv.ə.njuː/",
+      "ipa_us": "/ˈæv.ə.nuː/",
+      "en_ex": "Federal authorities promised to pursue every available legal avenue to bring the violent perpetrators to justice.",
+      "zh_ex": "聯邦當局承諾採取一切可行的法律途徑，將暴力肇事者繩之以法。"
+    },
+    {
+      "word": "faulty",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "defective",
+        "flawed"
+      ],
+      "zh": "有缺陷的；有故障的",
+      "ipa_uk": "/ˈfɒl.ti/",
+      "ipa_us": "/ˈfɑːl.t̬i/",
+      "en_ex": "Technicians determined that a faulty electrical switch had triggered erroneous alarms in cockpit navigation monitors.",
+      "zh_ex": "技術人員斷定，一個有缺陷的電氣開關引發了駕駛艙導航顯示屏的錯誤警報。"
+    },
+    {
+      "word": "fleet",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "armada",
+        "convoy"
+      ],
+      "zh": "（飛機、車輛等）機隊；車隊",
+      "ipa_uk": "/fliːt/",
+      "ipa_us": "/fliːt/",
+      "en_ex": "Aviation regulators mandated technical checks on the airline's entire fleet of modern passenger jets.",
+      "zh_ex": "航空監管部門責令對該航空公司整支現代客機機隊進行技術排查。"
+    },
+    {
+      "word": "without warning",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "abruptly",
+        "unexpectedly"
+      ],
+      "zh": "毫無預警地；出其不意地",
+      "ipa_uk": "/wɪˈðaʊt ˈwɔː.nɪŋ/",
+      "ipa_us": "/wɪˈðaʊt ˈwɔːr.nɪŋ/",
+      "en_ex": "A sudden mechanical issue caused the port turbine to deactivate without warning during mid-flight cruising.",
+      "zh_ex": "突發的機械故障導致左舷渦輪機在巡航飛行期間毫無預警地停止運轉。"
+    },
+    {
+      "word": "estranged",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "alienated",
+        "separated"
+      ],
+      "zh": "分居的；疏遠的",
+      "ipa_uk": "/ɪˈstreɪndʒd/",
+      "ipa_us": "/ɪˈstreɪndʒd/",
+      "en_ex": "The historical biography depicted the fraught relationship between the famous monarch and her estranged spouse.",
+      "zh_ex": "這本歷史傳記描繪了這位著名君主與其分居疏遠配偶之間的緊張關係。"
+    },
+    {
+      "word": "infidelity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "disloyalty",
+        "unfaithfulness"
+      ],
+      "zh": "不忠；通姦",
+      "ipa_uk": "/ˌɪn.fɪˈdel.ə.ti/",
+      "ipa_us": "/ˌɪn.fəˈdel.ə.t̬i/",
+      "en_ex": "Widespread media coverage of royal infidelity caused unprecedented constitutional turmoil during the early nineties.",
+      "zh_ex": "九十年代初，媒體對王室不忠行為的廣泛報導引發了前所未有的憲政動盪。"
+    },
+    {
+      "word": "highest bidder",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "top purchaser",
+        "winning claimant"
+      ],
+      "zh": "最高出價者",
+      "ipa_uk": "/ˈhaɪ.ɪst ˈbɪd.ər/",
+      "ipa_us": "/ˈhaɪ.ɪst ˈbɪd.ɚ/",
+      "en_ex": "The iconic royal portrait was knocked down to the highest bidder at the prestigious London auction.",
+      "zh_ex": "這幅具標誌性的王室肖像在著名的倫敦拍賣會上由出價最高者購得。"
+    },
+    {
+      "word": "memorabilia",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "mementos",
+        "collector's items"
+      ],
+      "zh": "紀念品；具有收藏價值的物品",
+      "ipa_uk": "/ˌmem.ər.əˈbɪl.i.ə/",
+      "ipa_us": "/ˌmem.ɚ.əˈbɪl.jə/",
+      "en_ex": "International collectors eagerly bid astronomical amounts for rare memorabilia associated with twentieth-century cultural legends.",
+      "zh_ex": "國際收藏家爭相以天價競拍與二十世紀文化傳奇人物相關的罕見紀念品。"
+    },
+    {
+      "word": "garment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "attire",
+        "apparel"
+      ],
+      "zh": "服裝；衣服",
+      "ipa_uk": "/ˈɡɑː.mənt/",
+      "ipa_us": "/ˈɡɑːr.mənt/",
+      "en_ex": "Museum conservators carefully stabilized the antique silk garment to prevent environmental degradation in storage.",
+      "zh_ex": "博物館修復專家仔細加固了這件古董絲綢服裝，以防存儲過程中的環境損耗。"
+    },
+    {
+      "word": "provenance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "origin",
+        "lineage"
+      ],
+      "zh": "出處；起源背景",
+      "ipa_uk": "/ˈprɒv.ɪ.nəns/",
+      "ipa_us": "/ˈprɑː.və.nəns/",
+      "en_ex": "Documented provenance greatly enhances the auction valuation of historical artifacts displayed in public galleries.",
+      "zh_ex": "有文獻記錄的流傳出處大大提升了在公共展館中展出的歷史文物的拍賣估值。"
+    },
+    {
+      "word": "figure-hugging",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "form-fitting",
+        "tightly tailored"
+      ],
+      "zh": "緊身貼體的",
+      "ipa_uk": "/ˈfɪɡ.ərˌhʌɡ.ɪŋ/",
+      "ipa_us": "/ˈfɪɡ.jɚˌhʌɡ.ɪŋ/",
+      "en_ex": "The celebrity wore an elegant figure-hugging velvet gown that immediately dominated front-page entertainment coverage.",
+      "zh_ex": "這位名人身穿一件優雅貼身的絲絨禮服，隨即佔據了娛樂新聞的頭版。"
+    },
+    {
+      "word": "dub",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "christen",
+        "label"
+      ],
+      "zh": "稱……為；給……起綽號",
+      "ipa_uk": "/dʌb/",
+      "ipa_us": "/dʌb/",
+      "en_ex": "Journalists quickly dubbed the provocative off-the-shoulder outfit the ultimate symbol of stylistic defiance.",
+      "zh_ex": "記者們迅速將這件大膽的露肩服裝冠以時尚反抗終極象徵的美名。"
+    },
+    {
+      "word": "proceeds",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "earnings",
+        "receipts"
+      ],
+      "zh": "收益；拍賣款項",
+      "ipa_uk": "/ˈprəʊ.siːdz/",
+      "ipa_us": "/ˈproʊ.siːdz/",
+      "en_ex": "Organizers confirmed that gross proceeds generated from the charity auction would assist regional hospital infrastructure.",
+      "zh_ex": "主辦方證實，慈善拍賣產生的總收益將用於支持地區醫院基建。"
+    },
+    {
+      "word": "premium",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "insurance fee",
+        "surcharge"
+      ],
+      "zh": "保險費",
+      "ipa_uk": "/ˈpriː.mi.əm/",
+      "ipa_us": "/ˈpriː.mi.əm/",
+      "en_ex": "Commercial vehicle operators expressed dismay over escalating insurance premiums required for commercial ride-hailing services.",
+      "zh_ex": "商用車營運商對商用網約車服務所需的高昂保險費表示沮喪。"
+    },
+    {
+      "word": "no claims discount",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "safe-driver rebate",
+        "claims-free reduction"
+      ],
+      "zh": "無索償折扣（NCD）",
+      "ipa_uk": "/nəʊ kleɪmz ˈdɪs.kaʊnt/",
+      "ipa_us": "/noʊ kleɪmz ˈdɪs.kaʊnt/",
+      "en_ex": "Motorists maintaining a clean driving record qualify for a substantial no claims discount on annual policies.",
+      "zh_ex": "保持良好駕駛記錄的車主有資格在年度保單中獲得大幅度的無索償折扣。"
+    },
+    {
+      "word": "underwriter",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "insurer",
+        "risk assessor"
+      ],
+      "zh": "核保人；承保機構",
+      "ipa_uk": "/ˈʌn.dəˌraɪ.tər/",
+      "ipa_us": "/ˈʌn.dɚˌraɪ.t̬ɚ/",
+      "en_ex": "Insurance underwriters carefully evaluate fleet accident statistics before establishing mandatory commercial coverage prices.",
+      "zh_ex": "保險核保人在確定法定商業承保定價前，會審慎評估車隊事故數據。"
+    },
+    {
+      "word": "allocate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "assign",
+        "apportion"
+      ],
+      "zh": "配發；分配",
+      "ipa_uk": "/ˈæl.ə.keɪt/",
+      "ipa_us": "/ˈæl.ə.keɪt/",
+      "en_ex": "Transport authorities will allocate vehicle permits sequentially through an audited digital quota system next spring.",
+      "zh_ex": "運輸部門將於明年春季通過經審計的數碼配額系統依序配發車輛許可證。"
+    },
+    {
+      "word": "laureate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 20,
+      "band": "8.0",
+      "synonyms": [
+        "prizewinner",
+        "honoree"
+      ],
+      "zh": "獲獎者；榮譽得主",
+      "ipa_uk": "/ˈlɒr.i.ət/",
+      "ipa_us": "/ˈlɔːr.i.ət/",
+      "en_ex": "The Nobel laureate shared ground-breaking insights regarding novel synthetic materials during the international research symposium.",
+      "zh_ex": "這位諾貝爾獎得主在國際研討會上分享了關於新型合成材料的開創性見解。"
+    },
+    {
+      "word": "keynote speech",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "plenary address",
+        "opening presentation"
+      ],
+      "zh": "主題演講",
+      "ipa_uk": "/ˈkiː.nəʊt spiːtʃ/",
+      "ipa_us": "/ˈkiː.noʊt spiːtʃ/",
+      "en_ex": "The distinguished academic delivered an inspiring keynote speech outlining ethics in artificial intelligence and university pedagogy.",
+      "zh_ex": "這位著名學者發表了富有啟發性的主題演講，概述了人工智能與大學教學中的倫理議題。"
+    },
+    {
+      "word": "commence",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "initiate",
+        "inaugurate"
+      ],
+      "zh": "開始；著手進行",
+      "ipa_uk": "/kəˈmens/",
+      "ipa_us": "/kəˈmens/",
+      "en_ex": "The newly completed industrial research institute will commence official testing operations later this month.",
+      "zh_ex": "新建成的工業研發機構將於本月晚些時候正式展開測試營運。"
+    },
+    {
+      "word": "capacity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "capability",
+        "volume"
+      ],
+      "zh": "（運算或生產）能力；容量",
+      "ipa_uk": "/kəˈpæs.ə.ti/",
+      "ipa_us": "/kəˈpæs.ə.t̬i/",
+      "en_ex": "The technological park aims to enhance supercomputing capacity to accommodate complex machine learning experiments.",
+      "zh_ex": "該科技園旨在提升超級運算能力，以應付複雜的機器學習實驗需求。"
+    },
+    {
+      "word": "underway",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "in progress",
+        "ongoing"
+      ],
+      "zh": "正在進行的",
+      "ipa_uk": "/ˌʌn.dəˈweɪ/",
+      "ipa_us": "/ˌʌn.dɚˈweɪ/",
+      "en_ex": "Extensive construction is underway to build cross-border data processing hubs supporting northern metropolitan expansion.",
+      "zh_ex": "大規模建設正在進行中，以興建支持北部都會區發展的跨境數據處理樞紐。"
+    },
+    {
+      "word": "shutdown",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "stoppage",
+        "halt"
+      ],
+      "zh": "（機械、發動機）停轉；關閉",
+      "ipa_uk": "/ˈʃʌt.daʊn/",
+      "ipa_us": "/ˈʃʌt.daʊn/",
+      "en_ex": "Pilots performed a textbook emergency diversion following an uncommanded engine shutdown during mid-flight cruise.",
+      "zh_ex": "在巡航飛行期間遭遇發動機非指令性停轉後，飛行員執行了教科書式的緊急備降。"
+    }
+  ]
+}
