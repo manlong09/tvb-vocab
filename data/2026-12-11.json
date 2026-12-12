@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-11",
+  "video_id": "shzzA2jatnk",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "港鐵東涌西站月台樁柱工藝造假廉署拘捕14人 (ICAC arrests 14 over substandard pillars and suspected fraud at MTR Tung Chung West station)",
+    "網約車保險產品陸續登場業界提醒司機留意條款 (Insurers roll out ride-hailing vehicle policies amid new government regulations)",
+    "首間中醫醫院啟用24小時住院服務提供93張病床 (Hong Kong Chinese Medicine Hospital launches 24-hour inpatient care with 93 beds)",
+    "貝魯特示威者與防暴警察激烈衝突抗議涉真主黨炸藥案 (Clashes erupt in Beirut as Lebanese forces fire tear gas at Hezbollah supporters)",
+    "特朗普稱美中美貿易休戰將獲延長習近平將赴邁阿密 (Trump says US-China trade truce will be extended ahead of Xi's G20 visit)",
+    "英偉達行政總裁黃仁勳赴國會聽證會就晶片流入中國作供 (Nvidia CEO Jensen Huang testifies before US Congress over chip diversion to China)",
+    "印尼國會選出農長蘇萊曼為副總統以鞏固政權 (Indonesian parliament elects Agriculture Minister Amran Suliman as vice president)",
+    "港深西部鐵路香港段刊憲工展會維園熱鬧揭幕 (Hong Kong gazettes western rail link scheme as 60th Brands and Products Expo opens)"
+  ],
+  "items": [
+    {
+      "word": "fall short of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "fail to meet",
+        "be deficient in"
+      ],
+      "zh": "未達到；低於（標準或預期長度）",
+      "ipa_uk": "/fɔːl ʃɔːt əv/",
+      "ipa_us": "/fɑːl ʃɔːrt əv/",
+      "en_ex": "Several concrete pillars fell short of the ceiling, requiring immediate structural evaluations by qualified engineers.",
+      "zh_ex": "數根混凝土支柱未達到天花板高度，需要合資格工程師立即進行結構評估。"
+    },
+    {
+      "word": "main contractor",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "principal builder",
+        "general contractor"
+      ],
+      "zh": "總承辦商；總承包商",
+      "ipa_uk": "/meɪn kənˈtræk.tər/",
+      "ipa_us": "/meɪn ˈkɑːn.træk.tɚ/",
+      "en_ex": "The main contractor faces rigorous questioning over alleged irregularities discovered during station platform construction.",
+      "zh_ex": "總承辦商因車站月台施工期間發現的涉嫌違規行為而面臨嚴格質詢。"
+    },
+    {
+      "word": "routine inspection",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 19,
+      "band": "6.5",
+      "synonyms": [
+        "regular examination",
+        "scheduled audit"
+      ],
+      "zh": "例行巡查；常規檢驗",
+      "ipa_uk": "/ruːˈtiːn ɪnˈspek.ʃən/",
+      "ipa_us": "/ruːˈtiːn ɪnˈspek.ʃən/",
+      "en_ex": "During a routine inspection, quality control inspectors spotted unauthorized fillers inside structural columns.",
+      "zh_ex": "在一次例行巡查中，品檢人員發現了結構柱內使用未經授權的填充物。"
+    },
+    {
+      "word": "terminus",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "terminal",
+        "depot"
+      ],
+      "zh": "終點站",
+      "ipa_uk": "/ˈtɜː.mɪ.nəs/",
+      "ipa_us": "/ˈtɝː.mɪ.nəs/",
+      "en_ex": "The new underground terminus will connect suburban commuters directly to the bustling central business district.",
+      "zh_ex": "這座新的地下終點站將把郊區通勤者直接連接至繁華的市中心商業區。"
+    },
+    {
+      "word": "supervisory",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "managerial",
+        "overseeing"
+      ],
+      "zh": "監督的；管理的",
+      "ipa_uk": "/ˌsuː.pəˈvaɪ.zər.i/",
+      "ipa_us": "/ˌsuː.pɚˈvaɪ.zɚ.i/",
+      "en_ex": "Seven supervisory officers were questioned regarding their failure to enforce standard building protocols on site.",
+      "zh_ex": "七名監督管理人員因未能在工地執行標準建築規範而受到訊問。"
+    },
+    {
+      "word": "frontline",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "first-line",
+        "operational"
+      ],
+      "zh": "前線的；基層的",
+      "ipa_uk": "/ˈfrʌnt.laɪn/",
+      "ipa_us": "/ˈfrʌnt.laɪn/",
+      "en_ex": "Effective safety guidelines must be clearly communicated to frontline laborers executing concrete pouring daily.",
+      "zh_ex": "必須向每日執行混凝土澆灌的前線工人清晰傳達有效的安全指引。"
+    },
+    {
+      "word": "defraud",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "swindle",
+        "cheat"
+      ],
+      "zh": "詐欺；詐騙",
+      "ipa_uk": "/dɪˈfrɔːd/",
+      "ipa_us": "/dɪˈfrɑːd/",
+      "en_ex": "Workers conspired to defraud project managers by concealing construction flaws with cheap foam boards.",
+      "zh_ex": "工人合謀以廉價泡沫板掩蓋建築缺陷，企圖詐騙工程管理人員。"
+    },
+    {
+      "word": "shoring",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "propping",
+        "bracing"
+      ],
+      "zh": "支撐結構；斜撐支架",
+      "ipa_uk": "/ˈʃɔː.rɪŋ/",
+      "ipa_us": "/ˈʃɔːr.ɪŋ/",
+      "en_ex": "A sturdy steel shoring system prevented the ceiling from sagging while flawed columns were repaired.",
+      "zh_ex": "在修復有缺陷的立柱時，堅固的鋼製支撐結構防止了天花板下陷。"
+    },
+    {
+      "word": "grout",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "mortar",
+        "cement paste"
+      ],
+      "zh": "灌漿；薄泥漿",
+      "ipa_uk": "/ɡraʊt/",
+      "ipa_us": "/ɡraʊt/",
+      "en_ex": "Engineers injected specialized grout under pressure into the structural void to restore load integrity.",
+      "zh_ex": "工程師將專用灌漿加壓注入結構空隙中，以恢復承重完整性。"
+    },
+    {
+      "word": "concourse",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "foyer",
+        "atrium"
+      ],
+      "zh": "（車站、機場等的）大堂；中央廣場",
+      "ipa_uk": "/ˈkɒŋ.kɔːs/",
+      "ipa_us": "/ˈkɑːn.kɔːrs/",
+      "en_ex": "The station concourse accommodates ticket barriers and retail outlets designed to handle peak commuter traffic.",
+      "zh_ex": "車站大堂設有閘機和零售商店，旨在應對尖峰時段的通勤人流。"
+    },
+    {
+      "word": "excavate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "unearth",
+        "hollow out"
+      ],
+      "zh": "開挖；挖掘",
+      "ipa_uk": "/ˈek.skə.veɪt/",
+      "ipa_us": "/ˈek.skə.veɪt/",
+      "en_ex": "Contractors plan to excavate subterranean rock layers before casting the concrete foundations next spring.",
+      "zh_ex": "承包商計劃在明年春季澆注混凝土基礎之前開挖地下岩層。"
+    },
+    {
+      "word": "slab",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "plate",
+        "block"
+      ],
+      "zh": "厚板；樓板",
+      "ipa_uk": "/slæb/",
+      "ipa_us": "/slæb/",
+      "en_ex": "Casting the reinforced floor slab required continuous supervision to prevent structural stress fractures.",
+      "zh_ex": "澆築鋼筋混凝土樓板需要持續監督，以防止出現結構應力裂紋。"
+    },
+    {
+      "word": "step up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "intensify",
+        "escalate"
+      ],
+      "zh": "加強；提升",
+      "ipa_uk": "/step ʌp/",
+      "ipa_us": "/step ʌp/",
+      "en_ex": "Authorities must step up supervision over major infrastructure projects to deter shoddy construction work.",
+      "zh_ex": "當局必須加強對重大基礎設施項目的監督，以杜絕偷工減料工程。"
+    },
+    {
+      "word": "ride hailing",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "ride-sharing",
+        "e-hailing"
+      ],
+      "zh": "網約車服務",
+      "ipa_uk": "/raɪd ˈheɪ.lɪŋ/",
+      "ipa_us": "/raɪd ˈheɪ.lɪŋ/",
+      "en_ex": "The government launched new regulations governing ride hailing platforms to guarantee commuter safety.",
+      "zh_ex": "政府推出了針對網約車平台的新規管措施，以保障乘客安全。"
+    },
+    {
+      "word": "motorist",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "driver",
+        "commuter"
+      ],
+      "zh": "駕駛者；汽車司機",
+      "ipa_uk": "/ˈməʊ.tər.ɪst/",
+      "ipa_us": "/ˈmoʊ.t̬ɚ.ɪst/",
+      "en_ex": "Every licensed motorist must verify insurance terms carefully before accepting online passenger bookings.",
+      "zh_ex": "每位持牌駕駛者在接受網約載客預約前，都必須仔細核對保險條款。"
+    },
+    {
+      "word": "quota",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "allocation",
+        "allowance"
+      ],
+      "zh": "配額；限額",
+      "ipa_uk": "/ˈkwəʊ.tə/",
+      "ipa_us": "/ˈkwoʊ.t̬ə/",
+      "en_ex": "The transport bureau introduced a strict quota for commercial vehicle permits to curb traffic congestion.",
+      "zh_ex": "運輸局對商用車許可證實行嚴格配額制，以緩解交通擁擠。"
+    },
+    {
+      "word": "lottery",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "draw",
+        "ballot"
+      ],
+      "zh": "抽籤；彩票",
+      "ipa_uk": "/ˈlɒt.ər.i/",
+      "ipa_us": "/ˈlɑː.t̬ɚ.i/",
+      "en_ex": "Eligible applicants will be selected through an open lottery when overall demand surpasses availability.",
+      "zh_ex": "當總需求超過供應時，將透過公開抽籤選出合格的申請人。"
+    },
+    {
+      "word": "compensation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "reimbursement",
+        "reparation"
+      ],
+      "zh": "賠償金；補償",
+      "ipa_uk": "/ˌkɒm.penˈseɪ.ʃən/",
+      "ipa_us": "/ˌkɑːm.pənˈseɪ.ʃən/",
+      "en_ex": "Accident victims are legally entitled to monetary compensation covering medical expenses and loss of wages.",
+      "zh_ex": "事故受害者在法律上有權獲得涵蓋醫療費用和工資損失的經濟賠償。"
+    },
+    {
+      "word": "inpatient",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "hospitalized patient",
+        "admitted patient"
+      ],
+      "zh": "住院病人；住院服務",
+      "ipa_uk": "/ˈɪnˌpeɪ.ʃənt/",
+      "ipa_us": "/ˈɪnˌpeɪ.ʃənt/",
+      "en_ex": "The dedicated Chinese medicine hospital opened round-the-clock inpatient services to cater to chronic illnesses.",
+      "zh_ex": "專科中醫醫院啟用了全天候住院服務，以應對各類慢性疾病。"
+    },
+    {
+      "word": "spur",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "outgrowth",
+        "projection"
+      ],
+      "zh": "骨刺；骨質增生",
+      "ipa_uk": "/spɜːr/",
+      "ipa_us": "/spɝː/",
+      "en_ex": "Painful bone spurs in her cervical spine severely restricted movement until therapeutic massage provided relief.",
+      "zh_ex": "她頸椎部位疼痛的骨刺嚴重限制了活動，直到理療推拿帶來緩解。"
+    },
+    {
+      "word": "rheumatism",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "arthritis",
+        "joint disorder"
+      ],
+      "zh": "風濕病",
+      "ipa_uk": "/ˈruː.mə.tɪ.zəm/",
+      "ipa_us": "/ˈruː.mə.tɪ.zəm/",
+      "en_ex": "Older patients with severe rheumatism frequently seek integrative herbal remedies to ease persistent joint stiffness.",
+      "zh_ex": "患有嚴重風濕病的年長患者經常尋求中草藥整合療法，以緩解持續的關節僵硬。"
+    },
+    {
+      "word": "subsidize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "fund",
+        "underwrite"
+      ],
+      "zh": "補貼；資助",
+      "ipa_uk": "/ˈsʌb.sɪ.daɪz/",
+      "ipa_us": "/ˈsʌb.sə.daɪz/",
+      "en_ex": "Government subsidies help subsidize inpatient beds, making specialized treatments accessible to working-class families.",
+      "zh_ex": "政府補貼有助於資助住院病床，讓工薪階層家庭也能享有專科治療。"
+    },
+    {
+      "word": "ward",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "infirmary",
+        "hospital unit"
+      ],
+      "zh": "病房；病區",
+      "ipa_uk": "/wɔːd/",
+      "ipa_us": "/wɔːrd/",
+      "en_ex": "Senior clinicians conduct routine rounds across the rehabilitation ward every morning to adjust prescription dosages.",
+      "zh_ex": "資深臨床醫生每天早晨在康復病房進行常規查房，以調整處方劑量。"
+    },
+    {
+      "word": "acupuncture",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "needle therapy",
+        "acupressure"
+      ],
+      "zh": "針灸",
+      "ipa_uk": "/ˈæk.jə.pʌŋk.tʃər/",
+      "ipa_us": "/ˈæk.jə.pʌŋk.tʃɚ/",
+      "en_ex": "Patients experiencing chronic back pain reported marked improvement after receiving daily acupuncture sessions.",
+      "zh_ex": "患有慢性背痛的患者在接受每日針灸治療後，病情顯著好轉。"
+    },
+    {
+      "word": "therapeutic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "curative",
+        "healing"
+      ],
+      "zh": "治療的；有療效的",
+      "ipa_uk": "/ˌθer.əˈpjuː.tɪk/",
+      "ipa_us": "/ˌθer.əˈpjuː.t̬ɪk/",
+      "en_ex": "A combination of herbal medication and therapeutic massage significantly accelerated the patient's recovery trajectory.",
+      "zh_ex": "草藥配合治療性推拿顯著加快了患者的康復進程。"
+    },
+    {
+      "word": "disperse",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "scatter",
+        "dissipate"
+      ],
+      "zh": "驅散；散開",
+      "ipa_uk": "/dɪˈspɜːs/",
+      "ipa_us": "/dɪˈspɝːs/",
+      "en_ex": "Security forces utilized water cannons and tear gas canisters to disperse violent crowds outside parliament.",
+      "zh_ex": "安全部隊使用水炮和催淚彈驅散議會大樓外的暴亂人群。"
+    },
+    {
+      "word": "riot",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "unrest",
+        "turmoil"
+      ],
+      "zh": "暴動；騷亂",
+      "ipa_uk": "/ˈraɪ.ət/",
+      "ipa_us": "/ˈraɪ.ət/",
+      "en_ex": "Riot officers formed tight protective formations when demonstrators hurled homemade explosive devices across the barricade.",
+      "zh_ex": "當示威者隔著路障投擲自製爆炸裝置時，防暴警員組成了嚴密的防禦陣型。"
+    },
+    {
+      "word": "push back",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "repel",
+        "resist"
+      ],
+      "zh": "擊退；抵制",
+      "ipa_uk": "/pʊʃ bæk/",
+      "ipa_us": "/pʊʃ bæk/",
+      "en_ex": "Riot squads used heavy plexiglass shields to push back hostile groups blocking highway access routes.",
+      "zh_ex": "防暴分隊利用重型有機玻璃盾牌擊退封鎖高速公路出入口的敵對團體。"
+    },
+    {
+      "word": "seize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "confiscate",
+        "impound"
+      ],
+      "zh": "沒收；查扣",
+      "ipa_uk": "/siːz/",
+      "ipa_us": "/siːz/",
+      "en_ex": "Customs agents acted quickly to seize a massive cargo shipment containing military-grade munitions.",
+      "zh_ex": "海關人員迅速採取行動，查扣了一批裝有軍用級彈藥的巨型貨物。"
+    },
+    {
+      "word": "judicial",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "legal",
+        "judiciary"
+      ],
+      "zh": "司法的；審判的",
+      "ipa_uk": "/dʒuːˈdɪʃ.əl/",
+      "ipa_us": "/dʒuːˈdɪʃ.əl/",
+      "en_ex": "The cabinet referred the cross-border smuggling case directly to the highest judicial body for adjudication.",
+      "zh_ex": "內閣將這起跨境走私案件直接移交最高司法機構進行裁決。"
+    },
+    {
+      "word": "truce",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "ceasefire",
+        "armistice"
+      ],
+      "zh": "休戰；停戰協定",
+      "ipa_uk": "/truːs/",
+      "ipa_us": "/truːs/",
+      "en_ex": "Both economic superpowers agreed to prolong the temporary trade truce to facilitate multilateral negotiations.",
+      "zh_ex": "兩大經濟超級大國同意延長臨時貿易休戰協定，以促進多邊談判。"
+    },
+    {
+      "word": "expire",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "lapse",
+        "terminate"
+      ],
+      "zh": "期滿；失效",
+      "ipa_uk": "/ɪkˈspaɪər/",
+      "ipa_us": "/ɪkˈspaɪr/",
+      "en_ex": "Unless renewed by diplomatic delegates, the bilateral tariff exemptions will officially expire at midnight.",
+      "zh_ex": "除非獲得外交代表續簽，否則雙邊關稅豁免將於午夜正式失效。"
+    },
+    {
+      "word": "summit",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "convention",
+        "assembly"
+      ],
+      "zh": "高峰會；首腦會議",
+      "ipa_uk": "/ˈsʌm.ɪt/",
+      "ipa_us": "/ˈsʌm.ɪt/",
+      "en_ex": "World leaders congregated at the annual international summit to address global supply chains and inflation.",
+      "zh_ex": "世界各國領導人齊聚年度國際高峰會，共同探討全球供應鏈與通貨膨脹問題。"
+    },
+    {
+      "word": "closed-door",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "in camera",
+        "confidential"
+      ],
+      "zh": "閉門的；秘密的",
+      "ipa_uk": "/ˌkləʊzdˈdɔːr/",
+      "ipa_us": "/ˌkloʊzdˈdɔːr/",
+      "en_ex": "Lawmakers held a tense closed-door hearing to examine sensitive national security breaches in the tech industry.",
+      "zh_ex": "議員們舉行了一場緊張的閉門聽證會，以審查科技行業敏感的國家安全漏洞。"
+    },
+    {
+      "word": "spying",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "espionage",
+        "surveillance"
+      ],
+      "zh": "間諜活動；刺探",
+      "ipa_uk": "/ˈspaɪ.ɪŋ/",
+      "ipa_us": "/ˈspaɪ.ɪŋ/",
+      "en_ex": "Diplomatic ties worsened after officials leveled mutual accusations involving corporate espionage and state-sponsored spying.",
+      "zh_ex": "在官方相互指控涉及企業間諜活動和國家資助的刺探情報後，雙邊外交關係進一步惡化。"
+    },
+    {
+      "word": "overhaul",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "restructuring",
+        "reorganization"
+      ],
+      "zh": "徹底改革；全面改造",
+      "ipa_uk": "/ˈəʊ.və.hɔːl/",
+      "ipa_us": "/ˈoʊ.vɚ.hɑːl/",
+      "en_ex": "The chief executive promised a comprehensive overhaul of distribution pipelines to curb unauthorized re-exports.",
+      "zh_ex": "該行政總裁承諾徹底改革分銷管道，以遏制未經授權的再出口。"
+    },
+    {
+      "word": "credibility",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "trustworthiness",
+        "plausibility"
+      ],
+      "zh": "可信度；公信力",
+      "ipa_uk": "/ˌkred.əˈbɪl.ə.ti/",
+      "ipa_us": "/ˌkred.əˈbɪl.ə.t̬i/",
+      "en_ex": "The executive struggled to maintain credibility after congressional inquiries revealed gaps in his sworn statements.",
+      "zh_ex": "國會調查揭露其宣誓證詞存在疑點後，該高管難以維持其公信力。"
+    },
+    {
+      "word": "point fingers at",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "blame",
+        "lay fault on"
+      ],
+      "zh": "指責；怪罪",
+      "ipa_uk": "/pɔɪnt ˈfɪŋ.ɡəz æt/",
+      "ipa_us": "/pɔɪnt ˈfɪŋ.ɡɚz æt/",
+      "en_ex": "Politicians often point fingers at rival departments whenever security protocol failures lead to public embarrassment.",
+      "zh_ex": "每當安全協定失靈導致公眾尷尬時，政客們往往會把矛頭指向敵對部門。"
+    },
+    {
+      "word": "affiliation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "association",
+        "connection"
+      ],
+      "zh": "聯繫；隸屬關係",
+      "ipa_uk": "/əˌfɪl.iˈeɪ.ʃən/",
+      "ipa_us": "/əˌfɪl.iˈeɪ.ʃən/",
+      "en_ex": "Intelligence briefings documented an undeclared affiliation between the foreign contractor and adversary intelligence units.",
+      "zh_ex": "情報簡報記錄了該外國承包商與敵對情報單位之間未申報的隸屬關係。"
+    },
+    {
+      "word": "plenary",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "general",
+        "comprehensive"
+      ],
+      "zh": "全體的；全體出席的大會",
+      "ipa_uk": "/ˈpliː.nər.i/",
+      "ipa_us": "/ˈpliː.nɚ.i/",
+      "en_ex": "A unanimous vote taken during Friday's plenary assembly confirmed the appointment of the cabinet minister.",
+      "zh_ex": "週五全體大會上的一致表決確認了該內閣部長的任命。"
+    },
+    {
+      "word": "realignment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "reorganization",
+        "reshuffle"
+      ],
+      "zh": "重組；重新結盟",
+      "ipa_uk": "/ˌriː.əˈlaɪn.mənt/",
+      "ipa_us": "/ˌriː.əˈlaɪn.mənt/",
+      "en_ex": "The surprise cabinet appointment triggered a massive political realignment across established parliamentary factions.",
+      "zh_ex": "這一出人意料的內閣任命引發了各議會既定派系之間大規模的政治重組。"
+    },
+    {
+      "word": "treasonous",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "traitorous",
+        "subversive"
+      ],
+      "zh": "叛國的；大逆不道的",
+      "ipa_uk": "/ˈtriː.zən.əs/",
+      "ipa_us": "/ˈtriː.zən.əs/",
+      "en_ex": "Military prosecutors uncovered a treasonous plot devised by rogue elements seeking to undermine administrative rule.",
+      "zh_ex": "軍事檢察官破獲了一起由意圖破壞行政統治的不法分子策劃的叛國陰謀。"
+    },
+    {
+      "word": "handpick",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "select personally",
+        "single out"
+      ],
+      "zh": "精心挑選；欽定",
+      "ipa_uk": "/ˌhændˈpɪk/",
+      "ipa_us": "/ˌhændˈpɪk/",
+      "en_ex": "The head of state chose to handpick a seasoned agricultural entrepreneur to serve as deputy leader.",
+      "zh_ex": "國家元首親自挑選了一位經驗豐富的農業企業家擔任副領導人。"
+    },
+    {
+      "word": "vacancy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "opening",
+        "empty post"
+      ],
+      "zh": "空缺；職缺",
+      "ipa_uk": "/ˈveɪ.kən.si/",
+      "ipa_us": "/ˈveɪ.kən.si/",
+      "en_ex": "Parliament convened urgently to fill the unexpected vacancy created by the sudden resignation of the vice president.",
+      "zh_ex": "議會緊急開會，以填補副總統突然辭職造成的出人意料的職位空缺。"
+    },
+    {
+      "word": "gazette",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "publish officially",
+        "proclaim"
+      ],
+      "zh": "刊登憲報；正式公告",
+      "ipa_uk": "/ɡəˈzet/",
+      "ipa_us": "/ɡəˈzet/",
+      "en_ex": "The government chose to gazette the cross-border railway scheme ahead of next year's procurement round.",
+      "zh_ex": "政府決定在明年的採購程序之前將跨境鐵路方案刊登憲報。"
+    },
+    {
+      "word": "collocation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "co-location",
+        "joint positioning"
+      ],
+      "zh": "一地兩檢；並列配置",
+      "ipa_uk": "/ˌkɒl.əˈkeɪ.ʃən/",
+      "ipa_us": "/ˌkɑː.ləˈkeɪ.ʃən/",
+      "en_ex": "A convenient collocation arrangement allows travelers to clear both immigration checkpoints within a single terminal.",
+      "zh_ex": "便利的一地兩檢安排使旅客能夠在單一客運大樓內完成兩個出入境檢查。"
+    },
+    {
+      "word": "customs clearance",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "border inspection",
+        "customs processing"
+      ],
+      "zh": "清關；海關檢查",
+      "ipa_uk": "/ˈkʌs.təmz ˈklɪə.rəns/",
+      "ipa_us": "/ˈkʌs.təmz ˈklɪr.əns/",
+      "en_ex": "Automated kiosks streamline customs clearance, enabling cross-boundary train passengers to complete screening rapidly.",
+      "zh_ex": "自助服務機簡化了清關程序，使跨境列車乘客能夠迅速完成審驗。"
+    },
+    {
+      "word": "booth",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "stall",
+        "stand"
+      ],
+      "zh": "攤位；展位",
+      "ipa_uk": "/buːð/",
+      "ipa_us": "/buːθ/",
+      "en_ex": "Hundreds of corporate stalls and local artisan booths were erected throughout the lively exhibition park.",
+      "zh_ex": "數百個企業攤位和本地工藝展位在熱鬧的展覽公園內搭建起來。"
+    },
+    {
+      "word": "abalone",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "7.5",
+      "synonyms": [
+        "sea ear",
+        "edible mollusk"
+      ],
+      "zh": "鮑魚",
+      "ipa_uk": "/ˌæb.əˈləʊ.ni/",
+      "ipa_us": "/ˌæb.əˈloʊ.ni/",
+      "en_ex": "Discounted packs of dried abalone attracted lengthy queues of budget shoppers hoping to stock up early.",
+      "zh_ex": "特價乾鮑禮包吸引了大批精打細算的購物者大排長龍，希望提早囤貨。"
+    },
+    {
+      "word": "quail",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "7.5",
+      "synonyms": [
+        "game bird",
+        "fowl"
+      ],
+      "zh": "鵪鶉",
+      "ipa_uk": "/kweɪl/",
+      "ipa_us": "/kweɪl/",
+      "en_ex": "Innovative culinary stalls offered marinated quail delicacies cooked using Chinese rice wine and European spirits.",
+      "zh_ex": "創新的美食攤位推出了用中國米酒和歐洲烈酒烹製的醃製鵪鶉佳餚。"
+    }
+  ]
+}

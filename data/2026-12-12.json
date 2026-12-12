@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-12",
+  "video_id": "GtFysXptI5A",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "男子倒斃深水埗運動場廁格三日始被發現 康文署展開內部調查 (Man found dead inside Sham Shui Po sports ground toilet after three days as LCSD launches internal investigation)",
+    "塞爾維亞炸藥工廠午夜大爆炸釀至少六百傷 當局緊急疏散全鎮居民 (Blast at Serbian explosives factory injures at least 600 prompting mass evacuation of town)",
+    "紐約地鐵華裔廚師遭圍毆致死案 涉案少女續押引發全美反暴力集會 (Teenager kept in custody over deadly NYC subway beating of Chinese chef as nationwide protests mount)",
+    "美國國會通過臨時撥款法案 成功避免聯邦政府停擺 (US Congress passes stopgap funding bill to avert partial government shutdown)",
+    "珠海航展首設海上裝備展區 海軍現役戰艦開放公眾登艦參觀 (Zhuhai Airshow debuts dedicated maritime zone showcasing active PLA Navy warships)",
+    "南非少年未經安檢登國泰客機飛抵香港 涉事機場職員停職受查 (South African teen boards Cathay Pacific flight to Hong Kong without document checks)",
+    "瑪麗醫院新大樓升降機完成修復 預計農曆新年前完成搬遷 (Queen Mary Hospital elevator repairs wrap up ahead of planned relocation before Lunar New Year)",
+    "世界乒聯總決賽首度移師啟德體育園 國家隊名將順利晉級四強 (WTT Finals debut at Kai Tak Sports Park as national team stars advance to semi-finals)"
+  ],
+  "items": [
+    {
+      "word": "belongings",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "possessions",
+        "personal effects"
+      ],
+      "zh": "個人物品，隨身行李",
+      "ipa_uk": "/bɪˈlɒŋ.ɪŋz/",
+      "ipa_us": "/bɪˈlɑːŋ.ɪŋz/",
+      "en_ex": "Staff collected the unattended belongings left in the changing room before locking the sports ground facilities.",
+      "zh_ex": "職員在鎖閉體育場設施前，收拾了更衣室內無人看管的個人隨身物品。"
+    },
+    {
+      "word": "whereabouts",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "location",
+        "site"
+      ],
+      "zh": "下落，行蹤",
+      "ipa_uk": "/ˈweə.rə.baʊts/",
+      "ipa_us": "/ˈwer.ə.baʊts/",
+      "en_ex": "Family members contacted the authorities after remaining completely unaware of the missing runner's whereabouts for days.",
+      "zh_ex": "家屬在數天內完全不知該名失蹤跑手的下落後，隨即聯絡了當局。"
+    },
+    {
+      "word": "superficial",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "surface",
+        "shallow"
+      ],
+      "zh": "表面的，外表的",
+      "ipa_uk": "/ˌsuː.pəˈfɪʃ.əl/",
+      "ipa_us": "/ˌsuː.pɚˈfɪʃ.əl/",
+      "en_ex": "Initial medical examinations revealed only superficial marks, ruling out severe external trauma as the cause.",
+      "zh_ex": "初步醫療檢查僅發現表皮痕跡，排除了嚴重外傷作為死因的可能性。"
+    },
+    {
+      "word": "hypertension",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "high blood pressure",
+        "arterial hypertension"
+      ],
+      "zh": "高血壓",
+      "ipa_uk": "/ˌhaɪ.pəˈten.ʃən/",
+      "ipa_us": "/ˌhaɪ.pɚˈten.ʃən/",
+      "en_ex": "Patients suffering from chronic hypertension are consistently advised to take prescribed medication to prevent sudden heart failure.",
+      "zh_ex": "患有慢性高血壓的病人一直被建議服用處方藥物，以防突發性心力衰竭。"
+    },
+    {
+      "word": "angioplasty",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "8.0",
+      "synonyms": [
+        "percutaneous coronary intervention",
+        "balloon dilation"
+      ],
+      "zh": "血管成形術，通波仔手術",
+      "ipa_uk": "/ˈæn.dʒi.əʊˌplæs.ti/",
+      "ipa_us": "/ˈæn.dʒi.oʊˌplæs.ti/",
+      "en_ex": "Cardiologists confirmed that the deceased patient had previously undergone angioplasty to widen his blocked arteries.",
+      "zh_ex": "心臟科醫生證實該名已故病人先前曾接受血管成形術，以擴張其阻塞的動脈。"
+    },
+    {
+      "word": "heartbroken",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "devastated",
+        "grief-stricken"
+      ],
+      "zh": "極度悲痛的，心碎的",
+      "ipa_uk": "/ˈhɑːtˌbrəʊ.kən/",
+      "ipa_us": "/ˈhɑːrtˌbroʊ.kən/",
+      "en_ex": "The heartbroken mother tearfully questioned why municipal cleaners failed to discover her son for several days.",
+      "zh_ex": "極度悲痛的母親含淚質疑，為何市政清潔人員連日來都未能發現其兒子。"
+    },
+    {
+      "word": "bear responsibility",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "assume liability",
+        "take accountability"
+      ],
+      "zh": "承擔責任",
+      "ipa_uk": "/beə rɪˌspɒn.sɪˈbɪl.ə.ti/",
+      "ipa_us": "/ber rɪˌspɑːn.səˈbɪl.ə.t̬i/",
+      "en_ex": "Bereaved relatives argued that public department leaders must bear responsibility for the fatal lapse in security patrols.",
+      "zh_ex": "罹難者家屬主張，公共部門主管必須為安全巡邏上的致命疏漏承擔責任。"
+    },
+    {
+      "word": "oversight",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "lapse",
+        "omission"
+      ],
+      "zh": "疏忽，失察",
+      "ipa_uk": "/ˈəʊ.və.saɪt/",
+      "ipa_us": "/ˈoʊ.vɚ.saɪt/",
+      "en_ex": "A major operational oversight allowed the locked cubicle to remain uninspected during routine daily maintenance rounds.",
+      "zh_ex": "一項重大的運作疏忽，導致該上鎖的廁格在常規日常維修巡邏中未受檢查。"
+    },
+    {
+      "word": "abnormality",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "irregularity",
+        "anomaly"
+      ],
+      "zh": "異常情況，反常現象",
+      "ipa_uk": "/ˌæb.nɔːˈmæl.ə.ti/",
+      "ipa_us": "/ˌæb.nɔːrˈmæl.ə.t̬i/",
+      "en_ex": "Venue supervisors are explicitly instructed to report any physical abnormality or unusual structural blockage to management.",
+      "zh_ex": "場地主管接到明確指示，須向管理層通報任何實質異常或不尋常的結構堵塞。"
+    },
+    {
+      "word": "in the middle of the night",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "dead of night",
+        "witching hour"
+      ],
+      "zh": "半夜，午夜時分",
+      "ipa_uk": "/ɪn ðə ˈmɪd.əl əv ðə naɪt/",
+      "ipa_us": "/ɪn ðə ˈmɪd.əl əv ðə naɪt/",
+      "en_ex": "Terrified residents evacuated their collapsing homes when a massive industrial explosion rocked the region in the middle of the night.",
+      "zh_ex": "半夜時分，當一場巨大的工業爆炸震撼該地區時，驚恐的居民紛紛撤離倒塌的家園。"
+    },
+    {
+      "word": "handful",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "small number",
+        "scattering"
+      ],
+      "zh": "少數，一把",
+      "ipa_uk": "/ˈhænd.fʊl/",
+      "ipa_us": "/ˈhænd.fʊl/",
+      "en_ex": "The enterprise remains one of a handful of specialized military contractors possessing patented heavy detonation technology.",
+      "zh_ex": "該企業仍然是擁有專利重型爆破技術的少數幾家專業軍事承包商之一。"
+    },
+    {
+      "word": "custody",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "detention",
+        "confinement"
+      ],
+      "zh": "拘留，羈押",
+      "ipa_uk": "/ˈkʌs.tə.di/",
+      "ipa_us": "/ˈkʌs.tə.di/",
+      "en_ex": "The presiding judge ordered the juvenile suspect to remain in secure custody pending further criminal proceedings.",
+      "zh_ex": "主審法官裁定該未成年嫌疑人繼續接受嚴密羈押，以待進一步刑事程序審理。"
+    },
+    {
+      "word": "set in motion",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "trigger",
+        "initiate"
+      ],
+      "zh": "引發，啟動",
+      "ipa_uk": "/sɛt ɪn ˈməʊ.ʃən/",
+      "ipa_us": "/sɛt ɪn ˈmoʊ.ʃən/",
+      "en_ex": "Defense lawyers strongly denied that their teenage client had set the violent subway dispute in motion.",
+      "zh_ex": "辯護律師強烈否認其十幾歲的當事人曾引發了這場地鐵暴力爭端。"
+    },
+    {
+      "word": "assault",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "attack",
+        "strike"
+      ],
+      "zh": "毆打，襲擊",
+      "ipa_uk": "/əˈsɒlt/",
+      "ipa_us": "/əˈsɑːlt/",
+      "en_ex": "The teenage girl was formally accused of attempting to assault the innocent commuter during the station fracas.",
+      "zh_ex": "這名十幾歲的少女被正式指控在車站衝突中企圖毆打無辜的通勤者。"
+    },
+    {
+      "word": "spotlight",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "limelight",
+        "public attention"
+      ],
+      "zh": "公眾關注焦點，聚光燈",
+      "ipa_uk": "/ˈspɒt.laɪt/",
+      "ipa_us": "/ˈspɑːt.laɪt/",
+      "en_ex": "The contentious incident thrust the entire extended family squarely into the intense media spotlight.",
+      "zh_ex": "這起爭議性事件將整個家族直接推向了媒體嚴格審視的聚光燈下。"
+    },
+    {
+      "word": "vigil",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "watch",
+        "memorial gathering"
+      ],
+      "zh": "悼念集會，守夜祈禱",
+      "ipa_uk": "/ˈvɪdʒ.ɪl/",
+      "ipa_us": "/ˈvɪdʒ.əl/",
+      "en_ex": "Mourners organized a peaceful candlelight vigil in memory of the slain immigrant worker outside the station.",
+      "zh_ex": "悼念者在車站外組織了一場和平燭光晚會，以悼念被殺害的移民勞工。"
+    },
+    {
+      "word": "turn up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "show up",
+        "attend"
+      ],
+      "zh": "出席，現身",
+      "ipa_uk": "/tɜːn ʌp/",
+      "ipa_us": "/tɝːn ʌp/",
+      "en_ex": "Organizers anticipate thousands of demonstrators will turn up across major metropolitan cities this coming weekend.",
+      "zh_ex": "組織者預計即將到來的週末將有數千名示威者現身於各大主要都會城市。"
+    },
+    {
+      "word": "expedite",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "accelerate",
+        "speed up"
+      ],
+      "zh": "加快，加速（進程）",
+      "ipa_uk": "/ˈek.spə.daɪt/",
+      "ipa_us": "/ˈek.spə.daɪt/",
+      "en_ex": "Government authorities agreed to expedite emergency humanitarian visas so the victim's parents could attend court hearings.",
+      "zh_ex": "政府當局同意加速批發緊急人道主義簽證，以便受害者的父母能夠出庭應訊。"
+    },
+    {
+      "word": "attach great importance to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "prioritize",
+        "place high value on"
+      ],
+      "zh": "高度重視",
+      "ipa_uk": "/əˈtætʃ ɡreɪt ɪmˈpɔː.təns tuː/",
+      "ipa_us": "/əˈtætʃ ɡreɪt ɪmˈpɔːr.təns tuː/",
+      "en_ex": "Diplomatic spokespersons stated that consular departments attach great importance to the safety of overseas diaspora communities.",
+      "zh_ex": "外交發言人表示，領事部門高度重視海外僑民社群的人身安全。"
+    },
+    {
+      "word": "expat",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "expatriate",
+        "emigrant"
+      ],
+      "zh": "外籍人士，居留國外者",
+      "ipa_uk": "/ˈek.spæt/",
+      "ipa_us": "/ˈek.spæt/",
+      "en_ex": "The ambassador urged federal security agencies to cultivate a respectful, secure climate for every working expat.",
+      "zh_ex": "大使敦促聯邦安全機構為每一位在當地工作的外籍人士營造尊重且安全的環境。"
+    },
+    {
+      "word": "stopgap",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "temporary",
+        "provisional"
+      ],
+      "zh": "權宜的，臨時替補的",
+      "ipa_uk": "/ˈstɒp.ɡæp/",
+      "ipa_us": "/ˈstɑːp.ɡæp/",
+      "en_ex": "Legislators enacted a stopgap fiscal authorization to maintain federal civil services ahead of the looming midnight deadline.",
+      "zh_ex": "立法者在逼近的午夜截止期限前通過了一項臨時財政授權，以維持聯邦公共服務。"
+    },
+    {
+      "word": "avert",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "prevent",
+        "stave off"
+      ],
+      "zh": "避免，防止（災難）",
+      "ipa_uk": "/əˈvɜːt/",
+      "ipa_us": "/əˈvɝːt/",
+      "en_ex": "Last-minute bipartisan cooperation helped lawmakers avert a disastrous suspension of critical national administrative functions.",
+      "zh_ex": "最後關頭的兩黨合作幫助立法者避免了一場災難性的國家關鍵行政職能停擺。"
+    },
+    {
+      "word": "slimmed-down",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "scaled-back",
+        "condensed"
+      ],
+      "zh": "縮減規模的，精簡的",
+      "ipa_uk": "/slɪmd daʊn/",
+      "ipa_us": "/slɪmd daʊn/",
+      "en_ex": "The chamber endorsed a slimmed-down economic plan omitting controversial geopolitical riders to ensure swift passage.",
+      "zh_ex": "該議院通過了一項剔除爭議性地緣政治附帶條款的精簡版經濟法案，以確保迅速過關。"
+    },
+    {
+      "word": "maritime",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "nautical",
+        "marine"
+      ],
+      "zh": "海事的，海洋的",
+      "ipa_uk": "/ˈmær.ɪ.taɪm/",
+      "ipa_us": "/ˈmer.ə.taɪm/",
+      "en_ex": "The regional defense expo established an expansive maritime zone showcasing domestically manufactured cutting-edge coastal defense systems.",
+      "zh_ex": "該地區國防展設立了一個廣闊的海事展區，展示自主研發的尖端海岸防禦系統。"
+    },
+    {
+      "word": "active service",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "active duty",
+        "operational status"
+      ],
+      "zh": "現役（軍事服役狀態）",
+      "ipa_uk": "/ˈæk.tɪv ˈsɜː.vɪs/",
+      "ipa_us": "/ˈæk.tɪv ˈsɝː.vɪs/",
+      "en_ex": "Naval commanders permitted organized tours across modern warships currently deployed in active service along regional waters.",
+      "zh_ex": "海軍指揮官允許公眾有組織地參觀目前在周邊水域執行現役任務的現代化戰艦。"
+    },
+    {
+      "word": "vessel",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "craft",
+        "ship"
+      ],
+      "zh": "船隻，艦艇",
+      "ipa_uk": "/ˈves.əl/",
+      "ipa_us": "/ˈves.əl/",
+      "en_ex": "Spectators lined the harbor promenade to observe the sophisticated naval vessel moored along the exhibition dock.",
+      "zh_ex": "參觀者沿著海港長廊排隊，觀看停泊在展覽碼頭旁的先進海軍艦艇。"
+    },
+    {
+      "word": "destroyer",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "warship",
+        "naval escort"
+      ],
+      "zh": "驅逐艦",
+      "ipa_uk": "/dɪˈstrɔɪ.ər/",
+      "ipa_us": "/dɪˈstrɔɪ.ɚ/",
+      "en_ex": "The guided-missile destroyer demonstrated unmatched radar interception capabilities during comprehensive live-fire drills off the coast.",
+      "zh_ex": "該艘導彈驅逐艦在沿海舉行的實彈綜合演習中，展現了無與倫比的雷達攔截能力。"
+    },
+    {
+      "word": "amphibious",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "dual-environment",
+        "sea-land"
+      ],
+      "zh": "水陸兩棲的",
+      "ipa_uk": "/æmˈfɪb.i.əs/",
+      "ipa_us": "/æmˈfɪb.i.əs/",
+      "en_ex": "The military showcased its colossal amphibious assault vessel capable of transporting landing craft and armored units.",
+      "zh_ex": "軍方展示了其能夠運載登陸艇和裝甲部隊的龐大兩棲突擊艦。"
+    },
+    {
+      "word": "frigate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "patrol vessel",
+        "escort ship"
+      ],
+      "zh": "巡防艦，護衛艦",
+      "ipa_uk": "/ˈfrɪɡ.ət/",
+      "ipa_us": "/ˈfrɪɡ.ət/",
+      "en_ex": "A specialized guided-missile frigate was docked alongside logistical support ships to highlight integrated fleet operations.",
+      "zh_ex": "一艘專門的導彈巡防艦與後勤支援艦並排停泊，以凸顯一體化的艦隊作戰行動。"
+    },
+    {
+      "word": "domain",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "realm",
+        "sphere"
+      ],
+      "zh": "領域，範疇",
+      "ipa_uk": "/dəʊˈmeɪn/",
+      "ipa_us": "/doʊˈmeɪn/",
+      "en_ex": "Modern defense doctrines require seamless coordination across air, space, land, and electronic information domains.",
+      "zh_ex": "現代國防學說要求空中、太空、陸地以及電子資訊領域之間的無縫協同。"
+    },
+    {
+      "word": "deport",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "expel",
+        "repatriate"
+      ],
+      "zh": "驅逐出境",
+      "ipa_uk": "/dɪˈpɔːt/",
+      "ipa_us": "/dɪˈpɔːrt/",
+      "en_ex": "Immigration authorities chose to deport the stowaway teenager immediately upon determining his lack of valid travel documentation.",
+      "zh_ex": "入境事務當局在確認該名偷渡少年缺乏有效旅行證件後，決定立即將其驅逐出境。"
+    },
+    {
+      "word": "stowaway",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "8.0",
+      "synonyms": [
+        "clandestine traveler",
+        "trespasser"
+      ],
+      "zh": "偷渡者，匿渡者",
+      "ipa_uk": "/ˈstəʊ.ə.weɪ/",
+      "ipa_us": "/ˈstoʊ.ə.weɪ/",
+      "en_ex": "Airport police interrogated the young stowaway to determine how he evaded boundary controls without being intercepted.",
+      "zh_ex": "機場警方盤問了這名年輕的偷渡者，以查明他是如何避開邊界管制而未被攔截的。"
+    },
+    {
+      "word": "restricted area",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "secure zone",
+        "controlled sector"
+      ],
+      "zh": "禁區，管制區",
+      "ipa_uk": "/rɪˈstrɪk.tɪd ˈeə.ri.ə/",
+      "ipa_us": "/rɪˈstrɪk.tɪd ˈer.i.ə/",
+      "en_ex": "Unauthorized civilian entry into an international airport's restricted area represents an alarming failure of standard surveillance protocol.",
+      "zh_ex": "未經授權的平民進入國際機場禁區，代表著標準監控規程出現了令人擔憂的失靈。"
+    },
+    {
+      "word": "footage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "recording",
+        "film"
+      ],
+      "zh": "影片片段，錄像",
+      "ipa_uk": "/ˈfʊt.ɪdʒ/",
+      "ipa_us": "/ˈfʊt.ɪdʒ/",
+      "en_ex": "Surveillance footage captured the unaccompanied juvenile passing smoothly through screening stations without presenting boarding credentials.",
+      "zh_ex": "監控錄像拍下了該名無人陪同的未成年人順利通過安檢通道，且未出示登機憑證。"
+    },
+    {
+      "word": "minor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "juvenile",
+        "underage person"
+      ],
+      "zh": "未成年人",
+      "ipa_uk": "/ˈmaɪ.nər/",
+      "ipa_us": "/ˈmaɪ.nɚ/",
+      "en_ex": "Because the stowaway was legally classified as an unaccompanied minor, child protection officers accompanied the repatriation.",
+      "zh_ex": "由於該偷渡者在法律上被歸類為無人陪同的未成年人，兒童保護人員陪同了此次遣返。"
+    },
+    {
+      "word": "set off an alarm",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "6.5",
+      "synonyms": [
+        "trigger a siren",
+        "activate an alert"
+      ],
+      "zh": "觸發警報",
+      "ipa_uk": "/sɛt ɒf ən əˈlɑːm/",
+      "ipa_us": "/sɛt ɑːf ən əˈlɑːrm/",
+      "en_ex": "The metal detector failed to set off an alarm as the passenger carried no hazardous concealed weapons.",
+      "zh_ex": "金屬探測門並未觸發警報，因為該名乘客並未攜帶任何隱蔽的危險武器。"
+    },
+    {
+      "word": "airborne",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "in-flight",
+        "flying"
+      ],
+      "zh": "在飛行中的，在空中的",
+      "ipa_uk": "/ˈeə.bɔːn/",
+      "ipa_us": "/ˈer.bɔːrn/",
+      "en_ex": "Aviation dispatchers only uncovered the documentation breach while the transcontinental commercial airliner was already airborne.",
+      "zh_ex": "民航調度員直到這架跨洲商用客機已處於飛行途中時，才發現證件審查上的紕漏。"
+    },
+    {
+      "word": "pending investigation",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "awaiting inquiry",
+        "subject to review"
+      ],
+      "zh": "有待調查，停職候查",
+      "ipa_uk": "/ˈpen.dɪŋ ɪnˌves.tɪˈɡeɪ.ʃən/",
+      "ipa_us": "/ˈpen.dɪŋ ɪnˌves.təˈɡeɪ.ʃən/",
+      "en_ex": "The ground personnel responsible for passport verification was suspended immediately pending investigation by airport management.",
+      "zh_ex": "負責核對護照的地勤人員立即被停職，以接受機場管理層的深入調查。"
+    },
+    {
+      "word": "attain",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "obtain",
+        "acquire"
+      ],
+      "zh": "獲得，取得",
+      "ipa_uk": "/əˈteɪn/",
+      "ipa_us": "/əˈteɪn/",
+      "en_ex": "Airport security teams are coordinating rigorously to attain accurate factual records surrounding the border breach.",
+      "zh_ex": "機場安保團隊正嚴密協調，以獲取有關該邊境漏洞的準確事實記錄。"
+    },
+    {
+      "word": "deviation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "discrepancy",
+        "divergence"
+      ],
+      "zh": "偏差，誤差",
+      "ipa_uk": "/ˌdiː.viˈeɪ.ʃən/",
+      "ipa_us": "/ˌdiː.viˈeɪ.ʃən/",
+      "en_ex": "Engineers discovered that an unanticipated structural deviation in the hoistway prevented the hospital lifts from operating safely.",
+      "zh_ex": "工程師發現電梯升降道內未預料到的結構偏差，導致醫院升降機無法安全運行。"
+    },
+    {
+      "word": "rectification",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "8.0",
+      "synonyms": [
+        "correction",
+        "remedy"
+      ],
+      "zh": "糾正，整改，修復",
+      "ipa_uk": "/ˌrek.tɪ.fɪˈkeɪ.ʃən/",
+      "ipa_us": "/ˌrek.tə.fəˈkeɪ.ʃən/",
+      "en_ex": "Extensive mechanical rectification was completed across all vertical elevator systems prior to receiving formal government licensing.",
+      "zh_ex": "所有垂直升降機系統在獲得政府正式牌照前，均已完成了全面的機械整改工程。"
+    },
+    {
+      "word": "drill",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "simulation",
+        "exercise"
+      ],
+      "zh": "演練，演習",
+      "ipa_uk": "/drɪl/",
+      "ipa_us": "/drɪl/",
+      "en_ex": "Hospital clinical teams successfully completed an extensive evacuation drill to test emergency protocols in the renovated wing.",
+      "zh_ex": "醫院臨床團隊順利完成了大規模疏散演練，以測試翻新大樓內的應急規程。"
+    },
+    {
+      "word": "smuggle",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "traffic",
+        "bootleg"
+      ],
+      "zh": "走私，偷運",
+      "ipa_uk": "/ˈsmʌɡ.əl/",
+      "ipa_us": "/ˈsmʌɡ.əl/",
+      "en_ex": "Customs officers seized unauthorized pharmaceutical goods when rogue syndicates attempted to smuggle unapproved weight-loss pens through parcel post.",
+      "zh_ex": "當不法集團企圖透過郵包走私未經批准的減肥針時，海關人員查扣了這批未經授權的藥物。"
+    },
+    {
+      "word": "rush in",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "dash inside",
+        "surge forward"
+      ],
+      "zh": "湧入，蜂擁而入",
+      "ipa_uk": "/rʌʃ ɪn/",
+      "ipa_us": "/rʌʃ ɪn/",
+      "en_ex": "Eager bargain hunters rushed in through the exhibition gates the minute the annual consumer expo opened.",
+      "zh_ex": "熱切尋求特價品的顧客在年度消費展一開門之際，便蜂擁湧入展覽大門。"
+    },
+    {
+      "word": "exhibitor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "stallholder",
+        "booth operator"
+      ],
+      "zh": "參展商，參展人",
+      "ipa_uk": "/ɪɡˈzɪb.ɪ.tər/",
+      "ipa_us": "/ɪɡˈzɪb.ə.t̬ɚ/",
+      "en_ex": "Every local exhibitor showcased packaged delicacies and traditional culinary wares to attract thousands of holiday shoppers.",
+      "zh_ex": "每家本地參展商都展示了包裝美食和傳統廚具，以吸引數以千計的節日購物者。"
+    },
+    {
+      "word": "officiate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "preside over",
+        "ceremonialize"
+      ],
+      "zh": "主持（儀式或活動）",
+      "ipa_uk": "/əˈfɪʃ.i.eɪt/",
+      "ipa_us": "/əˈfɪʃ.i.eɪt/",
+      "en_ex": "The civic leader arrived punctually to officiate the grand commencement banquet alongside prominent business community delegates.",
+      "zh_ex": "這位城市領袖準時抵達，與商界知名代表一同主持盛大的開幕宴會。"
+    },
+    {
+      "word": "groceries",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "6.5",
+      "synonyms": [
+        "foodstuffs",
+        "provisions"
+      ],
+      "zh": "食品雜貨",
+      "ipa_uk": "/ˈɡrəʊ.sər.iz/",
+      "ipa_us": "/ˈɡroʊ.sɚ.iz/",
+      "en_ex": "Consumers filled their carts with premium dried seafood and fresh groceries during the discount trade exhibition.",
+      "zh_ex": "在特價貿易展覽會期間，消費者將高級海味乾貨及新鮮雜貨裝滿了手推車。"
+    },
+    {
+      "word": "buzzing",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 16,
+      "band": "7.0",
+      "synonyms": [
+        "vibrant",
+        "humming"
+      ],
+      "zh": "熙熙攘攘的，熱鬧興奮的",
+      "ipa_uk": "/ˈbʌz.ɪŋ/",
+      "ipa_us": "/ˈbʌz.ɪŋ/",
+      "en_ex": "The indoor stadium was buzzing with contagious excitement as enthusiastic supporters waved banners for their sporting heroes.",
+      "zh_ex": "當熱情的支持者為他們的體育偶像揮舞橫額時，室內體育館充滿了極具感染力的熱烈氣氛。"
+    },
+    {
+      "word": "gradient",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "slope",
+        "incline"
+      ],
+      "zh": "坡度，傾斜度",
+      "ipa_uk": "/ˈɡreɪ.di.ənt/",
+      "ipa_us": "/ˈɡreɪ.di.ənt/",
+      "en_ex": "Spectators in the lower tiers noted that the seating gradient was slightly flatter than traditional arena bowl designs.",
+      "zh_ex": "看台低層的觀眾注意到，觀眾席的坡度比傳統碗狀競技場的設計略為平緩。"
+    },
+    {
+      "word": "obstruction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "impediment",
+        "obstacle"
+      ],
+      "zh": "障礙物，阻礙",
+      "ipa_uk": "/əbˈstrʌk.ʃən/",
+      "ipa_us": "/əbˈstrʌk.ʃən/",
+      "en_ex": "The state-of-the-art hung monitors provided unobstructed views across all spectator stands without any physical structural obstruction.",
+      "zh_ex": "最先進的懸掛式螢幕為所有觀眾看台提供了開揚視野，沒有任何實質結構障礙物。"
+    }
+  ]
+}
