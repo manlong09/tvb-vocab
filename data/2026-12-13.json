@@ -1,0 +1,814 @@
+{
+  "date": "2026-12-13",
+  "video_id": "oYHksoT723I",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "南京與香港舉行公祭悼念南京大屠殺89週年 (Memorials held in Nanjing and Hong Kong on 89th anniversary of Nanjing Massacre)",
+    "長沙灣地盤工人墮深坑釀一死一傷 (Fatal industrial accident at Cheung Sha Wan construction site leaves one dead and one injured)",
+    "全美逾百城市集會悼念紐約地鐵遇害華裔廚師 (Nationwide rallies mourn Chinese immigrant chef killed in New York subway attack)",
+    "塞爾維亞軍工廠嚴重爆炸致十三死逾千人就醫 (Serbian military factory blast kills thirteen and leaves over 1,700 seeking medical aid)",
+    "中大首創結合3D打印及機械人系統精準置換人工髖關節 (CUHK pioneers combined 3D printing and robotic system for hip replacements)"
+  ],
+  "items": [
+    {
+      "word": "commemorate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "memorialize",
+        "honor"
+      ],
+      "zh": "紀念、緬懷",
+      "ipa_uk": "/kəˈmem.ə.reɪt/",
+      "ipa_us": "/kəˈmem.ə.reɪt/",
+      "en_ex": "A solemn memorial ceremony was organized to commemorate the victims of the wartime tragedy.",
+      "zh_ex": "當局舉行了莊嚴的悼念儀式，以緬懷這場戰時悲劇中的遇難者。"
+    },
+    {
+      "word": "fly at half staff",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "fly at half mast",
+        "lower the flag"
+      ],
+      "zh": "降半旗（誌哀）",
+      "ipa_uk": "/flaɪ ət hɑːf stɑːf/",
+      "ipa_us": "/flaɪ ət hæf stæf/",
+      "en_ex": "The national flag was flown at half staff during the official ceremony to honor the fallen.",
+      "zh_ex": "在官方悼念儀式期間，國旗降半旗向逝者致哀。"
+    },
+    {
+      "word": "air siren",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "warning siren",
+        "air-raid alarm"
+      ],
+      "zh": "防空警報",
+      "ipa_uk": "/eə ˈsaɪə.rən/",
+      "ipa_us": "/er ˈsaɪ.rən/",
+      "en_ex": "Air sirens blared across the entire city to remind citizens of the brutal wartime invasion.",
+      "zh_ex": "防空警報在全城鳴響，提醒市民牢記那場殘酷的戰時侵略。"
+    },
+    {
+      "word": "lay wreaths",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "place floral tributes",
+        "present wreaths"
+      ],
+      "zh": "敬獻花圈",
+      "ipa_uk": "/leɪ riːðz/",
+      "ipa_us": "/leɪ riːðz/",
+      "en_ex": "Senior government officials laid wreaths at the memorial hall to pay solemn respects to the dead.",
+      "zh_ex": "政府高級官員在紀念館敬獻花圈，向遇難者致以沉痛哀思。"
+    },
+    {
+      "word": "militaristic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "warlike",
+        "belligerent"
+      ],
+      "zh": "軍國主義的、尚武的",
+      "ipa_uk": "/ˌmɪl.ɪ.təˈrɪs.tɪk/",
+      "ipa_us": "/ˌmɪl.ə.təˈrɪs.tɪk/",
+      "en_ex": "The minister strongly condemned the rise of militaristic tendencies that distort historical facts.",
+      "zh_ex": "該部長強烈譴責扭曲歷史事實的軍國主義傾向抬頭。"
+    },
+    {
+      "word": "twist facts",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "distort reality",
+        "misrepresent truth"
+      ],
+      "zh": "歪曲事實",
+      "ipa_uk": "/twɪst fækts/",
+      "ipa_us": "/twɪst fækts/",
+      "en_ex": "Historians warned against attempts to twist facts in school textbooks to downplay wartime aggression.",
+      "zh_ex": "歷史學家警告，不得企圖在學校教科書中歪曲事實以淡化戰時侵略行為。"
+    },
+    {
+      "word": "global order",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "international order",
+        "world governance"
+      ],
+      "zh": "國際秩序、全球架構",
+      "ipa_uk": "/ˈɡləʊ.bəl ˈɔː.dər/",
+      "ipa_us": "/ˈɡloʊ.bəl ˈɔːr.dɚ/",
+      "en_ex": "Diplomats urged all nations to uphold the post-war global order and safeguard international stability.",
+      "zh_ex": "外交官敦促各國維護戰後國際秩序，捍衛世界穩定。"
+    },
+    {
+      "word": "toll",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "chime",
+        "knell"
+      ],
+      "zh": "（緩慢莊重地）鳴鐘",
+      "ipa_uk": "/təʊl/",
+      "ipa_us": "/toʊl/",
+      "en_ex": "A massive bronze peace bell was tolled to conclude the solemn memorial gathering.",
+      "zh_ex": "一座巨大的青銅和平鐘被緩緩敲響，為莊嚴的悼念集會畫上句號。"
+    },
+    {
+      "word": "perish",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "expire",
+        "succumb"
+      ],
+      "zh": "罹難、喪生",
+      "ipa_uk": "/ˈper.ɪʃ/",
+      "ipa_us": "/ˈper.ɪʃ/",
+      "en_ex": "Hundreds of thousands of innocent civilians perished during the brutal forty-day massacre.",
+      "zh_ex": "成千上萬的無辜平民在那場長達四十天的殘酷大屠殺中喪生。"
+    },
+    {
+      "word": "pay tribute to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "salute",
+        "commemorate"
+      ],
+      "zh": "向……致敬、悼念",
+      "ipa_uk": "/peɪ ˈtrɪb.juːt tuː/",
+      "ipa_us": "/peɪ ˈtrɪb.juːt tuː/",
+      "en_ex": "Community leaders gathered together to pay tribute to the courageous victims of the disaster.",
+      "zh_ex": "社區領袖齊聚一堂，向這場災難中英勇的遇難者致哀敬禮。"
+    },
+    {
+      "word": "fatal",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "lethal",
+        "deadly"
+      ],
+      "zh": "致命的、死亡的",
+      "ipa_uk": "/ˈfeɪ.təl/",
+      "ipa_us": "/ˈfeɪ.t̬əl/",
+      "en_ex": "Authorities launched a comprehensive investigation immediately following the fatal construction accident.",
+      "zh_ex": "當局在致命建築意外發生後，隨即展開了全面調查。"
+    },
+    {
+      "word": "demolish",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "dismantle",
+        "tear down"
+      ],
+      "zh": "拆卸、拆毀（建築物）",
+      "ipa_uk": "/dɪˈmɒl.ɪʃ/",
+      "ipa_us": "/dɪˈmɑː.lɪʃ/",
+      "en_ex": "The dilapidated factory building was being demolished to prepare the site for urban redevelopment.",
+      "zh_ex": "這座殘破的工廠大樓正在被清拆，以便為城市重建騰出土地。"
+    },
+    {
+      "word": "unfold",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "transpire",
+        "occur"
+      ],
+      "zh": "（事件）展開、發生",
+      "ipa_uk": "/ʌnˈfəʊld/",
+      "ipa_us": "/ʌnˈfoʊld/",
+      "en_ex": "The tragic industrial mishap unfolded early on Sunday morning while maintenance work was underway.",
+      "zh_ex": "這宗不幸的工業意外於週日清晨進行維修作業時發生。"
+    },
+    {
+      "word": "plunge",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "plummet",
+        "fall sharply"
+      ],
+      "zh": "墜入、跌落",
+      "ipa_uk": "/plʌndʒ/",
+      "ipa_us": "/plʌndʒ/",
+      "en_ex": "Two maintenance workers plunged into a deep subterranean chamber after losing their footing.",
+      "zh_ex": "兩名維修工人在失足後墜入了深邃的地下水室。"
+    },
+    {
+      "word": "unconscious",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "insensible",
+        "comatose"
+      ],
+      "zh": "失去知覺的、昏迷的",
+      "ipa_uk": "/ʌnˈkɒn.ʃəs/",
+      "ipa_us": "/ʌnˈkɑːn.ʃəs/",
+      "en_ex": "Firefighters found the trapped handyman unconscious due to suspected toxic fumes inside the basement.",
+      "zh_ex": "消防員發現該名受困雜工已失去知覺，懷疑吸入了地庫內的有毒氣體。"
+    },
+    {
+      "word": "extricate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "disentangle",
+        "extract"
+      ],
+      "zh": "救出、解救",
+      "ipa_uk": "/ˈek.strɪ.keɪt/",
+      "ipa_us": "/ˈek.strə.keɪt/",
+      "en_ex": "Specialist rescue teams used heavy ropes and harnesses to extricate the injured laborer.",
+      "zh_ex": "專業搜救隊使用重型繩索和安全吊帶將傷者救出。"
+    },
+    {
+      "word": "resuscitation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "revival",
+        "reanimation"
+      ],
+      "zh": "急救甦醒、復甦術",
+      "ipa_uk": "/rɪˌsʌs.ɪˈteɪ.ʃən/",
+      "ipa_us": "/rɪˌsʌs.əˈteɪ.ʃən/",
+      "en_ex": "Despite immediate emergency resuscitation efforts by paramedics, the severely injured worker died.",
+      "zh_ex": "儘管救護人員進行了即時的緊急復甦急救，該重傷工人仍不幸逝世。"
+    },
+    {
+      "word": "pass out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "faint",
+        "lose consciousness"
+      ],
+      "zh": "昏厥、失去知覺",
+      "ipa_uk": "/pɑːs aʊt/",
+      "ipa_us": "/pæs aʊt/",
+      "en_ex": "The technician passed out unexpectedly while inspecting the enclosed pump room underground.",
+      "zh_ex": "該技術人員在檢查地下密閉泵房時突然暈倒昏厥。"
+    },
+    {
+      "word": "handyman",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "maintenance worker",
+        "odd-job man"
+      ],
+      "zh": "維修雜工、水電修理工",
+      "ipa_uk": "/ˈhæn.di.mæn/",
+      "ipa_us": "/ˈhæn.di.mæn/",
+      "en_ex": "He had been employed as an experienced handyman on the commercial construction site.",
+      "zh_ex": "他一直被聘為該商業建築工地的資深維修雜工。"
+    },
+    {
+      "word": "toil",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "labor",
+        "drudge"
+      ],
+      "zh": "辛勤勞動、苦幹",
+      "ipa_uk": "/tɔɪl/",
+      "ipa_us": "/tɔɪl/",
+      "en_ex": "The elderly worker toiled relentlessly through weekends without taking adequate physical rest.",
+      "zh_ex": "這名年邁工人週末連續辛勞工作，未曾得到充分休息。"
+    },
+    {
+      "word": "mortuary",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "morgue",
+        "funeral parlor"
+      ],
+      "zh": "停屍間、殮房",
+      "ipa_uk": "/ˈmɔː.tʃu.ə.ri/",
+      "ipa_us": "/ˈmɔːr.tʃu.er.i/",
+      "en_ex": "Grief-stricken family members gathered outside the public mortuary to identify the victim.",
+      "zh_ex": "悲慟萬分的家屬聚集在公眾殮房門外辨認遇難者遺體。"
+    },
+    {
+      "word": "demise",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "decease",
+        "passing"
+      ],
+      "zh": "逝世、身故",
+      "ipa_uk": "/dɪˈmaɪz/",
+      "ipa_us": "/dɪˈmaɪz/",
+      "en_ex": "Colleagues expressed profound shock over the sudden demise of their hardworking peer.",
+      "zh_ex": "同事們對這位辛勤工作的夥伴驟然逝世表示極為震驚。"
+    },
+    {
+      "word": "slain",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "murdered",
+        "slaughtered"
+      ],
+      "zh": "被殺害的、遇害的",
+      "ipa_uk": "/sleɪn/",
+      "ipa_us": "/sleɪn/",
+      "en_ex": "Thousands of mourners carried flowers in honor of the slain Asian immigrant worker.",
+      "zh_ex": "數千名悼念者攜帶鮮花，紀念這位慘遭殺害的亞裔移民工人。"
+    },
+    {
+      "word": "assemble",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "congregate",
+        "convene"
+      ],
+      "zh": "聚集、集合",
+      "ipa_uk": "/əˈsem.bəl/",
+      "ipa_us": "/əˈsem.bəl/",
+      "en_ex": "Demonstrators assembled peacefully in front of the municipal building to demand justice.",
+      "zh_ex": "示威者和平聚集在市政大樓前，要求為死者伸張正義。"
+    },
+    {
+      "word": "placard",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "signboard",
+        "banner"
+      ],
+      "zh": "標語牌、示威標語",
+      "ipa_uk": "/ˈplæk.ɑːd/",
+      "ipa_us": "/ˈplæk.ɑːrd/",
+      "en_ex": "Rally participants held up cardboard placards demanding strict accountability for violent offenses.",
+      "zh_ex": "集會參與者高舉紙板標語牌，要求對暴力罪行追究嚴格責任。"
+    },
+    {
+      "word": "leniency",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "clemency",
+        "mercy"
+      ],
+      "zh": "寬容、減刑處理",
+      "ipa_uk": "/ˈliː.ni.ən.si/",
+      "ipa_us": "/ˈliː.njən.si/",
+      "en_ex": "Protesters argued that prosecutors should grant no leniency toward unprovoked violent offenders.",
+      "zh_ex": "抗議者主張，檢察官不應對毫無緣由的暴力犯罪者給予寬容從輕。"
+    },
+    {
+      "word": "wake-up call",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "warning bell",
+        "eye-opener"
+      ],
+      "zh": "警鐘、喚醒人們的信號",
+      "ipa_uk": "/ˈweɪk.ʌp kɔːl/",
+      "ipa_us": "/ˈweɪk.ʌp kɑːl/",
+      "en_ex": "Community activists hope this tragic incident serves as a serious wake-up call for lawmakers.",
+      "zh_ex": "社區活動人士希望這起悲慘事件能敲響警鐘，引起立法者的深切反思。"
+    },
+    {
+      "word": "stomp",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "trample",
+        "stamp"
+      ],
+      "zh": "重踩、跺踏",
+      "ipa_uk": "/stɒmp/",
+      "ipa_us": "/stɑːmp/",
+      "en_ex": "Surveillance footage revealed that the victim was repeatedly stomped on by several teenagers.",
+      "zh_ex": "監控畫面顯示，受害者遭到數名青少年的反覆腳踢跺踏。"
+    },
+    {
+      "word": "coma",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "unconsciousness",
+        "stupor"
+      ],
+      "zh": "深度昏迷",
+      "ipa_uk": "/ˈkəʊ.mə/",
+      "ipa_us": "/ˈkoʊ.mə/",
+      "en_ex": "The assault victim remained in a critical coma in the hospital for more than a week.",
+      "zh_ex": "襲擊受害者在醫院內處於嚴重昏迷狀態逾一週。"
+    },
+    {
+      "word": "chant",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "shout",
+        "chorus"
+      ],
+      "zh": "齊聲高喊、反覆呼喊",
+      "ipa_uk": "/tʃɑːnt/",
+      "ipa_us": "/tʃænt/",
+      "en_ex": "Thousands marched across the downtown plaza chanting slogans in defense of human dignity.",
+      "zh_ex": "成千上萬的人穿上市中心廣場，齊聲高呼捍衛人性尊嚴的口號。"
+    },
+    {
+      "word": "hit close to home",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "strike a chord",
+        "resonate deeply"
+      ],
+      "zh": "讓人感同身受、切中要害",
+      "ipa_uk": "/hɪt kləʊs tuː həʊm/",
+      "ipa_us": "/hɪt kloʊs tuː hoʊm/",
+      "en_ex": "The tragic subway killing hits close to home for immigrant workers living in the city.",
+      "zh_ex": "這宗地鐵遇害悲劇讓生活在該市的移民工人深感切膚之痛與感同身受。"
+    },
+    {
+      "word": "bid farewell",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "say goodbye",
+        "take leave of"
+      ],
+      "zh": "告別、道別",
+      "ipa_uk": "/bɪd feəˈwel/",
+      "ipa_us": "/bɪd ferˈwel/",
+      "en_ex": "Relatives flew overseas to bid farewell to the devoted family man at his upcoming funeral.",
+      "zh_ex": "親屬們飛赴海外，準備在即將舉行的葬禮上向這位顧家的好男兒作最後告別。"
+    },
+    {
+      "word": "in shock",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "stunned",
+        "dumbfounded"
+      ],
+      "zh": "震驚、目瞪口呆",
+      "ipa_uk": "/ɪn ʃɒk/",
+      "ipa_us": "/ɪn ʃɑːk/",
+      "en_ex": "Family members are still in shock over the sudden and brutal demise of their loved one.",
+      "zh_ex": "親屬對至親突然且慘無人道的離世仍然感到無比震驚。"
+    },
+    {
+      "word": "outskirts",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "suburbs",
+        "periphery"
+      ],
+      "zh": "市郊、邊緣地區",
+      "ipa_uk": "/ˈaʊt.skɜːts/",
+      "ipa_us": "/ˈaʊt.skɝːts/",
+      "en_ex": "A devastating explosion rocked an ammunition facility situated on the outskirts of the capital.",
+      "zh_ex": "一場災難性爆炸震動了位於首都郊區的一座軍工彈藥設施。"
+    },
+    {
+      "word": "seek medical attention",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "obtain medical care",
+        "consult a doctor"
+      ],
+      "zh": "尋求醫療診治",
+      "ipa_uk": "/siːk ˈmed.ɪ.kəl əˈten.ʃən/",
+      "ipa_us": "/siːk ˈmed.ə.kəl əˈten.ʃən/",
+      "en_ex": "More than a thousand injured residents had to seek medical attention after the blast.",
+      "zh_ex": "爆炸發生後，有一千多名受傷居民不得不尋求醫療救治。"
+    },
+    {
+      "word": "rock",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "shake",
+        "convulse"
+      ],
+      "zh": "劇烈震撼、搖晃",
+      "ipa_uk": "/rɒk/",
+      "ipa_us": "/rɑːk/",
+      "en_ex": "A sudden industrial detonation rocked nearby residential towns and triggered minor seismic activity.",
+      "zh_ex": "突如其來的工業大爆炸震撼了鄰近的居民城鎮，並引發了輕微的地震活動。"
+    },
+    {
+      "word": "magnitude",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "intensity",
+        "scale"
+      ],
+      "zh": "（地震）震級、規模",
+      "ipa_uk": "/ˈmæɡ.nɪ.tʃuːd/",
+      "ipa_us": "/ˈmæɡ.nə.tuːd/",
+      "en_ex": "Seismological sensors detected a minor tremor with a magnitude equivalent to a light earthquake.",
+      "zh_ex": "地震感測器檢測到一次強度相當於輕微地震的微弱震動。"
+    },
+    {
+      "word": "level",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "flatten",
+        "raze"
+      ],
+      "zh": "夷平、徹底摧毀",
+      "ipa_uk": "/ˈlev.əl/",
+      "ipa_us": "/ˈlev.əl/",
+      "en_ex": "Several factory buildings were completely leveled by the impact of the catastrophic industrial blast.",
+      "zh_ex": "數座工廠大樓在災難性工業爆炸的衝擊下被徹底夷為平地。"
+    },
+    {
+      "word": "smoldering",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "fuming",
+        "smoking"
+      ],
+      "zh": "冒著餘煙的、悶燒的",
+      "ipa_uk": "/ˈsməʊl.dər.ɪŋ/",
+      "ipa_us": "/ˈsmoʊl.dɚ.ɪŋ/",
+      "en_ex": "Fire crews navigated through smoldering ruins while searching tirelessly for trapped survivors.",
+      "zh_ex": "消防隊員在冒煙的廢墟中穿行，孜孜不倦地搜救受困的倖存者。"
+    },
+    {
+      "word": "sabotage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "subversion",
+        "deliberate damage"
+      ],
+      "zh": "人為蓄意破壞",
+      "ipa_uk": "/ˈsæb.ə.tɑːʒ/",
+      "ipa_us": "/ˈsæb.ə.tɑːʒ/",
+      "en_ex": "Investigators refused to rule out malicious sabotage as a potential root cause of the explosion.",
+      "zh_ex": "調查人員不排除惡意人為蓄意破壞是導致爆炸的潛在根本原因。"
+    },
+    {
+      "word": "transfusion",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "infusion",
+        "blood transfer"
+      ],
+      "zh": "輸血、輸注",
+      "ipa_uk": "/trænsˈfjuː.ʒən/",
+      "ipa_us": "/trænsˈfjuː.ʒən/",
+      "en_ex": "Generous citizens queued for hours outside the transfusion center to donate life-saving blood.",
+      "zh_ex": "熱心市民在輸血中心外排隊數小時，捐獻救命的血液。"
+    },
+    {
+      "word": "degeneration",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "deterioration",
+        "degradation"
+      ],
+      "zh": "退化、退行性變",
+      "ipa_uk": "/dɪˌdʒen.əˈreɪ.ʃən/",
+      "ipa_us": "/dɪˌdʒen.əˈreɪ.ʃən/",
+      "en_ex": "Severe joint degeneration often impairs mobility and causes chronic, debilitating physical pain in seniors.",
+      "zh_ex": "嚴重的關節退化常常會妨礙活動能力，並在長者身上引起慢性的劇烈痛苦。"
+    },
+    {
+      "word": "painkiller",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "analgesic",
+        "pain reliever"
+      ],
+      "zh": "止痛藥",
+      "ipa_uk": "/ˈpeɪnˌkɪl.ər/",
+      "ipa_us": "/ˈpeɪnˌkɪl.ɚ/",
+      "en_ex": "Patients suffering from chronic arthritis frequently become overly dependent on powerful painkillers.",
+      "zh_ex": "患有慢性關節炎的病患往往會過度依賴強效止痛藥。"
+    },
+    {
+      "word": "hip replacement",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "hip arthroplasty",
+        "artificial hip implant"
+      ],
+      "zh": "髖關節置換手術",
+      "ipa_uk": "/hɪp rɪˈpleɪs.mənt/",
+      "ipa_us": "/hɪp rɪˈpleɪs.mənt/",
+      "en_ex": "Surgeons successfully carried out a total hip replacement using an innovative robotic navigation platform.",
+      "zh_ex": "外科醫生使用創新的機械人導航平台，成功完成了全髖關節置換手術。"
+    },
+    {
+      "word": "pelvic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "iliac",
+        "hip-bone-related"
+      ],
+      "zh": "骨盆的",
+      "ipa_uk": "/ˈpel.vɪk/",
+      "ipa_us": "/ˈpel.vɪk/",
+      "en_ex": "Substantial pelvic bone loss makes traditional surgical implant methods extremely challenging for surgeons.",
+      "zh_ex": "嚴重的骨盆骨量流失使得傳統的外科植入方式對外科醫生而言極具挑戰。"
+    },
+    {
+      "word": "defect",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "flaw",
+        "deficiency"
+      ],
+      "zh": "缺失、缺損",
+      "ipa_uk": "/ˈdiː.fekt/",
+      "ipa_us": "/ˈdiː.fekt/",
+      "en_ex": "The novel 3D-printed metal scaffold was customized to fill the patient's severe bone defect.",
+      "zh_ex": "這種新型 3D 打印金屬支架經過量身訂造，可填補病患嚴重的骨骼缺損。"
+    },
+    {
+      "word": "augment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "8.0",
+      "synonyms": [
+        "implant pad",
+        "reinforcement block"
+      ],
+      "zh": "（外科手術用的）墊片、充填增強物",
+      "ipa_uk": "/ˈɔːɡ.ment/",
+      "ipa_us": "/ˈɑːɡ.ment/",
+      "en_ex": "Standard metallic augments could not achieve stable fixation due to unusual skeletal erosion.",
+      "zh_ex": "由於異常的骨骼侵蝕，標準金屬墊片無法實現穩固的固定效果。"
+    },
+    {
+      "word": "contour",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "outline",
+        "silhouette"
+      ],
+      "zh": "輪廓、外形曲線",
+      "ipa_uk": "/ˈkɒn.tʊər/",
+      "ipa_us": "/ˈkɑːn.tʊr/",
+      "en_ex": "The custom prostheses were engineered to match the natural contours of the patient's skeletal structure.",
+      "zh_ex": "這些定制假體經過工程設計，與病患骨骼結構的天然輪廓完美契合。"
+    },
+    {
+      "word": "parameter",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "specification",
+        "variable"
+      ],
+      "zh": "參數、設定準則",
+      "ipa_uk": "/pəˈræm.ɪ.tər/",
+      "ipa_us": "/pəˈræm.ə.t̬ɚ/",
+      "en_ex": "Computer algorithms computed critical surgical parameters, including screw angles and implant trajectory.",
+      "zh_ex": "電腦算法精確計算了關鍵的手術參數，包括螺絲角度與植入物軌跡。"
+    },
+    {
+      "word": "anesthesia",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "narcotization",
+        "analgesia"
+      ],
+      "zh": "麻醉",
+      "ipa_uk": "/ˌæn.əsˈθiː.zi.ə/",
+      "ipa_us": "/ˌæn.əsˈθiː.ʒə/",
+      "en_ex": "Frail patients with serious cardiac conditions might not tolerate the physical risks of general anesthesia.",
+      "zh_ex": "患有嚴重身心疾病的虛弱患者可能無法承受全身麻醉的生理風險。"
+    }
+  ]
+}
