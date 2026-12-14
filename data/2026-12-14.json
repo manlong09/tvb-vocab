@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-14",
+  "video_id": "RngH9CC0xz4",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "Meta全球大當機影響多款應用程式運作 (Meta Outage Hits WhatsApp and Facebook Globally)",
+    "創科局預計斥資27億元更新行政電腦系統 (ITB Estimates $2.7 Billion Budget for Computer System Upgrades)",
+    "荃灣工廠大廈電磁爐爆炸致三人送院 (Suspected Induction Cooker Blast at Tsuen Wan Factory Injures Three)",
+    "甘肅發生5.8級地震釀至少62人遇難 (5.8-Magnitude Earthquake in Gansu Province Leaves at Least 62 Dead)",
+    "國家主席習近平抵達邁阿密出席二十國集團峰會 (President Xi Jinping Arrives in Florida for G20 Miami Summit)",
+    "教宗任命七名新樞機並為塞爾維亞爆炸死傷者祈禱 (Pope Names Seven New Cardinals and Prays for Blast Victims)",
+    "深水埗運動場公廁老翁倒斃三日康文署換外判清潔工 (LCSD Demands Replacement of Cleaner Over Deceased Man in Sports Ground)",
+    "錦繡花園長年滲漏水務署促更換老化水管 (Fairview Park Faces Massive Water Leaks Prompting Urgent Pipe Replacement)"
+  ],
+  "items": [
+    {
+      "word": "disruption",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "interruption",
+        "disturbance"
+      ],
+      "zh": "中斷；擾亂",
+      "ipa_uk": "/dɪsˈrʌp.ʃən/",
+      "ipa_us": "/dɪsˈrʌp.ʃən/",
+      "en_ex": "Thousands of internet users experienced widespread service disruptions after social media servers unexpectedly crashed.",
+      "zh_ex": "在社交媒體伺服器意外當機後，數千名網絡用戶遭遇了廣泛的服務中斷。"
+    },
+    {
+      "word": "setback",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "hiccup",
+        "impediment"
+      ],
+      "zh": "挫折；阻礙",
+      "ipa_uk": "/ˈset.bæk/",
+      "ipa_us": "/ˈset.bæk/",
+      "en_ex": "Local tech companies were not exempt from the latest digital setback when communication channels failed.",
+      "zh_ex": "當通訊渠道失效時，本地科技公司亦未能倖免於這場最新的數碼挫折。"
+    },
+    {
+      "word": "resort to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "turn to",
+        "fall back on"
+      ],
+      "zh": "訴諸於；求助於（通常指不得已的做法）",
+      "ipa_uk": "/rɪˈzɔːt tuː/",
+      "ipa_us": "/rɪˈzɔːrt tuː/",
+      "en_ex": "Many corporate offices had to resort to traditional emails just to send simple attachments.",
+      "zh_ex": "許多企業辦公室不得不轉而使用傳統電子郵件，僅僅為了傳送簡單的附件。"
+    },
+    {
+      "word": "coincidence",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "chance",
+        "accident"
+      ],
+      "zh": "巧合；同時發生的事",
+      "ipa_uk": "/kəʊˈɪn.sɪ.dəns/",
+      "ipa_us": "/koʊˈɪn.sə.dəns/",
+      "en_ex": "Experts argued that it was unlikely to be a mere coincidence that only messaging functions worked.",
+      "zh_ex": "專家認為，僅有純文字傳訊功能維持運作不太可能只是一場純粹的巧合。"
+    },
+    {
+      "word": "operational",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "functional",
+        "working"
+      ],
+      "zh": "正常運作的；操作上的",
+      "ipa_uk": "/ˌɒp.ərˈeɪ.ʃən.əl/",
+      "ipa_us": "/ˌɑː.pəˈreɪ.ʃən.əl/",
+      "en_ex": "Engineers worked around the clock to ensure the main database remained fully operational during maintenance.",
+      "zh_ex": "工程師夜以繼日地工作，以確保主數據庫在維護期間維持完全正常運作。"
+    },
+    {
+      "word": "over-rely on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "depend excessively on",
+        "lean heavily on"
+      ],
+      "zh": "過度依賴",
+      "ipa_uk": "/ˌəʊ.və.rɪˈlaɪ ɒn/",
+      "ipa_us": "/ˌoʊ.vɚ.rɪˈlaɪ ɑːn/",
+      "en_ex": "Analysts cautioned small enterprises not to over-rely on communication tools provided by a single company.",
+      "zh_ex": "分析人士提醒中小型企業切勿過度依賴單一供應商提供的通訊工具。"
+    },
+    {
+      "word": "keep pace with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "keep up with",
+        "stay abreast of"
+      ],
+      "zh": "跟上……的步伐；並駕齊驅",
+      "ipa_uk": "/kiːp peɪs wɪð/",
+      "ipa_us": "/kiːp peɪs wɪð/",
+      "en_ex": "Lawmakers questioned whether administrative IT development could keep pace with rapid technological advancements.",
+      "zh_ex": "議員們質疑行政資訊科技開發能否跟上科技飛速發展的步伐。"
+    },
+    {
+      "word": "advancement",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "breakthrough",
+        "progress"
+      ],
+      "zh": "進步；發展",
+      "ipa_uk": "/ədˈvɑːns.mənt/",
+      "ipa_us": "/ədˈvæns.mənt/",
+      "en_ex": "The rapid advancement of artificial intelligence requires the civil service to update its infrastructure.",
+      "zh_ex": "人工智能的快速進步要求公務員系統更新其基礎架構。"
+    },
+    {
+      "word": "extension",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "prolongation",
+        "continuation"
+      ],
+      "zh": "延期；展期",
+      "ipa_uk": "/ɪkˈsten.ʃən/",
+      "ipa_us": "/ɪkˈsten.ʃən/",
+      "en_ex": "Any project extension beyond two years requires formal authorization from senior policy officials.",
+      "zh_ex": "凡超過兩年的項目延期，均須取得高級政策官員的正式批准。"
+    },
+    {
+      "word": "expenditure",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "outlay",
+        "spending"
+      ],
+      "zh": "開支；支出",
+      "ipa_uk": "/ɪkˈspen.dɪ.tʃər/",
+      "ipa_us": "/ɪkˈspen.də.tʃɚ/",
+      "en_ex": "Government departments are strictly required to disclose quarterly progress and expenditure reports to lawmakers.",
+      "zh_ex": "政府部門被嚴格要求向立法會議員提交季度進度與開支報告。"
+    },
+    {
+      "word": "induction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "electromagnetic coupling",
+        "initiation"
+      ],
+      "zh": "電磁感應",
+      "ipa_uk": "/ɪnˈdʌk.ʃən/",
+      "ipa_us": "/ɪnˈdʌk.ʃən/",
+      "en_ex": "A sudden kitchen blast caused by a faulty induction cooker injured several workers on site.",
+      "zh_ex": "因故障電磁爐引發的廚房突發爆炸導致現場數名工人受傷。"
+    },
+    {
+      "word": "cordon off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "seal off",
+        "barricade"
+      ],
+      "zh": "拉起封鎖線隔離",
+      "ipa_uk": "/ˈkɔː.dən ɒf/",
+      "ipa_us": "/ˈkɔːr.dən ɑːf/",
+      "en_ex": "Emergency crews swiftly cordoned off the hazardous area around the industrial building after the blast.",
+      "zh_ex": "爆炸發生後，緊急救援人員迅速封鎖了該工業大廈周邊的危險區域。"
+    },
+    {
+      "word": "paramedic",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "first responder",
+        "emergency medic"
+      ],
+      "zh": "急救人員；救護護理人員",
+      "ipa_uk": "/ˌpær.əˈmed.ɪk/",
+      "ipa_us": "/ˌper.əˈmed.ɪk/",
+      "en_ex": "Trained paramedics provided immediate stabilization before wheeling the wounded patient into the ambulance.",
+      "zh_ex": "受過專業訓練的急救人員在將傷者推上救護車前，先進行了即時的傷情穩定處理。"
+    },
+    {
+      "word": "minimize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "curtail",
+        "diminish"
+      ],
+      "zh": "將……減至最低程度",
+      "ipa_uk": "/ˈmɪn.ɪ.maɪz/",
+      "ipa_us": "/ˈmɪn.ə.maɪz/",
+      "en_ex": "Disaster management teams took swift measures to minimize casualties among trapped mountain villagers.",
+      "zh_ex": "災害管理小組採取迅速措施，力爭將被困山村居民的傷亡人數降至最低。"
+    },
+    {
+      "word": "aftershock",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "secondary tremor",
+        "subsidiary quake"
+      ],
+      "zh": "餘震",
+      "ipa_uk": "/ˈɑːf.tə.ʃɒk/",
+      "ipa_us": "/ˈæf.tɚ.ʃɑːk/",
+      "en_ex": "Seismologists warned residents to brace for severe aftershocks following the shallow continental earthquake.",
+      "zh_ex": "地震學家警告居民做好準備，防範這場淺層大陸地震後發生的強烈餘震。"
+    },
+    {
+      "word": "scramble",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "struggle",
+        "rush headlong"
+      ],
+      "zh": "倉促逃生；爭先恐後搶奪",
+      "ipa_uk": "/ˈskræm.bəl/",
+      "ipa_us": "/ˈskræm.bəl/",
+      "en_ex": "Terrified villagers were caught on camera scrambling to safety amid heavy morning snowfall.",
+      "zh_ex": "監控鏡頭拍到受驚的村民在清晨的大雪中倉皇奔向安全地帶。"
+    },
+    {
+      "word": "barefoot",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "unshod",
+        "shoeless"
+      ],
+      "zh": "赤腳地",
+      "ipa_uk": "/ˈbeə.fʊt/",
+      "ipa_us": "/ˈber.fʊt/",
+      "en_ex": "Several frightened residents fled barefoot into the icy streets after walls collapsed around them.",
+      "zh_ex": "在周圍牆壁倒塌後，幾名受驚的居民赤腳逃到了結冰的街頭。"
+    },
+    {
+      "word": "trek",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "trudge",
+        "traverse"
+      ],
+      "zh": "艱苦跋涉；長途步行",
+      "ipa_uk": "/trek/",
+      "ipa_us": "/trek/",
+      "en_ex": "Survivors were forced to trek across deep snow drifts in freezing conditions to find shelter.",
+      "zh_ex": "倖存者被迫在嚴寒的條件下穿過厚厚的積雪跋涉以尋求庇護所。"
+    },
+    {
+      "word": "thoroughly",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 1,
+      "band": "6.5",
+      "synonyms": [
+        "exhaustively",
+        "meticulously"
+      ],
+      "zh": "徹底地；全面周詳地",
+      "ipa_uk": "/ˈθʌr.ə.li/",
+      "ipa_us": "/ˈθɝː.ə.li/",
+      "en_ex": "The head of state directed rescue units to search thoroughly for any remaining buried victims.",
+      "zh_ex": "國家元首指示救援部隊徹底搜尋所有仍被掩埋的受害者。"
+    },
+    {
+      "word": "temporary shelter",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "makeshift refuge",
+        "provisional accommodation"
+      ],
+      "zh": "臨時庇護所；臨時收容處",
+      "ipa_uk": "/ˈtem.prər.i ˈʃel.tər/",
+      "ipa_us": "/ˈtem.pə.rer.i ˈʃel.tɚ/",
+      "en_ex": "Relief agencies mobilized tents and blankets to provide temporary shelter for hundreds of displaced families.",
+      "zh_ex": "救援機構調集帳篷與毛毯，為數百個無家可歸的家庭提供臨時庇護所。"
+    },
+    {
+      "word": "anchor",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "ground",
+        "moor"
+      ],
+      "zh": "以……為核心／支柱；穩固奠基",
+      "ipa_uk": "/ˈæŋ.kər/",
+      "ipa_us": "/ˈæŋ.kɚ/",
+      "en_ex": "High-level diplomatic discussions were firmly anchored by common commitments to regional stability.",
+      "zh_ex": "高層外交討論以對維護區域穩定的共同承諾為核心基礎。"
+    },
+    {
+      "word": "tarmac",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "runway apron",
+        "airfield asphalt"
+      ],
+      "zh": "停機坪；柏油停機面",
+      "ipa_uk": "/ˈtɑː.mæk/",
+      "ipa_us": "/ˈtɑːr.mæk/",
+      "en_ex": "Dignitaries were greeted directly on the tarmac by senior diplomats under tightened airport security.",
+      "zh_ex": "在嚴密的機場安保下，政要們在停機坪上直接受到了高級外交官的迎接。"
+    },
+    {
+      "word": "honor guard",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "ceremonial escort",
+        "guard of honor"
+      ],
+      "zh": "儀仗隊",
+      "ipa_uk": "/ˈɒn.ə ɡɑːd/",
+      "ipa_us": "/ˈɑː.nɚ ɡɑːrd/",
+      "en_ex": "A military honor guard stood in precise formation to welcome the visiting head of state.",
+      "zh_ex": "一支軍事儀仗隊以整齊的隊形肅立，熱烈歡迎到訪的國家元首。"
+    },
+    {
+      "word": "motorcade",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "cortege",
+        "procession of vehicles"
+      ],
+      "zh": "車隊；車隊縱列",
+      "ipa_uk": "/ˈməʊ.tə.keɪd/",
+      "ipa_us": "/ˈmoʊ.t̬ɚ.keɪd/",
+      "en_ex": "The official motorcade traversed closed highways as spectators cheered along the designated route.",
+      "zh_ex": "官方車隊沿著封閉的公路前進，圍觀民眾在指定路線兩旁歡呼致意。"
+    },
+    {
+      "word": "well-wisher",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "supporter",
+        "sympathizer"
+      ],
+      "zh": "祝福者；致意者",
+      "ipa_uk": "/ˈwelˌwɪʃ.ər/",
+      "ipa_us": "/ˈwelˌwɪʃ.ɚ/",
+      "en_ex": "Lines of patriotic well-wishers waved flags enthusiastically along both sides of the coastal boulevard.",
+      "zh_ex": "成群結隊的熱情祝福者在沿海大道兩側興奮地揮舞著旗幟。"
+    },
+    {
+      "word": "momentum",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "impetus",
+        "drive"
+      ],
+      "zh": "動能；發展勢頭",
+      "ipa_uk": "/məˈmen.təm/",
+      "ipa_us": "/moʊˈmen.t̬əm/",
+      "en_ex": "The multilateral conference is anticipated to inject positive momentum into stalled international trade negotiations.",
+      "zh_ex": "外界預期這場多邊會議將為陷入停滯的國際貿易談判注入正面動能。"
+    },
+    {
+      "word": "elaborate on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "expound on",
+        "clarify"
+      ],
+      "zh": "詳細闡述；進一步說明",
+      "ipa_uk": "/iˈlæb.ə.reɪt ɒn/",
+      "ipa_us": "/iˈlæb.ə.reɪt ɑːn/",
+      "en_ex": "The envoy will elaborate on these strategic policy propositions during the afternoon plenary session.",
+      "zh_ex": "該特使將在下午的全體會議上進一步詳細闡述這些戰略政策主張。"
+    },
+    {
+      "word": "proposition",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "proposal",
+        "thesis"
+      ],
+      "zh": "主張；提議；命題",
+      "ipa_uk": "/ˌprɒp.əˈzɪʃ.ən/",
+      "ipa_us": "/ˌprɑː.pəˈzɪʃ.ən/",
+      "en_ex": "Diplomats drafted a clear proposition aimed at reducing cross-border trade friction among major nations.",
+      "zh_ex": "外交官們起草了一項明確的主張，旨在化解主要大國之間的跨境貿易摩擦。"
+    },
+    {
+      "word": "equitable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "fair-minded",
+        "impartial"
+      ],
+      "zh": "公正的；合理的",
+      "ipa_uk": "/ˈek.wɪ.tə.bəl/",
+      "ipa_us": "/ˈek.wə.t̬ə.bəl/",
+      "en_ex": "Developing nations strongly advocated for a more equitable global trade and economic architecture.",
+      "zh_ex": "發展中國家強烈倡導建立一個更加公正合理的全球經貿架構。"
+    },
+    {
+      "word": "fragile",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "6.5",
+      "synonyms": [
+        "delicate",
+        "precarious"
+      ],
+      "zh": "脆弱的；不穩定的",
+      "ipa_uk": "/ˈfrædʒ.aɪl/",
+      "ipa_us": "/ˈfrædʒ.əl/",
+      "en_ex": "Negotiators worked tirelessly to preserve the fragile peace agreement before hostile actions reignited.",
+      "zh_ex": "談判代表不懈努力，以在敵對行動重新爆發前維繫這份脆弱的和平協定。"
+    },
+    {
+      "word": "deregulation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "liberalization",
+        "decontrol"
+      ],
+      "zh": "放寬管制；解除監管",
+      "ipa_uk": "/diːˌreɡ.jʊˈleɪ.ʃən/",
+      "ipa_us": "/diːˌreɡ.jəˈleɪ.ʃən/",
+      "en_ex": "Advocates of economic deregulation argue that eliminating tariffs fosters healthier market competition.",
+      "zh_ex": "經濟放寬管制的倡導者認為，消除關稅有助於促進更健康的市場競爭。"
+    },
+    {
+      "word": "amity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "friendliness",
+        "comity"
+      ],
+      "zh": "友好關係；和睦",
+      "ipa_uk": "/ˈæm.ə.ti/",
+      "ipa_us": "/ˈæm.ə.t̬i/",
+      "en_ex": "Longstanding cultural amity between the two societies underpins their ongoing industrial and academic partnerships.",
+      "zh_ex": "兩國社會間長期的睦鄰友好關係支撐著雙方持續的工商業與學術夥伴關係。"
+    },
+    {
+      "word": "friction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "discord",
+        "dissension"
+      ],
+      "zh": "分歧；爭執；摩擦",
+      "ipa_uk": "/ˈfrɪk.ʃən/",
+      "ipa_us": "/ˈfrɪk.ʃən/",
+      "en_ex": "Both administrations resolved to address recurring trade frictions through transparent and respectful dialogue.",
+      "zh_ex": "兩國政府決心透過透明且相互尊重的對話來化解反覆出現的貿易摩擦。"
+    },
+    {
+      "word": "hold fast to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "cling to",
+        "adhere to"
+      ],
+      "zh": "堅守；堅持（原則、信念）",
+      "ipa_uk": "/həʊld fɑːst tuː/",
+      "ipa_us": "/hoʊld fæst tuː/",
+      "en_ex": "World leaders were urged to hold fast to multilateral principles despite prevailing global geopolitical instability.",
+      "zh_ex": "儘管當前全球地緣政治不穩定，各國領袖仍被敦促堅守多邊主義原則。"
+    },
+    {
+      "word": "autonomy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "independence",
+        "self-governance"
+      ],
+      "zh": "自主權；自治",
+      "ipa_uk": "/ɔːˈtɒn.ə.mi/",
+      "ipa_us": "/ɑːˈtɑː.nə.mi/",
+      "en_ex": "The union reiterated its goal to maintain strategic autonomy across its energy and defense sectors.",
+      "zh_ex": "該聯盟重申了其在能源和國防領域維持戰略自主的目標。"
+    },
+    {
+      "word": "cardinal",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "church prince",
+        "senior prelate"
+      ],
+      "zh": "樞機主教；紅衣主教",
+      "ipa_uk": "/ˈkɑː.dɪ.nəl/",
+      "ipa_us": "/ˈkɑːr.dən.əl/",
+      "en_ex": "The newly named cardinals gathered inside the basilica to prepare for the official investiture rite.",
+      "zh_ex": "新任命的樞機主教聚集在大殿內，為正式的授職儀式做準備。"
+    },
+    {
+      "word": "successor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "heir",
+        "inheritor"
+      ],
+      "zh": "繼任者；接班人",
+      "ipa_uk": "/səkˈses.ər/",
+      "ipa_us": "/səkˈses.ɚ/",
+      "en_ex": "The committee convened behind closed doors to nominate an appropriate successor to lead the organization.",
+      "zh_ex": "委員會閉門舉行會議，以推選一位適當的繼任者來領導該機構。"
+    },
+    {
+      "word": "unattended",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "neglected",
+        "abandoned"
+      ],
+      "zh": "無人照看處理的；遭忽視的",
+      "ipa_uk": "/ˌʌn.əˈten.dɪd/",
+      "ipa_us": "/ˌʌn.əˈten.dɪd/",
+      "en_ex": "Public anger erupted after an unconscious individual was left unattended for several days in a stall.",
+      "zh_ex": "在一名失去知覺的人士被留置於廁格內無人看顧數日後，公眾的怒火被點燃。"
+    },
+    {
+      "word": "negligent",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "derelict",
+        "remiss"
+      ],
+      "zh": "怠忽職守的；疏忽的",
+      "ipa_uk": "/ˈneɡ.lɪ.dʒənt/",
+      "ipa_us": "/ˈneɡ.lə.dʒənt/",
+      "en_ex": "Disciplinary procedures were immediately initiated against cleaning supervisors found to have been grossly negligent.",
+      "zh_ex": "當局立即對被認定有重大疏忽職守行為的清潔主管啟動了紀律處分程序。"
+    },
+    {
+      "word": "diffuse",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "de-escalate",
+        "mollify"
+      ],
+      "zh": "平息；緩和（緊張局面）",
+      "ipa_uk": "/dɪˈfjuːz/",
+      "ipa_us": "/dɪˈfjuːz/",
+      "en_ex": "Dismissing lower-ranking workers is merely a shallow tactic to diffuse immediate public outcry.",
+      "zh_ex": "解僱底層勞工純粹只是用來平息眼前公眾強烈抗議的敷衍手段。"
+    },
+    {
+      "word": "rotation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "shift cycle",
+        "turn-taking"
+      ],
+      "zh": "輪班；輪流",
+      "ipa_uk": "/rəʊˈteɪ.ʃən/",
+      "ipa_us": "/roʊˈteɪ.ʃən/",
+      "en_ex": "Outsourced municipal cleaners operate on strict rotation, requiring them to patrol multiple distant sites.",
+      "zh_ex": "外判市政清潔工實行嚴格的輪班制，要求他們在多個相距甚遠的地點之間巡視。"
+    },
+    {
+      "word": "occupancy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "habitation",
+        "tenancy"
+      ],
+      "zh": "佔用；佔用狀態",
+      "ipa_uk": "/ˈɒk.jə.pən.si/",
+      "ipa_us": "/ˈɑː.kjə.pən.si/",
+      "en_ex": "Sensors are being installed in public restrooms to alert supervisors to unusually prolonged stall occupancy.",
+      "zh_ex": "公廁內正陸續安裝感應器，以便在廁格出現異常長時間佔用時向主管發出警報。"
+    },
+    {
+      "word": "protocol",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "code of conduct",
+        "standard procedure"
+      ],
+      "zh": "工作規程；準則",
+      "ipa_uk": "/ˈprəʊ.tə.kɒl/",
+      "ipa_us": "/ˈproʊ.t̬ə.kɑːl/",
+      "en_ex": "The union highlighted that there was no clear operational protocol for inspecting locked cubicles.",
+      "zh_ex": "工會強調，目前根本沒有檢查上鎖廁格的明確操作工作規程。"
+    },
+    {
+      "word": "outsourcing",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "subcontracting",
+        "external procurement"
+      ],
+      "zh": "外判；業務外包",
+      "ipa_uk": "/ˈaʊtˌsɔː.sɪŋ/",
+      "ipa_us": "/ˈaʊtˌsɔːr.sɪŋ/",
+      "en_ex": "City officials emphasized that the outsourcing of public maintenance does not absolve the bureau of accountability.",
+      "zh_ex": "市政官員強調，將公共維護業務外判並不意味著該局可以免除自身問責責任。"
+    },
+    {
+      "word": "seepage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "oozing",
+        "percolation"
+      ],
+      "zh": "滲漏；漏水",
+      "ipa_uk": "/ˈsiː.pɪdʒ/",
+      "ipa_us": "/ˈsiː.pɪdʒ/",
+      "en_ex": "Severe subterranean seepage from fractured mains has eroded the foundational soil around the residential complex.",
+      "zh_ex": "主水管破裂導致嚴重的地下滲漏，已經侵蝕了該住宅屋苑周邊的地基土壤。"
+    },
+    {
+      "word": "stipulate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "prescribe",
+        "specify"
+      ],
+      "zh": "（法律或條款）明確規定",
+      "ipa_uk": "/ˈstɪp.jə.leɪt/",
+      "ipa_us": "/ˈstɪp.jə.leɪt/",
+      "en_ex": "Homeowners argued that the original government land lease explicitly stipulated public liability for main pipes.",
+      "zh_ex": "業主們辯稱，原政府土地批約已明確規定水務部門對主管網承擔責任。"
+    },
+    {
+      "word": "ornament",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "6.5",
+      "synonyms": [
+        "trinket",
+        "decoration"
+      ],
+      "zh": "裝飾物；飾品",
+      "ipa_uk": "/ˈɔː.nə.mənt/",
+      "ipa_us": "/ˈɔːr.nə.mənt/",
+      "en_ex": "Gleaming holiday ornaments and illuminated trees have transformed commercial districts across the metropolitan area.",
+      "zh_ex": "閃閃發光的節日裝飾品和燈光樹木已將整個大都會區的商業地帶徹底裝點一新。"
+    },
+    {
+      "word": "adorn",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "embellish",
+        "deck"
+      ],
+      "zh": "裝飾；點綴",
+      "ipa_uk": "/əˈdɔːn/",
+      "ipa_us": "/əˈdɔːrn/",
+      "en_ex": "Intricate winter lighting installations adorn the facades of premier shopping complexes throughout Causeway Bay.",
+      "zh_ex": "精美的冬季燈光裝置點綴著整個銅鑼灣頂級購物中心的建築外牆。"
+    },
+    {
+      "word": "long-haul",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "transcontinental",
+        "long-distance"
+      ],
+      "zh": "長途的；遠程的",
+      "ipa_uk": "/ˈlɒŋ.hɔːl/",
+      "ipa_us": "/ˈlɑːŋ.hɑːl/",
+      "en_ex": "The tourism board reported a notable surge in inbound arrivals traveling from long-haul Western markets.",
+      "zh_ex": "旅遊局報告稱，來自遠程西方客源市場的入境旅客人數出現顯著增長。"
+    },
+    {
+      "word": "blanket in",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "cover thoroughly with",
+        "envelop in"
+      ],
+      "zh": "以厚層覆蓋；被……籠罩覆蓋",
+      "ipa_uk": "/ˈblæŋ.kɪt ɪn/",
+      "ipa_us": "/ˈblæŋ.kɪt ɪn/",
+      "en_ex": "Major urban thoroughfares across the northern province were completely blanketed in thick snow by nightfall.",
+      "zh_ex": "入夜時分，該北部省份各主要城市幹道已被厚厚的一層積雪完全覆蓋。"
+    }
+  ]
+}
