@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-15",
+  "video_id": "xzDRxHSTj_c",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "二十國集團峰會邁阿密揭幕 聚焦人工智能監管及俄烏衝突 (G20 summit opens in Miami with focus on AI governance and Ukraine war)",
+    "特朗普淡化外界對普京批評 俄烏雙方就節日停火達成共識 (Trump shrugs off criticism of Putin as Ukraine and Russia agree to holiday ceasefire)",
+    "多國領袖警示人工智能安全隱患 促加強國際法規治理 (World leaders warn of AI risks at G20 and urge global regulation)",
+    "網上綜合校園平台E-Class遭黑客攻擊 逾千間學校受影響 (Online school platform E-Class hit by cyberattack, affecting over 1,000 schools)",
+    "港府推中小企人工智能網絡安全掃描 逾650家機構提出申請 (Government receives over 650 SME applications for free AI cybersecurity scans)",
+    "衞生署發布兒童使用電子屏幕指引 籲幼兒避免接觸電子設備 (Department of Health advises limiting screen time for young children)",
+    "紅十字會血庫存量跌至極低水平 呼籲市民長假前踴躍捐血 (Red Cross warns of depleted blood bank reserves ahead of holidays)",
+    "旅發局公布歷年最大規模跨年煙花匯演 喜迎2027年 (HKTB announces city's largest ever New Year countdown fireworks display)"
+  ],
+  "items": [
+    {
+      "word": "underscore",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "highlight",
+        "emphasize"
+      ],
+      "zh": "突顯；強調",
+      "ipa_uk": "/ˌʌn.dəˈskɔːr/",
+      "ipa_us": "/ˌʌn.dɚˈskɔːr/",
+      "en_ex": "The three-hour opening session underscored the competing geopolitical priorities confronting global leaders at the summit.",
+      "zh_ex": "長達三小時的開幕會議突顯了全球領袖在峰會上面臨的相互競爭的地緣政治優先事項。"
+    },
+    {
+      "word": "disparate",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "diverse",
+        "heterogeneous"
+      ],
+      "zh": "截然不同的；多元且互異的",
+      "ipa_uk": "/ˈdɪs.pər.ət/",
+      "ipa_us": "/ˈdɪs.pɚ.ət/",
+      "en_ex": "The host nation struggled to unite a disparate group of leaders representing diverse economic interests.",
+      "zh_ex": "主辦國竭力團結一群代表截然不同經濟利益的各國領袖。"
+    },
+    {
+      "word": "swanky",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "luxurious",
+        "posh"
+      ],
+      "zh": "時髦豪華的；奢華的",
+      "ipa_uk": "/ˈswæŋ.ki/",
+      "ipa_us": "/ˈswæŋ.ki/",
+      "en_ex": "International delegates gathered at a swanky resort in Florida to hold high-level bilateral discussions.",
+      "zh_ex": "國際代表聚集在佛羅里達州一家奢華的度假村舉行高層雙邊會談。"
+    },
+    {
+      "word": "protectionism",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "trade barriers",
+        "isolationism"
+      ],
+      "zh": "貿易保護主義",
+      "ipa_uk": "/prəˈtek.ʃən.ɪ.zəm/",
+      "ipa_us": "/prəˈtek.ʃən.ɪ.zəm/",
+      "en_ex": "Economic experts warn that rising protectionism could severely hamper the growth of global supply chains.",
+      "zh_ex": "經濟專家警告，日益抬頭的貿易保護主義可能嚴重阻礙全球供應鏈的增長。"
+    },
+    {
+      "word": "unfettered",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "unrestricted",
+        "unconstrained"
+      ],
+      "zh": "無拘無束的；不受限制的",
+      "ipa_uk": "/ʌnˈfet.əd/",
+      "ipa_us": "/ʌnˈfet̬.ɚd/",
+      "en_ex": "The president argued that unfettered cross-border trade is vital for maintaining a healthy global economy.",
+      "zh_ex": "總統主張不受限制的跨境貿易對維持健康的全球經濟至關重要。"
+    },
+    {
+      "word": "metabolism",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "vital functioning",
+        "vital cycle"
+      ],
+      "zh": "運行機制；新陳代謝",
+      "ipa_uk": "/məˈtæb.əl.ɪ.zəm/",
+      "ipa_us": "/məˈtæb.əl.ɪ.zəm/",
+      "en_ex": "Open commerce is widely regarded as indispensable to the healthy metabolism of the international economic order.",
+      "zh_ex": "開放的商業被廣泛認為是國際經濟秩序維持健康運轉機制所不可或缺的。"
+    },
+    {
+      "word": "imbalance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "disproportion",
+        "disparity"
+      ],
+      "zh": "不平衡；失衡",
+      "ipa_uk": "/ɪmˈbæl.əns/",
+      "ipa_us": "/ɪmˈbæl.əns/",
+      "en_ex": "Policymakers discussed innovative fiscal strategies to rectify the persistent trade imbalance between nations.",
+      "zh_ex": "政策制定者討論了創新的財政策略，以糾正國與國之間持續存在的貿易失衡。"
+    },
+    {
+      "word": "settlement",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "resolution",
+        "agreement"
+      ],
+      "zh": "（爭端的）調解；和解協議",
+      "ipa_uk": "/ˈset.əl.mənt/",
+      "ipa_us": "/ˈset̬.əl.mənt/",
+      "en_ex": "Diplomats are tirelessly pursuing a peaceful settlement to bring an end to years of territorial dispute.",
+      "zh_ex": "外交官們正不知疲倦地尋求和平協議，以結束長達數年的領土爭端。"
+    },
+    {
+      "word": "legitimacy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "validity",
+        "legality"
+      ],
+      "zh": "合法性；正當性",
+      "ipa_uk": "/ləˈdʒɪt.ə.mə.si/",
+      "ipa_us": "/ləˈdʒɪt̬.ə.mə.si/",
+      "en_ex": "The opposition party publicly questioned the legitimacy of the recent constitutional amendments.",
+      "zh_ex": "反對黨公開質疑最近憲法修正案的合法性。"
+    },
+    {
+      "word": "unprovoked",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "unwarranted",
+        "gratuitous"
+      ],
+      "zh": "無端的；非挑釁引起的",
+      "ipa_uk": "/ˌʌn.prəˈvəʊkt/",
+      "ipa_us": "/ˌʌn.prəˈvoʊkt/",
+      "en_ex": "The prime minister strongly condemned the missile strike, describing it as an entirely unprovoked act.",
+      "zh_ex": "首相強烈譴責導彈襲擊，形容這完全是一起無端發起的行為。"
+    },
+    {
+      "word": "de-escalate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "defuse",
+        "abate"
+      ],
+      "zh": "使緩和；降級",
+      "ipa_uk": "/diːˈes.kə.leɪt/",
+      "ipa_us": "/diːˈes.kə.leɪt/",
+      "en_ex": "Both nations agreed to withdraw frontline troops in a concerted effort to de-escalate military tensions.",
+      "zh_ex": "兩國同意撤回前線部隊，共同致力於緩和軍事緊張局勢。"
+    },
+    {
+      "word": "reaffirm",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "reiterate",
+        "reassert"
+      ],
+      "zh": "重申；再次確認",
+      "ipa_uk": "/ˌriː.əˈfɜːm/",
+      "ipa_us": "/ˌriː.əˈfɝːm/",
+      "en_ex": "European leaders met in Brussels to reaffirm their enduring commitment to international law.",
+      "zh_ex": "歐洲領袖在布魯塞爾會晤，重申他們對國際法的持久承諾。"
+    },
+    {
+      "word": "bring about",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "cause",
+        "engender"
+      ],
+      "zh": "引起；促成",
+      "ipa_uk": "/brɪŋ əˈbaʊt/",
+      "ipa_us": "/brɪŋ əˈbaʊt/",
+      "en_ex": "Constructive multilateral negotiations are essential to bring about lasting regional stability and peace.",
+      "zh_ex": "建設性的多邊談判對於實現持久的地區穩定與和平至關重要。"
+    },
+    {
+      "word": "casualty",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "fatality",
+        "victim"
+      ],
+      "zh": "傷亡人員；死傷人數",
+      "ipa_uk": "/ˈkæʒ.u.əl.ti/",
+      "ipa_us": "/ˈkæʒ.u.əl.t̬i/",
+      "en_ex": "Military analysts reported high casualty numbers following intense clashes near the border towns.",
+      "zh_ex": "軍事分析師報告稱，邊境城鎮附近發生激烈交火後傷亡人數慘重。"
+    },
+    {
+      "word": "entirety",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "whole",
+        "totality"
+      ],
+      "zh": "整體；全面",
+      "ipa_uk": "/ɪnˈtaɪə.rə.ti/",
+      "ipa_us": "/ɪnˈtaɪr.ə.t̬i/",
+      "en_ex": "The committee decided to review the legislative draft in its entirety before taking a final vote.",
+      "zh_ex": "委員會決定在進行最終表決前，全面審視該法案草案。"
+    },
+    {
+      "word": "shrug off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "dismiss",
+        "brush aside"
+      ],
+      "zh": "對…不以為意；輕蔑忽視",
+      "ipa_uk": "/ʃrʌɡ ɒf/",
+      "ipa_us": "/ʃrʌɡ ɑːf/",
+      "en_ex": "The diplomat chose to shrug off sharp criticism from political opponents during the televised interview.",
+      "zh_ex": "這位外交官在電視訪問中選擇對政治對手的尖銳批評付之一笑。"
+    },
+    {
+      "word": "it takes two to tango",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "mutual responsibility",
+        "joint accountability"
+      ],
+      "zh": "一個巴掌拍不響；雙方都有責任",
+      "ipa_uk": "/ɪt teɪks tuː tə ˈtæŋ.ɡəʊ/",
+      "ipa_us": "/ɪt teɪks tuː tə ˈtæŋ.ɡoʊ/",
+      "en_ex": "Mediators stressed that resolving the dispute requires mutual compromise, noting that it takes two to tango.",
+      "zh_ex": "調解人強調解決爭端需要雙方相互妥協，並指出一個巴掌拍不響。"
+    },
+    {
+      "word": "sacrifice",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "relinquish",
+        "forfeit"
+      ],
+      "zh": "犧牲；獻出",
+      "ipa_uk": "/ˈsæk.rɪ.faɪs/",
+      "ipa_us": "/ˈsæk.rə.faɪs/",
+      "en_ex": "Generals questioned how many young lives the nation is willing to sacrifice for prolonged conflict.",
+      "zh_ex": "將領們質疑國家究竟願意為曠日持久的衝突犧牲多少年輕生命。"
+    },
+    {
+      "word": "senseless",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "pointless",
+        "futile"
+      ],
+      "zh": "無意義的；愚蠢盲目的",
+      "ipa_uk": "/ˈsens.ləs/",
+      "ipa_us": "/ˈsens.ləs/",
+      "en_ex": "Citizens gathered in the capital to protest against what they termed a senseless and destructive confrontation.",
+      "zh_ex": "市民聚集在首都，抗議他們口中毫無意義且具毀滅性的對抗。"
+    },
+    {
+      "word": "spell out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "clarify",
+        "elucidate"
+      ],
+      "zh": "詳細說明；清楚闡明",
+      "ipa_uk": "/spel aʊt/",
+      "ipa_us": "/spel aʊt/",
+      "en_ex": "The foreign minister took time to spell out the specific conditions required for implementing the truce.",
+      "zh_ex": "外交部長花時間詳細闡明了落實停火協議所需的具體條件。"
+    },
+    {
+      "word": "manifest",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "demonstrate",
+        "reveal"
+      ],
+      "zh": "顯現；表明",
+      "ipa_uk": "/ˈmæn.ɪ.fest/",
+      "ipa_us": "/ˈmæn.ə.fest/",
+      "en_ex": "The severe risks associated with unregulated automation are beginning to manifest in critical network infrastructure.",
+      "zh_ex": "與缺乏監管的自動化相關的嚴重風險，正開始在關鍵網絡基礎設施中顯現。"
+    },
+    {
+      "word": "tenfold",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "by a factor of ten",
+        "substantially"
+      ],
+      "zh": "十倍地",
+      "ipa_uk": "/ˈten.fəʊld/",
+      "ipa_us": "/ˈten.foʊld/",
+      "en_ex": "The frequency of sophisticated online intrusions has increased tenfold over the past twelve months.",
+      "zh_ex": "過去十二個月內，複雜網絡入侵的頻率增加了十倍。"
+    },
+    {
+      "word": "get ahead of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "anticipate",
+        "preempt"
+      ],
+      "zh": "及早應對；防患於未然",
+      "ipa_uk": "/ɡet əˈhed əv/",
+      "ipa_us": "/ɡet əˈhed əv/",
+      "en_ex": "Regulators must implement comprehensive standards to get ahead of emerging technological vulnerabilities.",
+      "zh_ex": "監管機構必須實施全面的標準，以防患於未然並及早應對新興技術漏洞。"
+    },
+    {
+      "word": "rogue",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "unruly",
+        "erratic"
+      ],
+      "zh": "失控的；不受約束的",
+      "ipa_uk": "/rəʊɡ/",
+      "ipa_us": "/roʊɡ/",
+      "en_ex": "Cyber analysts warned that rogue software modules could execute unauthorized actions across financial networks.",
+      "zh_ex": "網絡分析師警告，失控的軟件模組可能會在金融網絡中執行未經授權的操作。"
+    },
+    {
+      "word": "unchecked",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "unrestrained",
+        "uncontrolled"
+      ],
+      "zh": "未受約束的；任其蔓延的",
+      "ipa_uk": "/ʌnˈtʃekt/",
+      "ipa_us": "/ʌnˈtʃekt/",
+      "en_ex": "The unchecked proliferation of algorithmic models could lead to unforeseen ethical and legal complications.",
+      "zh_ex": "演算法模型未受約束的泛濫可能會導致無法預見的倫理與法律困境。"
+    },
+    {
+      "word": "formulation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "creation",
+        "drafting"
+      ],
+      "zh": "制定；構想",
+      "ipa_uk": "/ˌfɔː.mjəˈleɪ.ʃən/",
+      "ipa_us": "/ˌfɔːr.mjəˈleɪ.ʃən/",
+      "en_ex": "The prime minister emphasized the urgent formulation of global standards to oversee machine intelligence safely.",
+      "zh_ex": "首相強調必須緊急制定全球標準，以安全監督機器智能。"
+    },
+    {
+      "word": "go after",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "confront",
+        "criticize"
+      ],
+      "zh": "抨擊；追究",
+      "ipa_uk": "/ɡəʊ ˈɑːf.tər/",
+      "ipa_us": "/ɡoʊ ˈæf.tɚ/",
+      "en_ex": "Delegates noted that the chancellor did not hesitate to go after opposing diplomats during his plenary address.",
+      "zh_ex": "與會代表注意到，總理在全體大會發言時毫不猶豫地抨擊了對立立場的外交官。"
+    },
+    {
+      "word": "fruitless",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "unproductive",
+        "futile"
+      ],
+      "zh": "徒勞的；無成效的",
+      "ipa_uk": "/ˈfruːt.ləs/",
+      "ipa_us": "/ˈfruːt.ləs/",
+      "en_ex": "Peace negotiators described the previous rounds of talks as exhausting and ultimately fruitless.",
+      "zh_ex": "和平談判人員形容先前的數輪談判令人筋疲力竭且最終徒勞無功。"
+    },
+    {
+      "word": "embroil",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "entangle",
+        "involve"
+      ],
+      "zh": "使捲入（糾紛或醜聞）",
+      "ipa_uk": "/ɪmˈbrɔɪl/",
+      "ipa_us": "/ɪmˈbrɔɪl/",
+      "en_ex": "The tech tycoon found himself embroiled in legal disputes regarding corporate governance and data privacy.",
+      "zh_ex": "這位科技大亨發現自己捲入了有關公司治理和數據隱私的法律爭端中。"
+    },
+    {
+      "word": "purported",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "alleged",
+        "supposed"
+      ],
+      "zh": "據傳的；聲稱的",
+      "ipa_uk": "/pəˈpɔː.tɪd/",
+      "ipa_us": "/pɚˈpɔːr.t̬ɪd/",
+      "en_ex": "The media extensively covered the executive's purported connection to an offshore espionage syndicate.",
+      "zh_ex": "媒體廣泛報導了該高層據傳與境外間諜集團有關聯的消息。"
+    },
+    {
+      "word": "one-stop",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "comprehensive",
+        "all-inclusive"
+      ],
+      "zh": "一站式的；全方位的",
+      "ipa_uk": "/ˈwʌn.stɒp/",
+      "ipa_us": "/ˈwʌn.stɑːp/",
+      "en_ex": "Schools increasingly rely on a one-stop digital portal to manage administrative paperwork and grading.",
+      "zh_ex": "學校越來越依賴一站式數字門戶來管理行政文書和學生成績。"
+    },
+    {
+      "word": "integrated",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "unified",
+        "consolidated"
+      ],
+      "zh": "一體化的；整合的",
+      "ipa_uk": "/ˈɪn.tɪ.ɡreɪ.tɪd/",
+      "ipa_us": "/ˈɪn.t̬ə.ɡreɪ.t̬ɪd/",
+      "en_ex": "The school deployed an integrated software platform to coordinate parent notifications and daily attendance.",
+      "zh_ex": "學校採用了一體化軟件平台來協調家長通知和日常出勤情況。"
+    },
+    {
+      "word": "persist",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "continue",
+        "endure"
+      ],
+      "zh": "持續存在；頑固維持",
+      "ipa_uk": "/pəˈsɪst/",
+      "ipa_us": "/pɚˈsɪst/",
+      "en_ex": "Technical support acknowledged that system connection errors persist despite emergency server maintenance.",
+      "zh_ex": "技術支援部門承認，儘管進行了緊急伺服器維護，系統連線錯誤依然持續存在。"
+    },
+    {
+      "word": "malicious",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "malevolent",
+        "hostile"
+      ],
+      "zh": "惡意的；蓄意破壞的",
+      "ipa_uk": "/məˈlɪʃ.əs/",
+      "ipa_us": "/məˈlɪʃ.əs/",
+      "en_ex": "Technicians discovered that a malicious intrusion was responsible for crippling educational platforms across the region.",
+      "zh_ex": "技術人員發現，是一起惡意入侵導致該地區的教育平台癱瘓。"
+    },
+    {
+      "word": "on-premises",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "locally-hosted",
+        "in-house"
+      ],
+      "zh": "本地部署的；廠區內部的",
+      "ipa_uk": "/ˌɒnˈprem.ɪ.sɪz/",
+      "ipa_us": "/ˌɑːnˈprem.ə.sɪz/",
+      "en_ex": "Institutions operating on-premises IT infrastructure must apply regular security patches to avoid exploits.",
+      "zh_ex": "運作本地部署資訊科技基礎設施的機構必須定期安裝安全補丁以防漏洞利用。"
+    },
+    {
+      "word": "loophole",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "vulnerability",
+        "flaw"
+      ],
+      "zh": "（安全或法律上的）漏洞",
+      "ipa_uk": "/ˈluːp.həʊl/",
+      "ipa_us": "/ˈluːp.hoʊl/",
+      "en_ex": "Cybersecurity engineers worked around the clock to patch a critical loophole detected in user authentication.",
+      "zh_ex": "網絡安全工程師通宵達旦地工作，修補了用戶認證中發現的一處嚴重安全漏洞。"
+    },
+    {
+      "word": "safeguard",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "protect",
+        "defend"
+      ],
+      "zh": "保護；捍衛",
+      "ipa_uk": "/ˈseɪf.ɡɑːd/",
+      "ipa_us": "/ˈseɪf.ɡɑːrd/",
+      "en_ex": "The chief information officer reiterated the company's commitment to safeguard personal customer records.",
+      "zh_ex": "資訊長重申了公司致力於保護客戶個人資料記錄的承諾。"
+    },
+    {
+      "word": "leak",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "breach",
+        "disclosure"
+      ],
+      "zh": "洩漏；洩密",
+      "ipa_uk": "/liːk/",
+      "ipa_us": "/liːk/",
+      "en_ex": "Parents voiced grave concern over the potential leak of student confidential records onto public forums.",
+      "zh_ex": "家長對學生機密資料可能洩漏至公開論壇表示嚴重關切。"
+    },
+    {
+      "word": "awareness",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "consciousness",
+        "mindfulness"
+      ],
+      "zh": "意識；警覺性",
+      "ipa_uk": "/əˈweə.nəs/",
+      "ipa_us": "/əˈwer.nəs/",
+      "en_ex": "Workshops were organized to foster greater security awareness among staff members handling private records.",
+      "zh_ex": "當局舉辦了多場工作坊，以增強處理隱私記錄的員工之安全意識。"
+    },
+    {
+      "word": "infant",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "baby",
+        "newborn"
+      ],
+      "zh": "嬰兒；幼兒",
+      "ipa_uk": "/ˈɪn.fənt/",
+      "ipa_us": "/ˈɪn.fənt/",
+      "en_ex": "Pediatric guidelines advise against introducing electronic screens to any infant under the age of two.",
+      "zh_ex": "兒科指引建議不要讓任何兩歲以下的嬰兒接觸電子螢幕。"
+    },
+    {
+      "word": "toddler",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "young child",
+        "preschooler"
+      ],
+      "zh": "學步期幼童（約1至3歲）",
+      "ipa_uk": "/ˈtɒd.lər/",
+      "ipa_us": "/ˈtɑːd.lɚ/",
+      "en_ex": "Excessive tablet usage may impair a toddler's natural development of motor skills and language acquisition.",
+      "zh_ex": "過度使用平板電腦可能會損害學步幼兒運動技能和語言習得的自然發展。"
+    },
+    {
+      "word": "adolescent",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "teenager",
+        "youth"
+      ],
+      "zh": "青少年",
+      "ipa_uk": "/ˌæd.əˈles.ənt/",
+      "ipa_us": "/ˌæd.əˈles.ənt/",
+      "en_ex": "Surveys reveal that the average adolescent spends substantial free time engaging with social networking platforms.",
+      "zh_ex": "調查顯示，一般青少年花費大量課餘時間在社交網絡平台上。"
+    },
+    {
+      "word": "recreational",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 16,
+      "band": "7.0",
+      "synonyms": [
+        "leisure",
+        "entertaining"
+      ],
+      "zh": "消遣的；娛樂的",
+      "ipa_uk": "/ˌrek.riˈeɪ.ʃən.əl/",
+      "ipa_us": "/ˌrek.riˈeɪ.ʃən.əl/",
+      "en_ex": "Experts suggest replacing recreational digital consumption with active outdoor physical exercises.",
+      "zh_ex": "專家建議用積極的戶外體育鍛鍊代替消遣性電子娛樂。"
+    },
+    {
+      "word": "literacy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "competence",
+        "proficiency"
+      ],
+      "zh": "素養；熟練能力",
+      "ipa_uk": "/ˈlɪt.ər.ə.si/",
+      "ipa_us": "/ˈlɪt̬.ɚ.ə.si/",
+      "en_ex": "Educators highlighted digital literacy as an essential core skill for modern primary and secondary students.",
+      "zh_ex": "教育工作者強調，數位素養是現代中小學生不可或缺的核心技能。"
+    },
+    {
+      "word": "cognitive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "intellectual",
+        "mental"
+      ],
+      "zh": "認知的；認識的",
+      "ipa_uk": "/ˈkɒɡ.nə.tɪv/",
+      "ipa_us": "/ˈkɑːɡ.nə.t̬ɪv/",
+      "en_ex": "Early exposure to multimedia gadgets can influence cognitive processing and attention spans in young children.",
+      "zh_ex": "過早接觸多媒體裝置會影響幼兒的認知處理和注意力跨度。"
+    },
+    {
+      "word": "prone to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "susceptible to",
+        "inclined to"
+      ],
+      "zh": "易於…的；傾向於…的",
+      "ipa_uk": "/prəʊn tuː/",
+      "ipa_us": "/proʊn tuː/",
+      "en_ex": "Sudden temperature drops leave senior citizens and children particularly prone to seasonal respiratory infections.",
+      "zh_ex": "氣溫驟降使老年人和兒童特別容易患上季節性呼吸道感染。"
+    },
+    {
+      "word": "step forward",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "volunteer",
+        "come forward"
+      ],
+      "zh": "挺身而出；主動自願",
+      "ipa_uk": "/step ˈfɔː.wəd/",
+      "ipa_us": "/step ˈfɔːr.wɚd/",
+      "en_ex": "Medical authorities urged eligible residents to step forward and donate blood before the upcoming winter break.",
+      "zh_ex": "醫療機構呼籲符合條件的市民在即將到來的寒假前挺身而出並捐血。"
+    },
+    {
+      "word": "slew",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "abundance",
+        "series"
+      ],
+      "zh": "許多；一連串",
+      "ipa_uk": "/sluː/",
+      "ipa_us": "/sluː/",
+      "en_ex": "The city announced a slew of cultural activities and festive shows to attract overseas tourists.",
+      "zh_ex": "該市宣布了一連串文化活動和節慶表演，以吸引海外遊客。"
+    },
+    {
+      "word": "ring in",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "usher in",
+        "celebrate"
+      ],
+      "zh": "迎接；慶祝（新的一年或時刻）",
+      "ipa_uk": "/rɪŋ ɪn/",
+      "ipa_us": "/rɪŋ ɪn/",
+      "en_ex": "Thousands of spectators gathered along the scenic harborfront to ring in the arrival of the new year.",
+      "zh_ex": "成千上萬的觀眾聚集在風景秀麗的海港沿岸，迎接新一年的到來。"
+    },
+    {
+      "word": "pontoon",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "float",
+        "barge"
+      ],
+      "zh": "駁船；平底浮船",
+      "ipa_uk": "/pɒnˈtuːn/",
+      "ipa_us": "/pɑːnˈtuːn/",
+      "en_ex": "Pyrotechnic equipment was safely mounted on a moored pontoon in preparation for the countdown fireworks.",
+      "zh_ex": "煙火設備安全地安裝在停泊的駁船上，為跨年煙花匯演做好準備。"
+    }
+  ]
+}
