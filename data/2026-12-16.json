@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-16",
+  "video_id": "1wnFGga2vIQ",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "中美首腦峰會討論晶片合作與人工智能監管 (China and US leaders discuss chip cooperation and AI regulation at summit)",
+    "啟德智慧綠色集體運輸系統合約由新鴻基與九巴母企財團中標 (Consortium of SHKP and KMB parent secures Kai Tak smart transit contract)",
+    "政府擬修訂私隱條例引入強制外洩通報機制 (Government proposes amending privacy ordinance to mandate breach notifications)",
+    "西貢荔枝莊將測試緊急警示系統以優化分區發送功能 (Government to test emergency alert system in Sai Kung's Lai Chi Chong)",
+    "民建聯調查指七成外傭表現遜預期促加強規管中介 (Survey shows 70% of employers find domestic helpers' performance below expectations)",
+    "G19議員倡設西九國際遊艇泊位以推動高端旅遊 (G19 lawmakers propose international yachting bay at West Kowloon waterfront)",
+    "日語能力考試香港考場現作弊事件46人被取消資格 (46 candidates disqualified over cheating in JLPT Hong Kong exam)",
+    "海關聯同內地及澳洲破獲過億元走私煙集團 (Customs smash cross-border syndicate smuggling HK$100 million in illicit cigarettes)"
+  ],
+  "items": [
+    {
+      "word": "vow",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "pledge",
+        "swear"
+      ],
+      "zh": "鄭重承諾；發誓",
+      "ipa_uk": "/vaʊ/",
+      "ipa_us": "/vaʊ/",
+      "en_ex": "Both world leaders vowed to strengthen bilateral cooperation during their high-level talks at the economic summit.",
+      "zh_ex": "兩國元首在經濟峰會的高層會談中鄭重承諾將加強雙邊合作。"
+    },
+    {
+      "word": "consortium",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "syndicate",
+        "conglomerate"
+      ],
+      "zh": "財團；聯營集團",
+      "ipa_uk": "/kənˈsɔː.ti.əm/",
+      "ipa_us": "/kənˈsɔːr.t̬i.əm/",
+      "en_ex": "The joint consortium successfully secured the multi-billion-dollar transit contract after beating several prominent competitors.",
+      "zh_ex": "該聯合財團在擊敗數家實力雄厚的競爭對手後，成功獲得了這筆數十億元的交通合約。"
+    },
+    {
+      "word": "counterpart",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "peer",
+        "equivalent"
+      ],
+      "zh": "職位相當的人；對應方",
+      "ipa_uk": "/ˈkaʊn.tə.pɑːt/",
+      "ipa_us": "/ˈkaʊn.t̬ɚ.pɑːrt/",
+      "en_ex": "The foreign minister met his foreign counterpart to discuss global security issues and regional stability.",
+      "zh_ex": "該外交部長會晤了對國職位相當的同行，共同討論全球安全問題與區域穩定。"
+    },
+    {
+      "word": "put forward",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "propose",
+        "advance"
+      ],
+      "zh": "提出（建議、方案）",
+      "ipa_uk": "/pʊt ˈfɔː.wəd/",
+      "ipa_us": "/pʊt ˈfɔːr.wɚd/",
+      "en_ex": "The delegation put forward several practical proposals to enhance renewable energy cooperation among member states.",
+      "zh_ex": "代表團提出了幾項切實可行的建議，以促進成員國之間的可再生能源合作。"
+    },
+    {
+      "word": "vigorously",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "strenuously",
+        "energetically"
+      ],
+      "zh": "有力地；積極地",
+      "ipa_uk": "/ˈvɪɡ.ər.əs.li/",
+      "ipa_us": "/ˈvɪɡ.ɚ.əs.li/",
+      "en_ex": "Developing nations urged the international community to vigorously enhance the accessibility of green energy.",
+      "zh_ex": "發展中國家敦促國際社會積極提升綠色能源的普及度。"
+    },
+    {
+      "word": "unimpeded",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "unhindered",
+        "unobstructed"
+      ],
+      "zh": "暢通無阻的；未受阻礙的",
+      "ipa_uk": "/ˌʌn.ɪmˈpiː.dɪd/",
+      "ipa_us": "/ˌʌn.ɪmˈpiː.dɪd/",
+      "en_ex": "Keeping international shipping lanes and energy corridors unimpeded is vital for global economic recovery.",
+      "zh_ex": "保持國際航道與能源走廊暢通無阻對全球經濟復甦至關重要。"
+    },
+    {
+      "word": "guardrail",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "safeguard",
+        "guideline"
+      ],
+      "zh": "安全護欄；防範準則",
+      "ipa_uk": "/ˈɡɑːd.reɪl/",
+      "ipa_us": "/ˈɡɑːrd.reɪl/",
+      "en_ex": "Governments must establish regulatory guardrails to prevent advanced artificial intelligence from harming public security.",
+      "zh_ex": "政府必須建立監管防範準則，以防止先進人工智能危害公共安全。"
+    },
+    {
+      "word": "take issue with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "disagree with",
+        "dispute"
+      ],
+      "zh": "對……表示反對；與……爭辯",
+      "ipa_uk": "/teɪk ˈɪʃ.uː wɪð/",
+      "ipa_us": "/teɪk ˈɪʃ.uː wɪð/",
+      "en_ex": "Several diplomats took issue with the administration's controversial stance on foreign defense spending.",
+      "zh_ex": "數名外交官對當局在對外國防支出上的爭議立場表示強烈反對。"
+    },
+    {
+      "word": "arsenal",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "stockpile",
+        "armory"
+      ],
+      "zh": "軍火儲備；兵工廠",
+      "ipa_uk": "/ˈɑː.sən.əl/",
+      "ipa_us": "/ˈɑːr.sən.əl/",
+      "en_ex": "The country possesses a formidable arsenal of advanced weapons that discourages potential adversaries.",
+      "zh_ex": "該國擁有龐大的先進武器儲備，從而威懾了潛在對手。"
+    },
+    {
+      "word": "reception",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "6.5",
+      "synonyms": [
+        "welcome",
+        "hospitality"
+      ],
+      "zh": "接待；款待",
+      "ipa_uk": "/rɪˈsep.ʃən/",
+      "ipa_us": "/rɪˈsep.ʃən/",
+      "en_ex": "The visiting head of state thanked his host for the exceptionally warm and cordial reception.",
+      "zh_ex": "來訪的國家元首感謝東道主格外熱情誠摯的接待。"
+    },
+    {
+      "word": "landmark",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "historic",
+        "momentous"
+      ],
+      "zh": "里程碑式的；具有劃時代意義的",
+      "ipa_uk": "/ˈlænd.mɑːk/",
+      "ipa_us": "/ˈlænd.mɑːrk/",
+      "en_ex": "Both nations hailed the summit as a landmark event in forging strategic economic stability.",
+      "zh_ex": "兩國均稱頌該峰會是構建戰略經濟穩定關係的里程碑事件。"
+    },
+    {
+      "word": "get along",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "interact well",
+        "coexist"
+      ],
+      "zh": "和睦相處；融洽相處",
+      "ipa_uk": "/ɡet əˈlɒŋ/",
+      "ipa_us": "/ɡet əˈlɑːŋ/",
+      "en_ex": "Finding the right way for competing powers to get along is crucial for world peace.",
+      "zh_ex": "找到大國競爭對手和睦相處的正確方式，對世界和平至關重要。"
+    },
+    {
+      "word": "reciprocity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "mutuality",
+        "interchange"
+      ],
+      "zh": "互惠；互利原則",
+      "ipa_uk": "/ˌres.ɪˈprɒs.ə.ti/",
+      "ipa_us": "/ˌres.əˈprɑː.sə.t̬i/",
+      "en_ex": "International trade agreements are usually negotiated on the strict principle of mutual respect and reciprocity.",
+      "zh_ex": "國際貿易協定通常基於相互尊重與嚴格互惠的原則進行談判。"
+    },
+    {
+      "word": "steer",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "guide",
+        "direct"
+      ],
+      "zh": "引導；掌舵",
+      "ipa_uk": "/stɪər/",
+      "ipa_us": "/stɪr/",
+      "en_ex": "Political leaders must work constructively to steer bilateral relations in a peaceful and productive direction.",
+      "zh_ex": "政治領袖必須積極作為，引導雙邊關係朝和平且富成效的方向發展。"
+    },
+    {
+      "word": "on the sidelines of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "on the margins of",
+        "outside of"
+      ],
+      "zh": "在……的非正式場合；在……邊緣",
+      "ipa_uk": "/ɒn ðə ˈsaɪd.laɪnz əv/",
+      "ipa_us": "/ɑːn ðə ˈsaɪd.laɪnz əv/",
+      "en_ex": "The two heads of state held brief bilateral talks on the sidelines of the international summit.",
+      "zh_ex": "兩國元首在該國際峰會的場邊舉行了簡短的雙邊會談。"
+    },
+    {
+      "word": "leap forward",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "major breakthrough",
+        "quantum leap"
+      ],
+      "zh": "重大飛躍；跨越式發展",
+      "ipa_uk": "/liːp ˈfɔː.wəd/",
+      "ipa_us": "/liːp ˈfɔːr.wɚd/",
+      "en_ex": "Bilateral diplomatic ties achieved a significant leap forward through increased commercial and cultural exchanges.",
+      "zh_ex": "透過更頻繁的商業與文化交流，雙邊外交關係實現了顯著的重大飛躍。"
+    },
+    {
+      "word": "provisional",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "tentative",
+        "interim"
+      ],
+      "zh": "臨時的；暫定的",
+      "ipa_uk": "/prəˈvɪʒ.ən.əl/",
+      "ipa_us": "/prəˈvɪʒ.ən.əl/",
+      "en_ex": "The transport authority signed a provisional agreement with the contractor pending final financial approval.",
+      "zh_ex": "交通管理局在最終財務審批通過前，與承包商簽署了臨時協議。"
+    },
+    {
+      "word": "edge out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "narrowly beat",
+        "outperform"
+      ],
+      "zh": "以微弱優勢險勝；擠掉",
+      "ipa_uk": "/edʒ aʊt/",
+      "ipa_us": "/edʒ aʊt/",
+      "en_ex": "The private consortium managed to edge out its rival by submitting a superior technical tender.",
+      "zh_ex": "該私營財團憑藉更優越的技術投標方案，成功以微弱優勢擊敗競爭對手。"
+    },
+    {
+      "word": "pedestrian",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "foot-traffic",
+        "walking"
+      ],
+      "zh": "行人的；步行的",
+      "ipa_uk": "/pəˈdes.tri.ən/",
+      "ipa_us": "/pəˈdes.tri.ən/",
+      "en_ex": "Urban planners prioritized seamless pedestrian connectivity between the new transit station and neighboring hospitals.",
+      "zh_ex": "城市規劃者優先考慮了新交通站點與相鄰醫院之間無縫的行人接駁。"
+    },
+    {
+      "word": "seamless",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "smooth",
+        "flawless"
+      ],
+      "zh": "無縫銜接的；流暢順利的",
+      "ipa_uk": "/ˈsiːm.ləs/",
+      "ipa_us": "/ˈsiːm.ləs/",
+      "en_ex": "The new elevated walkway provides a seamless connection between the shopping mall and the railway station.",
+      "zh_ex": "新建的高架行人天橋為商場和火車站之間提供了無縫銜接。"
+    },
+    {
+      "word": "breach",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "infringement",
+        "violation"
+      ],
+      "zh": "洩漏；破壞；違犯",
+      "ipa_uk": "/briːtʃ/",
+      "ipa_us": "/briːtʃ/",
+      "en_ex": "The financial firm suffered a massive data breach that exposed sensitive records of thousands of clients.",
+      "zh_ex": "該金融機構遭遇嚴重的數據洩漏，導致數千名客戶的敏感記錄外洩。"
+    },
+    {
+      "word": "reputational",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "prestige-related",
+        "status-related"
+      ],
+      "zh": "聲譽上的；信譽方面的",
+      "ipa_uk": "/ˌrep.jəˈteɪ.ʃən.əl/",
+      "ipa_us": "/ˌrep.jəˈteɪ.ʃən.əl/",
+      "en_ex": "Firms often conceal corporate scandals because they fear severe reputational damage and market backlash.",
+      "zh_ex": "企業往往隱瞞內部醜聞，因為擔心遭受嚴重的聲譽損害與市場強烈反彈。"
+    },
+    {
+      "word": "notify",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "inform",
+        "alert"
+      ],
+      "zh": "通報；正式通知",
+      "ipa_uk": "/ˈnəʊ.tɪ.faɪ/",
+      "ipa_us": "/ˈnoʊ.t̬ə.faɪ/",
+      "en_ex": "The proposed regulations compel corporations to notify law enforcement immediately after discovering cyberattacks.",
+      "zh_ex": "擬議的法規強制企業在發現網絡攻擊後立即通報執法部門。"
+    },
+    {
+      "word": "scam",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "fraud",
+        "deception"
+      ],
+      "zh": "騙局；詐騙手段",
+      "ipa_uk": "/skæm/",
+      "ipa_us": "/skæm/",
+      "en_ex": "Delaying data leakage announcements increases the chance of unsuspecting citizens falling victim to financial scams.",
+      "zh_ex": "延遲通報數據外洩，會增加不知情市民淪為金融騙局受害者的風險。"
+    },
+    {
+      "word": "promptly",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "swiftly",
+        "without delay"
+      ],
+      "zh": "及時地；迅速地",
+      "ipa_uk": "/ˈprɒmpt.li/",
+      "ipa_us": "/ˈprɑːmpt.li/",
+      "en_ex": "Authorities must be notified promptly when personal information is leaked to minimize potential fraudulent activities.",
+      "zh_ex": "個人資料外洩時必須及時通報當局，以盡量減少潛在的詐騙活動。"
+    },
+    {
+      "word": "turnover",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "revenue",
+        "gross receipts"
+      ],
+      "zh": "營業額；總銷售額",
+      "ipa_uk": "/ˈtɜːnˌəʊ.vər/",
+      "ipa_us": "/ˈtɝːnˌoʊ.vɚ/",
+      "en_ex": "The regulatory watchdog threatened to impose penalties totaling ten percent of the company's annual turnover.",
+      "zh_ex": "該監管機構威脅將處以相當於該公司年度營業額百分之十的罰款。"
+    },
+    {
+      "word": "vibrate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "6.5",
+      "synonyms": [
+        "oscillate",
+        "quiver"
+      ],
+      "zh": "震動；顫動",
+      "ipa_uk": "/vaɪˈbreɪt/",
+      "ipa_us": "/ˈvaɪ.breɪt/",
+      "en_ex": "During the drill, mobile phones within the designated zone will emit an audible alarm and vibrate.",
+      "zh_ex": "演練期間，指定區域內的手機將發出警報聲並震動。"
+    },
+    {
+      "word": "pop-up",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 3,
+      "band": "6.5",
+      "synonyms": [
+        "promotional",
+        "floating"
+      ],
+      "zh": "彈出式的",
+      "ipa_uk": "/ˈpɒp.ʌp/",
+      "ipa_us": "/ˈpɑːp.ʌp/",
+      "en_ex": "A pop-up notification appeared on the screen to remind users that the emergency broadcast was just a test.",
+      "zh_ex": "屏幕上彈出了一則提示通知，提醒用戶該緊急廣播僅為一項測試。"
+    },
+    {
+      "word": "job hopping",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "frequent career changing",
+        "workplace turnover"
+      ],
+      "zh": "頻繁跳槽；頻換工作",
+      "ipa_uk": "/ˈdʒɒb ˌhɒp.ɪŋ/",
+      "ipa_us": "/ˈdʒɑːb ˌhɑː.pɪŋ/",
+      "en_ex": "Employers expressed concern regarding widespread job hopping and urged placement agencies to maintain stricter standards.",
+      "zh_ex": "僱主對普遍的跳槽現象表示擔憂，並敦促職業介紹所維持更嚴格的標準。"
+    },
+    {
+      "word": "resign",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "step down",
+        "quit"
+      ],
+      "zh": "辭職；放棄職務",
+      "ipa_uk": "/rɪˈzaɪn/",
+      "ipa_us": "/rɪˈzaɪn/",
+      "en_ex": "The union suggested compensating families if a contracted worker decides to resign without justifiable causes.",
+      "zh_ex": "工會建議，若合約僱工無正當理由決定辭職，應向受影響家庭提供補償。"
+    },
+    {
+      "word": "berth",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "mooring",
+        "anchorage"
+      ],
+      "zh": "泊位；停泊處",
+      "ipa_uk": "/bɜːθ/",
+      "ipa_us": "/bɝːθ/",
+      "en_ex": "The coastal development project aims to provide dedicated berths for high-value maritime vessels and yachts.",
+      "zh_ex": "該海濱開發項目旨在為高價值船舶及遊艇提供專用泊位。"
+    },
+    {
+      "word": "shortfall",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "deficit",
+        "deficiency"
+      ],
+      "zh": "短缺；不足量",
+      "ipa_uk": "/ˈʃɔːt.fɔːl/",
+      "ipa_us": "/ˈʃɔːrt.fɑːl/",
+      "en_ex": "The local marine industry is currently facing a massive shortfall of mooring spaces for recreational yachts.",
+      "zh_ex": "本地海洋產業目前面臨休閒遊艇停泊位的嚴重短缺。"
+    },
+    {
+      "word": "bottleneck",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "impasse",
+        "obstruction"
+      ],
+      "zh": "瓶頸；阻礙進展之處",
+      "ipa_uk": "/ˈbɒt.əl.nek/",
+      "ipa_us": "/ˈbɑː.t̬əl.nek/",
+      "en_ex": "Upgrading harbor facilities will effectively relieve the persistent bottleneck in processing luxury marine vessels.",
+      "zh_ex": "提升海港設施將有效紓緩處理豪華船舶時持續出現的瓶頸。"
+    },
+    {
+      "word": "waterway",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "channel",
+        "canal"
+      ],
+      "zh": "水路；航道",
+      "ipa_uk": "/ˈwɔː.tə.weɪ/",
+      "ipa_us": "/ˈwɑː.t̬ɚ.weɪ/",
+      "en_ex": "The deep natural waterway provides an ideal sheltered basin for accommodating large recreational passenger vessels.",
+      "zh_ex": "這條天然深水航道為停泊大型休閒客船提供了一個理想的避風港灣。"
+    },
+    {
+      "word": "accommodate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "house",
+        "contain"
+      ],
+      "zh": "容納；為……提供空間",
+      "ipa_uk": "/əˈkɒm.ə.deɪt/",
+      "ipa_us": "/əˈkɑː.mə.deɪt/",
+      "en_ex": "The newly proposed marina is spacious enough to accommodate over two hundred luxury vessels comfortably.",
+      "zh_ex": "新提議興建的遊艇碼頭足夠寬敞，可輕鬆容納兩百多艘豪華遊艇。"
+    },
+    {
+      "word": "breakwater",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "8.0",
+      "synonyms": [
+        "seawall",
+        "mole"
+      ],
+      "zh": "防波堤",
+      "ipa_uk": "/ˈbreɪkˌwɔː.tər/",
+      "ipa_us": "/ˈbreɪkˌwɑː.t̬ɚ/",
+      "en_ex": "Because the basin is already sheltered by land, constructing an expensive stone breakwater will not be required.",
+      "zh_ex": "由於該水域已有陸地屏障，因此無需建造昂貴的石質防波堤。"
+    },
+    {
+      "word": "promenade",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "esplanade",
+        "waterfront walkway"
+      ],
+      "zh": "濱海步行道；散步長廊",
+      "ipa_uk": "/ˌprɒm.əˈnɑːd/",
+      "ipa_us": "/ˌprɑː.məˈneɪd/",
+      "en_ex": "Tourists enjoy strolling along the waterfront promenade while viewing the spectacular illuminated city skyline.",
+      "zh_ex": "遊客喜歡在海濱步行道上漫步，欣賞璀璨迷人的城市天際線。"
+    },
+    {
+      "word": "disqualify",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "declare ineligible",
+        "debar"
+      ],
+      "zh": "取消資格",
+      "ipa_uk": "/dɪˈskwɒl.ɪ.faɪ/",
+      "ipa_us": "/dɪˈskwɑː.lə.faɪ/",
+      "en_ex": "Exam supervisors decided to disqualify dozens of candidates caught possessing concealed electronic devices.",
+      "zh_ex": "考場監考人員決定取消數十名被發現藏有隱蔽電子設備的考生的考試資格。"
+    },
+    {
+      "word": "earpiece",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "earphone",
+        "audio receiver"
+      ],
+      "zh": "耳機；耳塞接收器",
+      "ipa_uk": "/ˈɪə.piːs/",
+      "ipa_us": "/ˈɪr.piːs/",
+      "en_ex": "Invigilators inspected the students closely after discovering a micro earpiece used for receiving unauthorized answers.",
+      "zh_ex": "監考員在發現一個用於接收未授權答案的微型耳機後，對學生進行了嚴密檢查。"
+    },
+    {
+      "word": "invigilator",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "8.0",
+      "synonyms": [
+        "proctor",
+        "exam supervisor"
+      ],
+      "zh": "監考人員",
+      "ipa_uk": "/ɪnˈvɪdʒ.ɪ.leɪ.tər/",
+      "ipa_us": "/ɪnˈvɪdʒ.ə.leɪ.t̬ɚ/",
+      "en_ex": "The chief invigilator paused the standardized examination when irregular wireless signals were detected inside the hall.",
+      "zh_ex": "當試場內探測到異常無線電信號時，總監考員暫停了該項標準化考試。"
+    },
+    {
+      "word": "halt",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "suspend",
+        "arrest"
+      ],
+      "zh": "中止；暫停",
+      "ipa_uk": "/hɒlt/",
+      "ipa_us": "/hɑːlt/",
+      "en_ex": "The listening test was halted abruptly to allow security officers to conduct a thorough physical search.",
+      "zh_ex": "聽力測驗被突然暫停，以便保安人員進行徹底的搜身檢查。"
+    },
+    {
+      "word": "peddle",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "hawk",
+        "traffic"
+      ],
+      "zh": "販賣；兜售（非法或不良物品）",
+      "ipa_uk": "/ˈped.əl/",
+      "ipa_us": "/ˈped.əl/",
+      "en_ex": "Criminal syndicates used anonymous accounts on social media platforms to peddle sophisticated cheating gadgets.",
+      "zh_ex": "犯罪集團利用社交媒體平台上的匿名帳號兜售精密的作弊器具。"
+    },
+    {
+      "word": "impartiality",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "neutrality",
+        "fair-mindedness"
+      ],
+      "zh": "公正；不偏不倚",
+      "ipa_uk": "/ˌɪm.pɑː.ʃiˈæl.ə.ti/",
+      "ipa_us": "/ˌɪm.pɑːr.ʃiˈæl.ə.t̬i/",
+      "en_ex": "Strict supervision is maintained throughout public examinations to safeguard their institutional fairness and impartiality.",
+      "zh_ex": "公開考試全程實施嚴格監督，以維護其制度上的公平與公正。"
+    },
+    {
+      "word": "join forces with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "collaborate with",
+        "team up with"
+      ],
+      "zh": "與……聯合；同……攜手",
+      "ipa_uk": "/dʒɔɪn ˈfɔː.sɪz wɪð/",
+      "ipa_us": "/dʒɔɪn ˈfɔːr.sɪz wɪð/",
+      "en_ex": "Local customs officers joined forces with foreign authorities to dismantle an international cross-border smuggling ring.",
+      "zh_ex": "本地海關人員與外國執法機構攜手合作，瓦解了一個跨國走私集團。"
+    },
+    {
+      "word": "bust",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "raid",
+        "uncover"
+      ],
+      "zh": "破獲；搜捕",
+      "ipa_uk": "/bʌst/",
+      "ipa_us": "/bʌst/",
+      "en_ex": "Law enforcement agents successfully busted an underground warehouse storing millions of duty-unpaid goods.",
+      "zh_ex": "執法探員成功破獲了一處存放數以百萬計應課稅未完稅貨品的地下倉庫。"
+    },
+    {
+      "word": "layer up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "bundle up",
+        "wear extra clothing"
+      ],
+      "zh": "多穿幾件衣服；添衣禦寒",
+      "ipa_uk": "/ˈleɪ.ər ʌp/",
+      "ipa_us": "/ˈleɪ.ɚ ʌp/",
+      "en_ex": "Morning commuters were advised to layer up as the northern monsoon brought an unexpected drop in temperature.",
+      "zh_ex": "由於東北季候風帶來意料之外的降溫，早出通勤者被建議多穿幾件衣服禦寒。"
+    },
+    {
+      "word": "replenishment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "supplement",
+        "restock"
+      ],
+      "zh": "補充；補充南下的氣流",
+      "ipa_uk": "/rɪˈplen.ɪʃ.mənt/",
+      "ipa_us": "/rɪˈplen.ɪʃ.mənt/",
+      "en_ex": "A seasonal replenishment of cold polar air is predicted to reach the southern coastline by evening.",
+      "zh_ex": "預計補充南下的極地冷空氣將於傍晚時分抵達南部沿岸。"
+    },
+    {
+      "word": "mercury",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "temperature reading",
+        "thermometer reading"
+      ],
+      "zh": "氣溫；溫度計水銀柱",
+      "ipa_uk": "/ˈmɜː.kjə.ri/",
+      "ipa_us": "/ˈmɝː.kjə.ri/",
+      "en_ex": "The weather forecast warned that the mercury could plummet to near-freezing levels during the weekend cold spell.",
+      "zh_ex": "天氣預報警告稱，在週末寒流期間，氣溫可能會驟降至接近冰點的水準。"
+    },
+    {
+      "word": "dodger",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "evader",
+        "defaulter"
+      ],
+      "zh": "逃避者（如逃票者、逃稅者）",
+      "ipa_uk": "/ˈdɒdʒ.ər/",
+      "ipa_us": "/ˈdɑː.dʒɚ/",
+      "en_ex": "Transit police installed electronic barriers to apprehend persistent fare dodgers sneaking into underground trains.",
+      "zh_ex": "公共交通警察安裝了電子閘門，以拘捕潛入地鐵的屢犯逃票者。"
+    },
+    {
+      "word": "laser-focused",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "hyper-focused",
+        "single-minded"
+      ],
+      "zh": "高度聚焦的；全神貫注的",
+      "ipa_uk": "/ˈleɪ.zəˌfəʊ.kəst/",
+      "ipa_us": "/ˈleɪ.zɚˌfoʊ.kəst/",
+      "en_ex": "The transport commissioner remained laser-focused on implementing modernized surveillance systems across all major hubs.",
+      "zh_ex": "交通專員全神貫注於在各大交通樞紐落實現代化監控系統。"
+    }
+  ]
+}
