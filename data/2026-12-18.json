@@ -1,0 +1,881 @@
+{
+  "date": "2026-12-18",
+  "video_id": "UQZON4Zyn0o",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "洪水橋綠色運輸系統招標，議員質疑政府承擔基建開支 (Open tender invited for Hung Shui Kiu green transit system as lawmakers question funding)",
+    "屯馬綫洪水橋站地基竣工，首創橫向推移技術興建月台 (MTR completes foundation works for Hung Shui Kiu Station using horizontal sliding method)",
+    "港深創科園試行跨境數據流動，首批大樓出租率近全滿 (San Tin I&T Park tests cross-boundary data flow as tenant occupancy nears full capacity)",
+    "菲律賓前副總統莎拉接受彈劾判決，被終生禁止擔任公職 (Former Philippine VP Sara Duterte accepts impeachment ruling crushing 2028 presidential bid)",
+    "美國商務部長盧特尼克赴參院作證，預告輝達晶片案華商將遭起訴 (US Commerce Secretary Lutnick testifies before Senate, predicting indictments in Nvidia probe)",
+    "美國國會大比數推翻總統否決，強制公開愛潑斯坦案更多檔案 (US Congress overwhelmingly overrides Trump's veto to force release of Epstein records)",
+    "英國首相白安瀚倡廢除上議院改設民選參院，白金漢宮罕見介入 (Buckingham Palace intervenes after UK PM Burnham unveils plan to abolish House of Lords)",
+    "海南自貿港全島封關一周年外貿倍增，擴大免簽至81國 (Hainan Free Trade Port marks customs overhaul anniversary with surging trade and expanded visa-free policy)"
+  ],
+  "items": [
+    {
+      "word": "open tender",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "public bidding",
+        "competitive tender"
+      ],
+      "zh": "公開招標",
+      "ipa_uk": "/ˌəʊ.pən ˈten.dər/",
+      "ipa_us": "/ˌoʊ.pən ˈten.dɚ/",
+      "en_ex": "The transport authority invited an open tender for the operating contract of the new transit line.",
+      "zh_ex": "交通主管部門已就新軌道交通線路的營運合約進行公開招標。"
+    },
+    {
+      "word": "undertake",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "assume",
+        "shoulder"
+      ],
+      "zh": "承擔，著手處理",
+      "ipa_uk": "/ˌʌn.dəˈteɪk/",
+      "ipa_us": "/ˌʌn.dɚˈteɪk/",
+      "en_ex": "The municipal government decided to undertake the road works and major infrastructure projects directly.",
+      "zh_ex": "市政府決定直接承擔道路工程與主要基礎設施項目。"
+    },
+    {
+      "word": "synergy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "collaboration",
+        "cooperation"
+      ],
+      "zh": "協同效應，協同增效",
+      "ipa_uk": "/ˈsɪn.ə.dʒi/",
+      "ipa_us": "/ˈsɪn.ɚ.dʒi/",
+      "en_ex": "Planners aim to achieve economic synergy through an integrated transport-oriented development model.",
+      "zh_ex": "規劃者旨在透過以公共交通導向的綜合發展模式，實現經濟協同效應。"
+    },
+    {
+      "word": "cluster",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "agglomeration",
+        "assemblage"
+      ],
+      "zh": "集群，產業聚落",
+      "ipa_uk": "/ˈklʌs.tər/",
+      "ipa_us": "/ˈklʌs.tɚ/",
+      "en_ex": "The new town plan features a cutting-edge logistics cluster alongside academic and technological campuses.",
+      "zh_ex": "新市鎮規劃以先進的物流產業聚落以及學術和科技園區為特色。"
+    },
+    {
+      "word": "corridor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "passageway",
+        "thoroughfare"
+      ],
+      "zh": "交通走廊，通道",
+      "ipa_uk": "/ˈkɒr.ɪ.dɔːr/",
+      "ipa_us": "/ˈkɔːr.ə.dɚ/",
+      "en_ex": "The proposed railway will form a crucial north-south transport corridor connecting several commercial hubs.",
+      "zh_ex": "擬建的鐵路將形成連接多個商業樞紐的關鍵南北交通走廊。"
+    },
+    {
+      "word": "viaduct",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "elevated bridge",
+        "overpass"
+      ],
+      "zh": "高架橋",
+      "ipa_uk": "/ˈvaɪə.dʌkt/",
+      "ipa_us": "/ˈvaɪə.dʌkt/",
+      "en_ex": "Engineers are building the new railway platform directly above an operating concrete viaduct.",
+      "zh_ex": "工程師正在營運中的混凝土高架橋正上方興建全新鐵路月台。"
+    },
+    {
+      "word": "horizontal",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 19,
+      "band": "6.5",
+      "synonyms": [
+        "parallel",
+        "level"
+      ],
+      "zh": "水平的，橫向的",
+      "ipa_uk": "/ˌhɒr.ɪˈzɒn.təl/",
+      "ipa_us": "/ˌhɔːr.əˈzɑːn.t̬əl/",
+      "en_ex": "The construction team utilized an innovative horizontal sliding method to position the heavy prefabricated structure.",
+      "zh_ex": "工程團隊採用創新的橫向推移技術，將沉重的預製結構精確就位。"
+    },
+    {
+      "word": "hydraulic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "fluid-driven",
+        "pneumatic"
+      ],
+      "zh": "液壓的，水壓的",
+      "ipa_uk": "/haɪˈdrɒl.ɪk/",
+      "ipa_us": "/haɪˈdrɑː.lɪk/",
+      "en_ex": "Workers operated a sophisticated hydraulic system to push the massive steel platform into place.",
+      "zh_ex": "工人們操作一套精密的液壓系統，將巨大的鋼結構月台推移就位。"
+    },
+    {
+      "word": "upfront",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "in advance",
+        "beforehand"
+      ],
+      "zh": "預先，在前期",
+      "ipa_uk": "/ʌpˈfrʌnt/",
+      "ipa_us": "/ʌpˈfrʌnt/",
+      "en_ex": "Detailed digital planning was conducted upfront to avoid costly delays during railway construction.",
+      "zh_ex": "前期已完成詳盡的數位規劃，以避免鐵路施工期間產生高昂的延誤成本。"
+    },
+    {
+      "word": "traceability",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "trackability",
+        "accountability"
+      ],
+      "zh": "可追溯性",
+      "ipa_uk": "/ˌtreɪ.səˈbɪl.ə.ti/",
+      "ipa_us": "/ˌtreɪ.səˈbɪl.ə.t̬i/",
+      "en_ex": "Embedded microchips provide full traceability for every prefabricated component used in the project.",
+      "zh_ex": "內置微晶片為工程中使用的每個預製組件提供了完整的可追溯性。"
+    },
+    {
+      "word": "cross-boundary",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "cross-border",
+        "transnational"
+      ],
+      "zh": "跨境的",
+      "ipa_uk": "/ˌkrɒsˈbaʊn.dər.i/",
+      "ipa_us": "/ˌkrɑːsˈbaʊn.dɚ.i/",
+      "en_ex": "The pilot program facilitates regulated cross-boundary data flow for clinical trials and medical research.",
+      "zh_ex": "該試點計劃有助於規範臨床試驗與醫學研究的跨境數據流動。"
+    },
+    {
+      "word": "academy",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "6.5",
+      "synonyms": [
+        "institute",
+        "institution"
+      ],
+      "zh": "研究院，學院",
+      "ipa_uk": "/əˈkæd.ə.mi/",
+      "ipa_us": "/əˈkæd.ə.mi/",
+      "en_ex": "Several international tech firms have recently set up research laboratories inside the new innovation academy.",
+      "zh_ex": "數家國際科技公司最近在嶄新的創科園區研究院內設立了研發實驗室。"
+    },
+    {
+      "word": "headquarters",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "base",
+        "head office"
+      ],
+      "zh": "總部，總辦事處",
+      "ipa_uk": "/ˌhedˈkwɔː.təz/",
+      "ipa_us": "/ˈhedˌkwɔːr.t̬ɚz/",
+      "en_ex": "The top floor of the building serves as the regional headquarters for the high-tech corporation.",
+      "zh_ex": "該建築頂樓被用作這家高科技企業的區域總部。"
+    },
+    {
+      "word": "fitting out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "refurbishing",
+        "furnishing"
+      ],
+      "zh": "內部裝修，裝配工程",
+      "ipa_uk": "/ˈfɪt.ɪŋ aʊt/",
+      "ipa_us": "/ˈfɪt̬.ɪŋ aʊt/",
+      "en_ex": "Most commercial tenants are undergoing fitting out works before officially opening their branches next month.",
+      "zh_ex": "大多數商業租戶正在進行內部裝修工程，以便下個月正式營業。"
+    },
+    {
+      "word": "comply with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "abide by",
+        "conform to"
+      ],
+      "zh": "服從，遵守",
+      "ipa_uk": "/kəmˈplaɪ wɪð/",
+      "ipa_us": "/kəmˈplaɪ wɪð/",
+      "en_ex": "The ousted official promised to comply with the judicial ruling despite widespread political controversy.",
+      "zh_ex": "儘管引發廣泛的政治爭議，這名被罷黜的官員仍承諾服從司法判決。"
+    },
+    {
+      "word": "stage protest",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "mount demonstration",
+        "hold rally"
+      ],
+      "zh": "發起抗議，舉行示威",
+      "ipa_uk": "/steɪdʒ ˈprəʊ.test/",
+      "ipa_us": "/steɪdʒ ˈproʊ.test/",
+      "en_ex": "Civic leaders urged passionate supporters not to stage protests that might trigger civil unrest.",
+      "zh_ex": "公民領袖敦促激動的支持者不要發起可能引發社會動盪的示威遊行。"
+    },
+    {
+      "word": "verdict",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "adjudication",
+        "judgment"
+      ],
+      "zh": "判決，裁定",
+      "ipa_uk": "/ˈvɜː.dɪkt/",
+      "ipa_us": "/ˈvɝː.dɪkt/",
+      "en_ex": "The supreme court reached a definitive verdict after reviewing extensive evidence regarding financial irregularities.",
+      "zh_ex": "最高法院在審查了關於財務違規的大量證據後，作出了最終裁決。"
+    },
+    {
+      "word": "crush",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "extinguish",
+        "quash"
+      ],
+      "zh": "徹底粉碎，壓制",
+      "ipa_uk": "/krʌʃ/",
+      "ipa_us": "/krʌʃ/",
+      "en_ex": "The guilty judgment effectively crushed her future chances of running for national political office.",
+      "zh_ex": "有罪判決徹底粉碎了她將來角逐國家政治職位的機會。"
+    },
+    {
+      "word": "insist",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "maintain",
+        "contend"
+      ],
+      "zh": "堅稱，執意主張",
+      "ipa_uk": "/ɪnˈsɪst/",
+      "ipa_us": "/ɪnˈsɪst/",
+      "en_ex": "The trade official insisted that regulatory agencies followed existing international protocols rigorously.",
+      "zh_ex": "貿易官員堅稱，監管機構嚴格遵循了現行的國際協議規範。"
+    },
+    {
+      "word": "fiery",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "impassioned",
+        "vehement"
+      ],
+      "zh": "激烈的，憤慨的",
+      "ipa_uk": "/ˈfaɪə.ri/",
+      "ipa_us": "/ˈfaɪr.i/",
+      "en_ex": "Lawmakers engaged in a fiery exchange during the congressional committee hearing on national security.",
+      "zh_ex": "國會議員在有關國家安全的委員會聽證會上展開了激烈的唇槍舌劍。"
+    },
+    {
+      "word": "prosecutorial",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "judicial",
+        "charging"
+      ],
+      "zh": "檢察的，起訴的",
+      "ipa_uk": "/ˌprɒs.ɪ.kjuːˈtɔː.ri.əl/",
+      "ipa_us": "/ˌprɑː.sə.kjuːˈtɔːr.i.əl/",
+      "en_ex": "The legal department mobilized extensive prosecutorial resources to address illicit semiconductor trafficking.",
+      "zh_ex": "律政部門調動了廣泛的檢察資源，以應對半導體的非法走私行為。"
+    },
+    {
+      "word": "dereliction of duty",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "negligence of duty",
+        "breach of duty"
+      ],
+      "zh": "玩忽職守，失職",
+      "ipa_uk": "/ˌder.əˈlɪk.ʃən əv ˈdjuː.ti/",
+      "ipa_us": "/ˌder.əˈlɪk.ʃən əv ˈduː.t̬i/",
+      "en_ex": "Senators accused the cabinet minister of gross dereliction of duty for failing to enforce export rules.",
+      "zh_ex": "參議員指責內閣部長未能切實執行出口管制規定，屬於嚴重的玩忽職守。"
+    },
+    {
+      "word": "enforce",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "implement",
+        "execute"
+      ],
+      "zh": "執行，強制實施",
+      "ipa_uk": "/ɪnˈfɔːs/",
+      "ipa_us": "/ɪnˈfɔːrs/",
+      "en_ex": "Authorities promised to strictly enforce export controls on cutting-edge technological equipment.",
+      "zh_ex": "當局承諾對尖端科技設備嚴格執行出口管制措施。"
+    },
+    {
+      "word": "suspicion",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "mistrust",
+        "skepticism"
+      ],
+      "zh": "懷疑，嫌疑",
+      "ipa_uk": "/səˈspɪʃ.ən/",
+      "ipa_us": "/səˈspɪʃ.ən/",
+      "en_ex": "Any enterprise that arouses reasonable suspicion of illicit trade will face thorough scrutiny.",
+      "zh_ex": "任何引起非法貿易合理懷疑的企業都將面臨全面徹底的審查。"
+    },
+    {
+      "word": "in on it",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "complicit",
+        "involved"
+      ],
+      "zh": "參與其事，知情合謀",
+      "ipa_uk": "/ɪn ɒn ɪt/",
+      "ipa_us": "/ɪn ɑːn ɪt/",
+      "en_ex": "Investigators questioned whether company executives were personally in on the fraudulent sales scheme.",
+      "zh_ex": "調查人員質疑公司高層是否親自參與並知情這項詐騙銷售計劃。"
+    },
+    {
+      "word": "sharp rebuke",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "stern reprimand",
+        "harsh admonition"
+      ],
+      "zh": "嚴厲指責，嚴正斥責",
+      "ipa_uk": "/ʃɑːp rɪˈbjuːk/",
+      "ipa_us": "/ʃɑːrp rɪˈbjuːk/",
+      "en_ex": "The decisive legislative vote served as a sharp rebuke of the president's contentious foreign policy.",
+      "zh_ex": "決定性的立法表決對總統備受爭議的外交政策構成了嚴厲的斥責。"
+    },
+    {
+      "word": "financier",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "capitalist",
+        "investor"
+      ],
+      "zh": "金融家，出資人",
+      "ipa_uk": "/fɪˈnæn.si.ər/",
+      "ipa_us": "/ˌfɪn.ənˈsɪr/",
+      "en_ex": "Lawmakers demanded transparency regarding confidential files involving the deceased disgraced financier.",
+      "zh_ex": "議員們要求對涉及這名已故身敗名裂金融家的機密檔案保持透明公開。"
+    },
+    {
+      "word": "admission of guilt",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "confession of guilt",
+        "acknowledgment of wrongdoing"
+      ],
+      "zh": "認罪，承認罪責",
+      "ipa_uk": "/ədˈmɪʃ.ən əv ɡɪlt/",
+      "ipa_us": "/ədˈmɪʃ.ən əv ɡɪlt/",
+      "en_ex": "Critics argued that refusing to disclose classified records was virtually an admission of guilt.",
+      "zh_ex": "批評人士認為，拒絕公開機密記錄實際上等同於間接承認罪責。"
+    },
+    {
+      "word": "go to great lengths",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "spare no effort",
+        "take great pains"
+      ],
+      "zh": "竭盡全力，不惜代價",
+      "ipa_uk": "/ɡəʊ tə ɡreɪt leŋθs/",
+      "ipa_us": "/ɡoʊ tə ɡreɪt leŋθs/",
+      "en_ex": "Opposition politicians wondered why authorities would go to great lengths to withhold unredacted investigation files.",
+      "zh_ex": "反對派政界人士納悶，為何當局會不惜一切代價隱瞞未經刪節的調查文件。"
+    },
+    {
+      "word": "withhold",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "retain",
+        "conceal"
+      ],
+      "zh": "扣留，隱瞞",
+      "ipa_uk": "/wɪðˈhəʊld/",
+      "ipa_us": "/wɪðˈhoʊld/",
+      "en_ex": "Government departments cannot indefinitely withhold public information of significant legal concern.",
+      "zh_ex": "政府部門不得無限期隱瞞涉及重大法律利益的公共資訊。"
+    },
+    {
+      "word": "patriotic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "nationalistic",
+        "loyal"
+      ],
+      "zh": "愛國的",
+      "ipa_uk": "/ˌpæt.riˈɒt.ɪk/",
+      "ipa_us": "/ˌpeɪ.triˈɑː.t̬ɪk/",
+      "en_ex": "The party leader praised the whistleblowers as courageous and patriotic citizens seeking justice.",
+      "zh_ex": "政黨領袖讚揚吹哨者是尋求正義、勇敢且愛國的公民。"
+    },
+    {
+      "word": "accountability",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "responsibility",
+        "answerability"
+      ],
+      "zh": "問責性，責任承擔",
+      "ipa_uk": "/əˌkaʊn.təˈbɪl.ə.ti/",
+      "ipa_us": "/əˌkaʊn.t̬əˈbɪl.ə.t̬i/",
+      "en_ex": "New legislative measures were passed to promote administrative transparency and institutional accountability.",
+      "zh_ex": "議會通過了各項新的立法措施，以促進行政透明度與體制問責性。"
+    },
+    {
+      "word": "rewire",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "restructure",
+        "reorganize"
+      ],
+      "zh": "重構，重塑架構",
+      "ipa_uk": "/ˌriːˈwaɪər/",
+      "ipa_us": "/ˌriːˈwaɪr/",
+      "en_ex": "The prime minister promised fundamental reforms intended to rewire national governance and decentralize authority.",
+      "zh_ex": "首相承諾進行根本性的改革，旨在重塑國家治理架構並下放權力。"
+    },
+    {
+      "word": "intervention",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "involvement",
+        "mediation"
+      ],
+      "zh": "介入，干預",
+      "ipa_uk": "/ˌɪn.təˈven.ʃən/",
+      "ipa_us": "/ˌɪn.t̬ɚˈven.ʃən/",
+      "en_ex": "The royal palace made a rare intervention in government policy regarding major parliamentary changes.",
+      "zh_ex": "王室就重大議會體制變革罕見地對政府政策進行了介入。"
+    },
+    {
+      "word": "unelected",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "appointed",
+        "non-elected"
+      ],
+      "zh": "非民選的，未經選舉產生的",
+      "ipa_uk": "/ˌʌn.ɪˈlek.tɪd/",
+      "ipa_us": "/ˌʌn.əˈlek.tɪd/",
+      "en_ex": "Critics argued that an unelected chamber should no longer hold veto power over democratically chosen leaders.",
+      "zh_ex": "批評人士認為，非民選的議院不應再對民主選出的領袖握有否決權。"
+    },
+    {
+      "word": "abolish",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "eliminate",
+        "repeal"
+      ],
+      "zh": "廢除，廢止",
+      "ipa_uk": "/əˈbɒl.ɪʃ/",
+      "ipa_us": "/əˈbɑː.lɪʃ/",
+      "en_ex": "Progressive lawmakers intend to abolish the hereditary legislature and replace it with an elected assembly.",
+      "zh_ex": "進步派議員意圖廢除世襲立法機構，並以民選議會取而代之。"
+    },
+    {
+      "word": "constitutional",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "statutory",
+        "legal"
+      ],
+      "zh": "憲法的，憲政的",
+      "ipa_uk": "/ˌkɒn.stɪˈtʃuː.ʃən.əl/",
+      "ipa_us": "/ˌkɑːn.stəˈtuː.ʃən.əl/",
+      "en_ex": "The prime minister pledged to implement the most comprehensive constitutional shake-up in modern history.",
+      "zh_ex": "首相誓言將實施近代歷史上最全面的憲政結構重組。"
+    },
+    {
+      "word": "shake-up",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "reorganization",
+        "overhaul"
+      ],
+      "zh": "大改組，體制重組",
+      "ipa_uk": "/ˈʃeɪk.ʌp/",
+      "ipa_us": "/ˈʃeɪk.ʌp/",
+      "en_ex": "The administrative shake-up aims to distribute regional power more evenly among local municipalities.",
+      "zh_ex": "這項行政體制大改組旨在將區域權力更平均地分配給各地市政部門。"
+    },
+    {
+      "word": "evacuee",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "displaced person",
+        "refugee"
+      ],
+      "zh": "疏散者，撤離人員",
+      "ipa_uk": "/ɪˌvæk.juˈiː/",
+      "ipa_us": "/ɪˌvæk.juˈiː/",
+      "en_ex": "International delegates met with wounded evacuees housed in temporary emergency shelters.",
+      "zh_ex": "國際代表與安置在臨時緊急避難所中的受傷撤離人員進行了會面。"
+    },
+    {
+      "word": "facility",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "establishment",
+        "complex"
+      ],
+      "zh": "場所，設施",
+      "ipa_uk": "/fəˈsɪl.ə.ti/",
+      "ipa_us": "/fəˈsɪl.ə.t̬i/",
+      "en_ex": "Medical personnel established an aid station inside the exhibition facility to treat injured residents.",
+      "zh_ex": "醫護人員在展覽設施內設立了援助站，以救治受傷的居民。"
+    },
+    {
+      "word": "stalemate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "deadlock",
+        "impasse"
+      ],
+      "zh": "僵局，僵持狀態",
+      "ipa_uk": "/ˈsteɪl.meɪt/",
+      "ipa_us": "/ˈsteɪl.meɪt/",
+      "en_ex": "Military analysts described the frozen conflict along the frontlines as a prolonged virtual stalemate.",
+      "zh_ex": "軍事分析家將前線陷入停滯的衝突描述為長期的實質僵局。"
+    },
+    {
+      "word": "fortress",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "stronghold",
+        "citadel"
+      ],
+      "zh": "要塞，堡壘",
+      "ipa_uk": "/ˈfɔː.trəs/",
+      "ipa_us": "/ˈfɔːr.trəs/",
+      "en_ex": "Heavy artillery and drone attacks bombarded the strategic fortress city throughout the harsh winter months.",
+      "zh_ex": "在寒冬幾個月裡，重型火砲與無人機猛烈轟炸這座具戰略意義的要塞城市。"
+    },
+    {
+      "word": "strategic initiative",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "tactical advantage",
+        "military initiative"
+      ],
+      "zh": "戰略主動權",
+      "ipa_uk": "/strəˈtiː.dʒɪk ɪˈnɪʃ.ə.tɪv/",
+      "ipa_us": "/strəˈtiː.dʒɪk ɪˈnɪʃ.ə.t̬ɪv/",
+      "en_ex": "The commander claimed that armed forces had firmly seized the strategic initiative on the battlefield.",
+      "zh_ex": "指揮官聲稱軍隊已在戰場上牢牢掌握了戰略主動權。"
+    },
+    {
+      "word": "dismiss",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "6.5",
+      "synonyms": [
+        "reject",
+        "repudiate"
+      ],
+      "zh": "駁斥，不予理會",
+      "ipa_uk": "/dɪˈsmɪs/",
+      "ipa_us": "/dɪˈsmɪs/",
+      "en_ex": "The state leader flatly dismissed allegations that his military intended to attack neighboring sovereign states.",
+      "zh_ex": "國家領袖斷然駁斥了他的軍隊意圖攻擊周邊主權國家的指控。"
+    },
+    {
+      "word": "unaccounted for",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "missing",
+        "untraced"
+      ],
+      "zh": "下落不明的，失蹤的",
+      "ipa_uk": "/ˌʌn.əˈkaʊn.tɪd fɔːr/",
+      "ipa_us": "/ˌʌn.əˈkaʊn.t̬ɪd fɔːr/",
+      "en_ex": "Dozens of coal miners remain unaccounted for after a fatal underground gas explosion collapsed the shafts.",
+      "zh_ex": "在致命的地下瓦斯爆炸導致礦井坍塌後，仍有數十名煤礦工人下落不明。"
+    },
+    {
+      "word": "ventilation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 18,
+      "band": "7.0",
+      "synonyms": [
+        "aeration",
+        "air circulation"
+      ],
+      "zh": "通風設備，空氣流通",
+      "ipa_uk": "/ˌven.tɪˈleɪ.ʃən/",
+      "ipa_us": "/ˌven.t̬əlˈeɪ.ʃən/",
+      "en_ex": "Investigators found that faulty mine ventilation significantly contributed to the accumulation of hazardous gas.",
+      "zh_ex": "調查人員發現，礦井通風不良是造成有害氣體聚積的主因之一。"
+    },
+    {
+      "word": "inception",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "commencement",
+        "origin"
+      ],
+      "zh": "開創，肇始",
+      "ipa_uk": "/ɪnˈsep.ʃən/",
+      "ipa_us": "/ɪnˈsep.ʃən/",
+      "en_ex": "Since its inception last year, the free trade port has recorded remarkable commercial momentum and growth.",
+      "zh_ex": "自去年成立開創以來，該自由貿易港錄得顯著的商業動力與增長。"
+    },
+    {
+      "word": "streamline",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "simplify",
+        "optimize"
+      ],
+      "zh": "簡化，精簡",
+      "ipa_uk": "/ˈstriːm.laɪn/",
+      "ipa_us": "/ˈstriːm.laɪn/",
+      "en_ex": "New customs procedures will streamline border clearance for imported commodities and commercial freight.",
+      "zh_ex": "新的海關程序將簡化進口商品和商業貨運的通關手續。"
+    },
+    {
+      "word": "throughput",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "handling volume",
+        "productivity"
+      ],
+      "zh": "吞吐量，處理總量",
+      "ipa_uk": "/ˈθruː.pʊt/",
+      "ipa_us": "/ˈθruː.pʊt/",
+      "en_ex": "The international airport experienced a substantial surge in cargo and mail throughput this past fiscal year.",
+      "zh_ex": "在過去的這個財政年度，該國際機場的貨運與郵件吞吐量實現了大幅激增。"
+    },
+    {
+      "word": "perk",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "privilege",
+        "benefit"
+      ],
+      "zh": "額外優待，津貼特權",
+      "ipa_uk": "/pɜːk/",
+      "ipa_us": "/pɝːk/",
+      "en_ex": "Visa-free entry for up to thirty days is a major travel perk offered to foreign visitors.",
+      "zh_ex": "長達三十天的免簽證入境是向外國旅客提供的一項重大旅行優待。"
+    },
+    {
+      "word": "co-payment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "cost-sharing",
+        "deductible"
+      ],
+      "zh": "共同支付額，共付費用",
+      "ipa_uk": "/ˈkəʊˌpeɪ.mənt/",
+      "ipa_us": "/ˈkoʊˌpeɪ.mənt/",
+      "en_ex": "Patients are required to pay a modest co-payment for specialized mental health screenings and consultations.",
+      "zh_ex": "患者在接受心理健康專項篩檢和診症時，需支付小額的共付費用。"
+    },
+    {
+      "word": "consultation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "appointment",
+        "examination"
+      ],
+      "zh": "診症，諮詢面談",
+      "ipa_uk": "/ˌkɒn.sʌlˈteɪ.ʃən/",
+      "ipa_us": "/ˌkɑːn.səlˈteɪ.ʃən/",
+      "en_ex": "The public health scheme fully subsidizes four to six medical consultations annually for senior citizens.",
+      "zh_ex": "該公共醫療計劃每年全額資助長者進行四至六次醫療診症。"
+    },
+    {
+      "word": "aid and abet",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "assist and encourage",
+        "conspire with"
+      ],
+      "zh": "協助及教唆（犯罪）",
+      "ipa_uk": "/eɪd ænd əˈbet/",
+      "ipa_us": "/eɪd ænd əˈbet/",
+      "en_ex": "Police arrested several individuals suspected of aiding and abetting the unlawful employment of undocumented workers.",
+      "zh_ex": "警方拘捕了數名涉嫌協助及教唆非法僱用無證勞工的人士。"
+    },
+    {
+      "word": "employable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "job-ready",
+        "legally hireable"
+      ],
+      "zh": "可合法受僱的，具受僱資格的",
+      "ipa_uk": "/ɪmˈplɔɪ.ə.bəl/",
+      "ipa_us": "/ɪmˈplɔɪ.ə.bəl/",
+      "en_ex": "Business owners must diligently verify whether prospective overseas candidates are lawfully employable before hiring them.",
+      "zh_ex": "企業主在聘用海外求職者前，必須審慎核實其是否具備合法受僱資格。"
+    }
+  ]
+}
