@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-19",
+  "video_id": "CbBhrQw6pQA",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "強烈季候風襲港市區氣溫降至十度 (Cold weather warning takes effect as temperatures drop to 10 degrees)",
+    "香港兒童醫院幼童誤餵他人配方奶 (Three-year-old mistakenly fed wrong milk formula at Children's Hospital)",
+    "紐約遇害華裔廚師舉行葬禮各界悼念 (Mourners attend funeral of slain Chinese chef Jackie Leang in New York)",
+    "美擴大出口管制列入涉轉運晶片企業 (US adds firms to trade blacklist over alleged chip diversion to China)",
+    "特朗普晤李在鎔威脅撤回駐韓美軍 (Trump threatens to withdraw US troops during talks with South Korean President Lee)",
+    "聯合健康保險高層遇刺案被告判囚逾三十五年 (Luigi Mangione sentenced to over 35 years in prison for killing healthcare CEO)",
+    "北海道外海發生7.2級地震當局發布大地震預警 (Magnitude 7.2 earthquake strikes off Hokkaido prompting megaquake advisory)",
+    "愉景灣爆水管致停水兩日警方短片賽推廣共融 (Discovery Bay water outage resolved as police short video contest promotes inclusion)"
+  ],
+  "items": [
+    {
+      "word": "take effect",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "come into force",
+        "become active"
+      ],
+      "zh": "生效；起作用",
+      "ipa_uk": "/teɪk ɪˈfekt/",
+      "ipa_us": "/teɪk əˈfekt/",
+      "en_ex": "The new environmental protection regulation will take effect early next month across the metropolitan area.",
+      "zh_ex": "這項新的環境保護法規將於下月初在大都市地區正式生效。"
+    },
+    {
+      "word": "poised to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "ready to",
+        "geared to"
+      ],
+      "zh": "準備就緒；蓄勢待發",
+      "ipa_uk": "/pɔɪzd tuː/",
+      "ipa_us": "/pɔɪzd tuː/",
+      "en_ex": "With international travel rebounding, the airline is poised to expand its overseas flight network next season.",
+      "zh_ex": "隨著國際旅遊復甦，該航空公司正準備在下一季度擴大其海外航線網絡。"
+    },
+    {
+      "word": "nippy",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "chilly",
+        "brisk"
+      ],
+      "zh": "微寒的；刺骨的",
+      "ipa_uk": "/ˈnɪp.i/",
+      "ipa_us": "/ˈnɪp.i/",
+      "en_ex": "Commuters bundled up in thick woollen scarves as the autumn morning turned distinctly nippy.",
+      "zh_ex": "隨著秋日清晨明顯轉涼，通勤者紛紛圍上厚重的羊毛圍巾禦寒。"
+    },
+    {
+      "word": "brace for",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "prepare for",
+        "gear up for"
+      ],
+      "zh": "做好防備；準備迎接（嚴峻考驗）",
+      "ipa_uk": "/breɪs fɔːr/",
+      "ipa_us": "/breɪs fɔːr/",
+      "en_ex": "Coastal communities were warned to brace for severe coastal flooding ahead of the approaching typhoon.",
+      "zh_ex": "在颱風來臨之前，沿海社區接獲警告要為嚴重的沿海淹水做好準備。"
+    },
+    {
+      "word": "elevation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "altitude",
+        "height"
+      ],
+      "zh": "海拔；高度",
+      "ipa_uk": "/ˌel.ɪˈveɪ.ʃən/",
+      "ipa_us": "/ˌel.əˈveɪ.ʃən/",
+      "en_ex": "Plant biodiversity tends to decline rapidly as elevation increases in alpine mountainous regions.",
+      "zh_ex": "在高山地區，隨著海拔升高，植物生物多樣性往往會急劇下降。"
+    },
+    {
+      "word": "solstice",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "astronomical turn",
+        "equinoctial point"
+      ],
+      "zh": "至點（冬至或夏至）",
+      "ipa_uk": "/ˈsɒl.stɪs/",
+      "ipa_us": "/ˈsɑːl.stɪs/",
+      "en_ex": "Ancient agricultural societies held elaborate ritual celebrations around the arrival of the winter solstice.",
+      "zh_ex": "古代農業社會在冬至來臨時會舉行隆重繁複的祭祀慶祝儀式。"
+    },
+    {
+      "word": "duty visit",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "official visit",
+        "formal mission"
+      ],
+      "zh": "述職訪問；公務差訪",
+      "ipa_uk": "/ˈdʒuː.ti ˌvɪz.ɪt/",
+      "ipa_us": "/ˈduː.t̬i ˌvɪz.ɪt/",
+      "en_ex": "The provincial governor arrived in the capital on an annual duty visit to report regional progress.",
+      "zh_ex": "省長抵達首都進行年度述職訪問，以匯報地方進展。"
+    },
+    {
+      "word": "pediatric",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "childcare",
+        "infantile"
+      ],
+      "zh": "小兒科的；兒科的",
+      "ipa_uk": "/ˌpiː.diˈæt.rɪk/",
+      "ipa_us": "/ˌpiː.diˈæt.rɪk/",
+      "en_ex": "The hospital recently renovated its pediatric intensive care unit to accommodate more critically ill children.",
+      "zh_ex": "該醫院最近翻新了兒科深切治療病房，以容納更多重症病童。"
+    },
+    {
+      "word": "administer",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "dispense",
+        "give"
+      ],
+      "zh": "施用（藥物或營養）；執行",
+      "ipa_uk": "/ədˈmɪn.ɪ.stər/",
+      "ipa_us": "/ədˈmɪn.ə.stɚ/",
+      "en_ex": "Nurses are strictly trained to verify the patient dosage before they administer any intravenous medication.",
+      "zh_ex": "護士接受嚴格培訓，在施用任何靜脈注射藥物前必須先核對患者劑量。"
+    },
+    {
+      "word": "preliminary",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "initial",
+        "exploratory"
+      ],
+      "zh": "初步的；前期的",
+      "ipa_uk": "/prɪˈlɪm.ɪ.nər.i/",
+      "ipa_us": "/prɪˈlɪm.ə.ner.i/",
+      "en_ex": "A preliminary analysis revealed that human error, rather than equipment failure, caused the electrical blackout.",
+      "zh_ex": "初步分析顯示，停電是由人為疏忽而非設備故障所引起的。"
+    },
+    {
+      "word": "choke",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "suffocate",
+        "strangle"
+      ],
+      "zh": "窒息；噎到",
+      "ipa_uk": "/tʃəʊk/",
+      "ipa_us": "/tʃoʊk/",
+      "en_ex": "Emergency first responders teach basic airway maneuvers to save anyone who might choke on solid food.",
+      "zh_ex": "緊急救援人員教授基本氣道處置技巧，以拯救因固體食物噎住的人。"
+    },
+    {
+      "word": "cardiac arrest",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "heart failure",
+        "circulatory arrest"
+      ],
+      "zh": "心臟驟停",
+      "ipa_uk": "/ˈkɑː.di.æk əˈrest/",
+      "ipa_us": "/ˈkɑːr.di.æk əˈrest/",
+      "en_ex": "Immediate CPR and defibrillation are critical for patient survival when suffering sudden cardiac arrest.",
+      "zh_ex": "在突發心臟驟停時，立即施行心肺復甦術與心臟除顫對患者的存活至關重要。"
+    },
+    {
+      "word": "slam",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "6.5",
+      "synonyms": [
+        "criticize",
+        "denounce"
+      ],
+      "zh": "猛烈抨擊；痛斥",
+      "ipa_uk": "/slæm/",
+      "ipa_us": "/slæm/",
+      "en_ex": "Consumer advocacy groups slammed the railway management over its unacceptable delays and poor communication.",
+      "zh_ex": "消費者權益團體因難以接受的延誤和糟糕的溝通而猛烈抨擊鐵路管理層。"
+    },
+    {
+      "word": "mourner",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "griever",
+        "bereaved person"
+      ],
+      "zh": "哀悼者；悼念者",
+      "ipa_uk": "/ˈmɔː.nər/",
+      "ipa_us": "/ˈmɔːr.nɚ/",
+      "en_ex": "Hundreds of solemn mourners gathered in silence outside the cathedral to pay their last respects.",
+      "zh_ex": "數百名神情肅穆的哀悼者在教堂外靜默肅立，向逝者致以最後敬意。"
+    },
+    {
+      "word": "remembrance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "memorial",
+        "tribute"
+      ],
+      "zh": "悼念；紀念",
+      "ipa_uk": "/rɪˈmem.brəns/",
+      "ipa_us": "/rɪˈmem.brəns/",
+      "en_ex": "The historical monument was erected in solemn remembrance of the soldiers who defended the port city.",
+      "zh_ex": "這座歷史紀念碑是為了莊嚴悼念保衛港口城市的士兵而建立的。"
+    },
+    {
+      "word": "ease the pain",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "alleviate suffering",
+        "soothe anguish"
+      ],
+      "zh": "減輕痛苦；撫平創傷",
+      "ipa_uk": "/iːz ðə peɪn/",
+      "ipa_us": "/iːz ðə peɪn/",
+      "en_ex": "Compassionate counselors did everything possible to ease the pain of families grieving over the sudden disaster.",
+      "zh_ex": "富有同理心的輔導員盡一切可能減輕為突發災難哀慟的家庭的痛苦。"
+    },
+    {
+      "word": "stand with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "6.5",
+      "synonyms": [
+        "support",
+        "back up"
+      ],
+      "zh": "支持；與……站在一起",
+      "ipa_uk": "/stænd wɪð/",
+      "ipa_us": "/stænd wɪð/",
+      "en_ex": "Human rights advocates vowed to stand with the vulnerable community during their struggle against unfair evictions.",
+      "zh_ex": "人權倡導者誓言在弱勢群體抵抗不公正驅逐的抗爭中與他們站在一起。"
+    },
+    {
+      "word": "cut short",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "7.0",
+      "synonyms": [
+        "curtail",
+        "truncate"
+      ],
+      "zh": "使中斷；使提早結束",
+      "ipa_uk": "/kʌt ʃɔːt/",
+      "ipa_us": "/kʌt ʃɔːrt/",
+      "en_ex": "The talented young artist had a promising career that was tragically cut short by illness.",
+      "zh_ex": "這位才華橫溢的年輕藝術家前途光明，卻不幸因病早逝而中斷了事業。"
+    },
+    {
+      "word": "abhorrent",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "repugnant",
+        "loathsome"
+      ],
+      "zh": "令人深惡痛絕的；令人反感的",
+      "ipa_uk": "/əbˈhɒr.ənt/",
+      "ipa_us": "/æbˈhɔːr.ənt/",
+      "en_ex": "The judge described the senseless violent attack on the innocent commuter as completely abhorrent to civilized society.",
+      "zh_ex": "法官形容這起針對無辜通勤者的無端暴力攻擊在文明社會中是完全令人髮指的。"
+    },
+    {
+      "word": "devotion",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "dedication",
+        "commitment"
+      ],
+      "zh": "奉獻；忠誠",
+      "ipa_uk": "/dɪˈvəʊ.ʃən/",
+      "ipa_us": "/dɪˈvoʊ.ʃən/",
+      "en_ex": "Her lifelong devotion to public healthcare earned her widespread respect from colleagues and patients alike.",
+      "zh_ex": "她畢生對公共醫療事業的奉獻為她贏得了同儕與病患的一致尊敬。"
+    },
+    {
+      "word": "cruelty",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "brutality",
+        "ruthlessness"
+      ],
+      "zh": "殘忍；殘暴行為",
+      "ipa_uk": "/ˈkruː.əl.ti/",
+      "ipa_us": "/ˈkruː.əl.t̬i/",
+      "en_ex": "Stricter legal protections were demanded by civil society groups to penalize animal cruelty effectively.",
+      "zh_ex": "公民社會團體要求制定更嚴格的法律保障，以有效懲處虐待動物行為。"
+    },
+    {
+      "word": "amass",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "accumulate",
+        "gather"
+      ],
+      "zh": "累積；積聚",
+      "ipa_uk": "/əˈmæs/",
+      "ipa_us": "/əˈmæs/",
+      "en_ex": "Through decades of frugal living and smart investments, the entrepreneur managed to amass considerable wealth.",
+      "zh_ex": "透過數十年的節儉生活和精明投資，這位企業家積聚了相當可觀的財富。"
+    },
+    {
+      "word": "strike a nerve",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "touch a sore spot",
+        "resonate strongly"
+      ],
+      "zh": "觸動痛處；觸及敏感神經",
+      "ipa_uk": "/straɪk ə nɜːv/",
+      "ipa_us": "/straɪk ə nɝːv/",
+      "en_ex": "The investigative documentary on workplace discrimination struck a nerve across the corporate sector.",
+      "zh_ex": "這部關於職場歧視的調查紀錄片觸動了整個企業界的敏感神經。"
+    },
+    {
+      "word": "entity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "organization",
+        "institution"
+      ],
+      "zh": "實體；機構",
+      "ipa_uk": "/ˈen.tɪ.ti/",
+      "ipa_us": "/ˈen.t̬ə.t̬i/",
+      "en_ex": "The multinational corporation operates through multiple legal entities to comply with varying regional tax laws.",
+      "zh_ex": "這家跨國公司透過多個法人實體進行營運，以符合不同地區的稅法。"
+    },
+    {
+      "word": "diversion",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "deflection",
+        "rerouting"
+      ],
+      "zh": "轉用；轉運；改道",
+      "ipa_uk": "/daɪˈvɜː.ʃən/",
+      "ipa_us": "/daɪˈvɝː.ʒən/",
+      "en_ex": "Regulators introduced tight supply tracking to detect any unauthorized diversion of controlled chemical materials.",
+      "zh_ex": "監管機構引入了嚴格的供應追蹤機制，以發現任何受管制化學原料的非法挪用。"
+    },
+    {
+      "word": "commodity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "merchandise",
+        "goods"
+      ],
+      "zh": "商品；貨物",
+      "ipa_uk": "/kəˈmɒd.ə.ti/",
+      "ipa_us": "/kəˈmɑː.də.t̬i/",
+      "en_ex": "Crude oil remains a vital strategic commodity that directly impacts global transportation and manufacturing costs.",
+      "zh_ex": "原油仍然是一種關鍵的戰略商品，直接影響著全球交通和製造成本。"
+    },
+    {
+      "word": "bar from",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "prohibit from",
+        "ban from"
+      ],
+      "zh": "禁止；阻撓",
+      "ipa_uk": "/bɑːr frɒm/",
+      "ipa_us": "/bɑːr frɑːm/",
+      "en_ex": "Athletes who test positive for banned performance substances are barred from international competitions.",
+      "zh_ex": "違禁興奮劑檢測呈陽性的運動員將被禁止參加國際賽事。"
+    },
+    {
+      "word": "straighten out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "resolve",
+        "settle"
+      ],
+      "zh": "解決（紛爭）；理清",
+      "ipa_uk": "/ˈstreɪ.tən aʊt/",
+      "ipa_us": "/ˈstreɪ.t̬ən aʊt/",
+      "en_ex": "Senior diplomats held informal bilateral discussions to straighten out key misunderstandings between the two nations.",
+      "zh_ex": "資深外交官舉行非正式雙邊會談，以消除兩國之間的主要誤解。"
+    },
+    {
+      "word": "reinstatement",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "restoration",
+        "re-employment"
+      ],
+      "zh": "復職；恢復原職",
+      "ipa_uk": "/ˌriː.ɪnˈsteɪt.mənt/",
+      "ipa_us": "/ˌriː.ɪnˈsteɪt.mənt/",
+      "en_ex": "The labor tribunal ordered the unconditional reinstatement of the union leader following wrongful dismissal.",
+      "zh_ex": "勞資審裁處在確認其遭不當解僱後，下令無條件恢復該工會領袖的原職。"
+    },
+    {
+      "word": "shareholder",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "stockholder",
+        "investor"
+      ],
+      "zh": "股東",
+      "ipa_uk": "/ˈʃeəˌhəʊl.dər/",
+      "ipa_us": "/ˈʃerˌhoʊl.dɚ/",
+      "en_ex": "Corporate directors have a fiduciary obligation to deliver sustainable long-term value to every shareholder.",
+      "zh_ex": "公司董事負有為每位股東創造可持續長期價值的信託責任。"
+    },
+    {
+      "word": "explicit",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "unambiguous",
+        "clear-cut"
+      ],
+      "zh": "明確的；清楚明白的",
+      "ipa_uk": "/ɪkˈsplɪs.ɪt/",
+      "ipa_us": "/ɪkˈsplɪs.ɪt/",
+      "en_ex": "The supervisor gave explicit instructions on how to handle confidential patient records securely.",
+      "zh_ex": "主管對如何安全處理病患機密檔案給予了十分明確的指示。"
+    },
+    {
+      "word": "sharpen",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 1,
+      "band": "6.5",
+      "synonyms": [
+        "hone",
+        "enhance"
+      ],
+      "zh": "磨練；提高（技能）",
+      "ipa_uk": "/ˈʃɑː.pən/",
+      "ipa_us": "/ˈʃɑːr.pən/",
+      "en_ex": "Internships allow graduate students to sharpen their professional problem-solving skills in practical settings.",
+      "zh_ex": "實習讓研究生能夠在實踐環境中磨練其專業解決問題的能力。"
+    },
+    {
+      "word": "face to face",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "in person",
+        "eyeball to eyeball"
+      ],
+      "zh": "面對面地",
+      "ipa_uk": "/ˌfeɪs tə ˈfeɪs/",
+      "ipa_us": "/ˌfeɪs tə ˈfeɪs/",
+      "en_ex": "Business leaders preferred meeting face to face rather than negotiating the multi-million merger virtually.",
+      "zh_ex": "商界領袖寧願面對面會談，也不願透過視訊協商這筆數百萬美元的併購案。"
+    },
+    {
+      "word": "reclusive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "solitary",
+        "isolated"
+      ],
+      "zh": "隱居的；深居簡出的",
+      "ipa_uk": "/rɪˈkluː.sɪv/",
+      "ipa_us": "/rɪˈkluː.sɪv/",
+      "en_ex": "The reclusive author rarely grants media interviews and chooses to live in a secluded countryside cabin.",
+      "zh_ex": "這位深居簡出的作家極少接受媒體採訪，選擇住在偏僻的鄉間小屋中。"
+    },
+    {
+      "word": "fortify",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "strengthen",
+        "reinforce"
+      ],
+      "zh": "設防；加強防禦",
+      "ipa_uk": "/ˈfɔː.tɪ.faɪ/",
+      "ipa_us": "/ˈfɔːr.t̬ə.faɪ/",
+      "en_ex": "Troops were ordered to fortify border checkpoints to prevent unauthorized crossings during heightened regional tensions.",
+      "zh_ex": "在地區局勢高度緊張期間，部隊奉命加固邊境檢查站以防止非法越境。"
+    },
+    {
+      "word": "denuclearize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "disarm nuclearly",
+        "demilitarize"
+      ],
+      "zh": "去核化；消除核武",
+      "ipa_uk": "/diːˈnjuː.klɪə.raɪz/",
+      "ipa_us": "/diːˈnuː.kliː.ə.raɪz/",
+      "en_ex": "International treaty negotiators struggled to persuade the rogue state to denuclearize completely and verifiably.",
+      "zh_ex": "國際條約談判代表費盡心力試圖說服該無賴國家進行完全且可核實的去核化。"
+    },
+    {
+      "word": "trail",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "tail",
+        "shadow"
+      ],
+      "zh": "尾隨；跟蹤",
+      "ipa_uk": "/treɪl/",
+      "ipa_us": "/treɪl/",
+      "en_ex": "Undercover detectives continued to trail the prime suspect throughout the downtown commercial district.",
+      "zh_ex": "便衣警探在整個市中心商業區持續跟蹤主要嫌疑人。"
+    },
+    {
+      "word": "besmirch",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "tarnish",
+        "sully"
+      ],
+      "zh": "玷污；損害（名譽）",
+      "ipa_uk": "/bɪˈsmɜːtʃ/",
+      "ipa_us": "/bɪˈsmɝːtʃ/",
+      "en_ex": "The minister filed a defamation suit, claiming false newspaper allegations had served to besmirch his public honor.",
+      "zh_ex": "該部長提起誹謗訴訟，聲稱報紙的不實指控玷污了他的公眾聲譽。"
+    },
+    {
+      "word": "take hold",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "become established",
+        "take root"
+      ],
+      "zh": "深入人心；確立；蔓延",
+      "ipa_uk": "/teɪk həʊld/",
+      "ipa_us": "/teɪk hoʊld/",
+      "en_ex": "Fears of an economic recession began to take hold as consumer spending steadily plummeted.",
+      "zh_ex": "隨著消費者支出持續銳減，對經濟衰退的恐慌開始蔓延開來。"
+    },
+    {
+      "word": "rail against",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "protest against",
+        "declaim against"
+      ],
+      "zh": "怒斥；憤怒抗議",
+      "ipa_uk": "/reɪl əˈɡenst/",
+      "ipa_us": "/reɪl əˈɡenst/",
+      "en_ex": "Angry citizens gathered outside town hall to rail against skyrocketing municipal property taxes.",
+      "zh_ex": "憤怒的市民聚集在市政廳外，怒斥飛漲的市政物業稅。"
+    },
+    {
+      "word": "trample",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "infringe",
+        "tread upon"
+      ],
+      "zh": "踐踏；無視（權利或尊嚴）",
+      "ipa_uk": "/ˈtræm.pəl/",
+      "ipa_us": "/ˈtræm.pəl/",
+      "en_ex": "Civil libertarians warned that emergency surveillance powers could trample the constitutional privacy rights of ordinary citizens.",
+      "zh_ex": "公民自由意志論者警告，緊急監控權限可能會踐踏普通公民受憲法保護的隱私權。"
+    },
+    {
+      "word": "prefecture",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "province",
+        "administrative district"
+      ],
+      "zh": "縣；轄區（日本等國的地方行政區）",
+      "ipa_uk": "/ˈpriː.fek.tʃər/",
+      "ipa_us": "/ˈpriː.fek.tʃɚ/",
+      "en_ex": "Disaster relief funds were disbursed across several coastal prefectures severely damaged by the sea surge.",
+      "zh_ex": "救災資金已分發給受海浪嚴重破壞的幾個沿海縣份。"
+    },
+    {
+      "word": "trench",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "oceanic trough",
+        "ditch"
+      ],
+      "zh": "海溝；戰壕",
+      "ipa_uk": "/trentʃ/",
+      "ipa_us": "/trentʃ/",
+      "en_ex": "Oceanographic researchers deploy deep-diving autonomous probes to explore the extreme depths of the seabed trench.",
+      "zh_ex": "海洋學研究人員部署深潛無人探測器，以探測海底海溝的極深之處。"
+    },
+    {
+      "word": "preparedness",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "readiness",
+        "alertness"
+      ],
+      "zh": "防備；戒備狀態",
+      "ipa_uk": "/prɪˈpeə.rɪd.nəs/",
+      "ipa_us": "/prɪˈper.əd.nəs/",
+      "en_ex": "Conducting annual fire and evacuation drills dramatically elevates earthquake preparedness among school students.",
+      "zh_ex": "進行年度消防與疏散演習能大幅提高在校學生的防震準備能力。"
+    },
+    {
+      "word": "outage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "interruption",
+        "blackout"
+      ],
+      "zh": "中斷；停電；斷水",
+      "ipa_uk": "/ˈaʊ.tɪdʒ/",
+      "ipa_us": "/ˈaʊ.t̬ɪdʒ/",
+      "en_ex": "A sudden pipe fracture led to an extensive water outage across the entire residential estate.",
+      "zh_ex": "水管突然破裂導致整個住宅屋苑大範圍停水。"
+    },
+    {
+      "word": "gush",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "spurt",
+        "pour forth"
+      ],
+      "zh": "湧出；噴湧",
+      "ipa_uk": "/ɡʌʃ/",
+      "ipa_us": "/ɡʌʃ/",
+      "en_ex": "Freezing muddy water began to gush through the cracked road surface after the subterranean pipe burst.",
+      "zh_ex": "地下管道破裂後，冰冷渾濁的泥水開始從破裂的路面上湧出。"
+    },
+    {
+      "word": "coincide with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "synchronize with",
+        "overlap with"
+      ],
+      "zh": "與……相符；與……同時發生",
+      "ipa_uk": "/ˌkəʊ.ɪnˈsaɪd wɪð/",
+      "ipa_us": "/ˌkoʊ.ɪnˈsaɪd wɪð/",
+      "en_ex": "The publication of the scientific research paper was timed to coincide with the global technology summit.",
+      "zh_ex": "該科學研究論文的發表時間特意安排在與全球科技峰會同時舉行。"
+    },
+    {
+      "word": "inclusion",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "integration",
+        "inclusivity"
+      ],
+      "zh": "包容；共融",
+      "ipa_uk": "/ɪnˈkluː.ʒən/",
+      "ipa_us": "/ɪnˈkluː.ʒən/",
+      "en_ex": "Promoting diversity and social inclusion remains a cornerstone of modern educational policies.",
+      "zh_ex": "促進多元文化與社會包容仍然是現代教育政策的基石。"
+    },
+    {
+      "word": "kickstart",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "stimulate",
+        "jump-start"
+      ],
+      "zh": "啟動；促使迅速開始",
+      "ipa_uk": "/ˈkɪk.stɑːt/",
+      "ipa_us": "/ˈkɪk.stɑːrt/",
+      "en_ex": "The local council launched a subsidized loan scheme to kickstart entrepreneurship among unemployed youths.",
+      "zh_ex": "地方議會推出了一項補貼貸款計劃，以促進失業青年創業起步。"
+    },
+    {
+      "word": "spearhead",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "lead",
+        "pioneer"
+      ],
+      "zh": "帶頭；發起",
+      "ipa_uk": "/ˈspɪə.hed/",
+      "ipa_us": "/ˈspɪr.hed/",
+      "en_ex": "The senior engineer was chosen to spearhead the renewable energy research initiative across the department.",
+      "zh_ex": "這位資深工程師獲選帶領整個部門開展可再生能源研究計劃。"
+    }
+  ]
+}
