@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-20",
+  "video_id": "ViNXNQGB-O4",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "強烈冬季季候風襲港市區跌破十度 (Strong winter monsoon sends Hong Kong temperatures plunging below ten degrees)",
+    "長沙灣工業意外驗出有毒化學物 勞工處關注致命事故偏高 (Toxic chemical found in fatal Cheung Sha Wan industrial accident as fatal cases near five-year high)",
+    "李家超抵達北京展開任內最後一次述職 (Chief Executive John Lee arrives in Beijing for final duty visit of current term)",
+    "日本通過修訂三大安保文件 引發示威與周邊關注 (Japan approves revised security documents, sparking local protests and regional concerns)",
+    "電影《沙丘》涉達賴喇嘛爭議 內地多市取消首映及優先場 (Film Dune cancels mainland advance screenings amid controversy over Dalai Lama remarks)",
+    "以色列爆發大規模示威 反對新政府並引發警民衝突 (Massive anti-government protests erupt across Israel against newly formed cabinet)",
+    "澳門慶祝回歸祖國27周年 岑浩輝強調推進良政善治 (Macau marks 27th handover anniversary with Chief Executive Sam Hou pledging service-oriented governance)",
+    "港將亞運創歷史勇奪54面獎牌 馬會頒發獎金嘉許 (Hong Kong athletes awarded millions after clinching historic 54 medals at Asian Games)"
+  ],
+  "items": [
+    {
+      "word": "dip",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "drop",
+        "decline"
+      ],
+      "zh": "下降；微跌",
+      "ipa_uk": "/dɪp/",
+      "ipa_us": "/dɪp/",
+      "en_ex": "Urban temperatures are expected to dip to single digits as the cold front intensifies over the weekend.",
+      "zh_ex": "隨著冷鋒在週末增強，市區氣溫預計將微跌至個位數。"
+    },
+    {
+      "word": "usher in",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "herald",
+        "introduce"
+      ],
+      "zh": "帶來；宣告……的到來",
+      "ipa_uk": "/ˈʌʃ.ər ɪn/",
+      "ipa_us": "/ˈʌʃ.ɚ ɪn/",
+      "en_ex": "A strong winter monsoon has ushered in noticeably chilly weather across the entire coastal region.",
+      "zh_ex": "強烈冬季季候風為整個沿岸地區帶來顯著寒冷的天氣。"
+    },
+    {
+      "word": "swirl",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "whirl",
+        "eddy"
+      ],
+      "zh": "打轉；旋轉",
+      "ipa_uk": "/swɜːl/",
+      "ipa_us": "/swɝːl/",
+      "en_ex": "Dense mist and heavy rain swirled through the mountain peaks as the mercury plunged near freezing.",
+      "zh_ex": "當氣溫驟降至接近冰點時，濃霧與大雨在山頂盤旋繚繞。"
+    },
+    {
+      "word": "gust",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "blast",
+        "flurry"
+      ],
+      "zh": "陣風；強風",
+      "ipa_uk": "/ɡʌst/",
+      "ipa_us": "/ɡʌst/",
+      "en_ex": "Hikers struggled to maintain their footing against fierce gusts swept across the exposed summit early this morning.",
+      "zh_ex": "今晨登山者在吹襲空曠山頂的猛烈陣風中艱難站穩腳步。"
+    },
+    {
+      "word": "shiver",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "tremble",
+        "quiver"
+      ],
+      "zh": "發抖；打顫",
+      "ipa_uk": "/ˈʃɪv.ər/",
+      "ipa_us": "/ˈʃɪv.ɚ/",
+      "en_ex": "Several sightseers were visibly shivering while waiting patiently on the observation deck to view the winter sunrise.",
+      "zh_ex": "幾名觀光客在觀景台上耐心等待冬季日出時明顯凍得發抖。"
+    },
+    {
+      "word": "ward off",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "fend off",
+        "stave off"
+      ],
+      "zh": "抵擋；防範",
+      "ipa_uk": "/wɔːd ɒf/",
+      "ipa_us": "/wɔːrd ɑːf/",
+      "en_ex": "Pedestrians put on heavy down jackets and knitted beanies to ward off the biting morning wind.",
+      "zh_ex": "行人穿上厚重的羽絨外套並戴上針織毛帽，以抵禦清晨刺骨的寒風。"
+    },
+    {
+      "word": "cardiovascular",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "circulatory",
+        "vascular"
+      ],
+      "zh": "心血管的",
+      "ipa_uk": "/ˌkɑː.di.əʊˈvæs.kjə.lər/",
+      "ipa_us": "/ˌkɑːr.di.oʊˈvæs.kjə.lɚ/",
+      "en_ex": "Physicians warned that sudden cold snaps could place severe strain on patients with chronic cardiovascular illnesses.",
+      "zh_ex": "醫生警告稱，氣溫驟降可能會對患有慢性心血管疾病的病人造成嚴重負擔。"
+    },
+    {
+      "word": "dizzy",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "giddy",
+        "lightheaded"
+      ],
+      "zh": "頭暈的；發昏的",
+      "ipa_uk": "/ˈdɪz.i/",
+      "ipa_us": "/ˈdɪz.i/",
+      "en_ex": "Elderly citizens may feel dizzy if they transition too quickly from a warm bed into freezing air.",
+      "zh_ex": "長者如果過快從溫暖的被窩進入寒冷空氣中，可能會感到頭暈。"
+    },
+    {
+      "word": "adhesive",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "glue",
+        "bonding agent"
+      ],
+      "zh": "黏著劑；膠黏劑",
+      "ipa_uk": "/ədˈhiː.sɪv/",
+      "ipa_us": "/ædˈhiː.sɪv/",
+      "en_ex": "Forensic inspectors discovered that an industrial adhesive used at the construction site contained hazardous toxic solvents.",
+      "zh_ex": "鑑證人員發現該建築工地使用的一種工業黏著劑含有危險的有毒溶劑。"
+    },
+    {
+      "word": "solvent",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "dissolver",
+        "diluent"
+      ],
+      "zh": "溶劑",
+      "ipa_uk": "/ˈsɒl.vənt/",
+      "ipa_us": "/ˈsɑːl.vənt/",
+      "en_ex": "Inhaling concentrated chemical solvents within enclosed spaces can rapidly lead to acute respiratory failure.",
+      "zh_ex": "在密閉空間內吸入高濃度化學溶劑可能迅速導致急性呼吸衰竭。"
+    },
+    {
+      "word": "evaporate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 20,
+      "band": "7.0",
+      "synonyms": [
+        "vaporize",
+        "dissipate"
+      ],
+      "zh": "蒸發；揮發",
+      "ipa_uk": "/ɪˈvæp.ər.eɪt/",
+      "ipa_us": "/ɪˈvæp.ə.reɪt/",
+      "en_ex": "When volatile chemicals evaporate into confined work wells, they create an invisible yet lethal atmosphere.",
+      "zh_ex": "當揮發性化學物質蒸發進密閉工作井時，會形成無形卻致命的環境。"
+    },
+    {
+      "word": "resumption",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "restart",
+        "recommencement"
+      ],
+      "zh": "重新開始；復工",
+      "ipa_uk": "/rɪˈzʌmp.ʃən/",
+      "ipa_us": "/rɪˈzʌmp.ʃən/",
+      "en_ex": "The department declared that the resumption of site operations would strictly depend on fulfilling safety standards.",
+      "zh_ex": "該部門宣布，工地全面復工將嚴格取決於是否完全符合安全標準。"
+    },
+    {
+      "word": "avoidable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "preventable",
+        "avertible"
+      ],
+      "zh": "可避免的",
+      "ipa_uk": "/əˈvɔɪ.də.bəl/",
+      "ipa_us": "/əˈvɔɪ.də.bəl/",
+      "en_ex": "Officials emphasized that a substantial number of industrial fatalities were entirely predictable and avoidable with proper precautions.",
+      "zh_ex": "官員強調，若採取適當預防措施，相當數量的工業致命事故完全是可以預測和避免的。"
+    },
+    {
+      "word": "revert",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "reverse",
+        "regress"
+      ],
+      "zh": "扭轉；恢復",
+      "ipa_uk": "/rɪˈvɜːt/",
+      "ipa_us": "/rɪˈvɝːt/",
+      "en_ex": "Urgent structural reforms are desperately needed across the sector to revert the distressing upward trend in casualties.",
+      "zh_ex": "整個業界迫切需要推行結構性改革，以扭轉傷亡人數令人憂慮的上升趨勢。"
+    },
+    {
+      "word": "isolated",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "sporadic",
+        "singular"
+      ],
+      "zh": "個別的；零星的",
+      "ipa_uk": "/ˈaɪ.sə.leɪ.tɪd/",
+      "ipa_us": "/ˈaɪ.sə.leɪ.t̬ɪd/",
+      "en_ex": "Inspectors cautioned that even isolated safety violations could easily culminate in disastrous workplace fires.",
+      "zh_ex": "督察警告稱，即使是個別的違規行為，也很容易演變成災難性的工地火災。"
+    },
+    {
+      "word": "prosecution",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "legal action",
+        "litigation"
+      ],
+      "zh": "起訴；檢控",
+      "ipa_uk": "/ˌprɒs.ɪˈkjuː.ʃən/",
+      "ipa_us": "/ˌprɑː.səˈkjuː.ʃən/",
+      "en_ex": "Authorities are currently preparing files for prosecution against negligent contractors failing to enforce statutory bans.",
+      "zh_ex": "當局目前正準備檢控卷宗，以起訴未能執行法定禁令的疏忽承建商。"
+    },
+    {
+      "word": "surface",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "emerge",
+        "transpire"
+      ],
+      "zh": "浮出水面；顯露",
+      "ipa_uk": "/ˈsɜː.fɪs/",
+      "ipa_us": "/ˈsɝː.fɪs/",
+      "en_ex": "Highly confidential government files linking to alleged foreign meddling have recently surfaced in international media reports.",
+      "zh_ex": "涉及所謂外國干預的極度機密政府文件，近日在國際媒體報導中浮出水面。"
+    },
+    {
+      "word": "probe",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "investigation",
+        "inquiry"
+      ],
+      "zh": "調查；研訊",
+      "ipa_uk": "/prəʊb/",
+      "ipa_us": "/proʊb/",
+      "en_ex": "The presidential task force was granted a formal extension to complete its comprehensive administrative probe.",
+      "zh_ex": "總統專責小組獲得正式延期，以完成其全面的行政調查。"
+    },
+    {
+      "word": "smear",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "defame",
+        "tarnish"
+      ],
+      "zh": "抹黑；詆毀",
+      "ipa_uk": "/smɪər/",
+      "ipa_us": "/smɪr/",
+      "en_ex": "Diplomatic spokespersons dismissed the allegations as politically driven efforts deliberately calculated to smear national integrity.",
+      "zh_ex": "外交發言人駁斥這些指控，稱其為蓄意抹黑國家誠信的政治操弄。"
+    },
+    {
+      "word": "bilateral",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "two-sided",
+        "joint"
+      ],
+      "zh": "雙邊的",
+      "ipa_uk": "/ˌbaɪˈlæt.ər.əl/",
+      "ipa_us": "/baɪˈlæt̬.ɚ.əl/",
+      "en_ex": "Strengthening bilateral alliances remains essential for maintaining peace and mutual security in the strategic region.",
+      "zh_ex": "加強雙邊同盟對於維護該戰略地區的和平與共同安全仍然至關重要。"
+    },
+    {
+      "word": "pundit",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "commentator",
+        "analyst"
+      ],
+      "zh": "專家；評論家",
+      "ipa_uk": "/ˈpʌn.dɪt/",
+      "ipa_us": "/ˈpʌn.dɪt/",
+      "en_ex": "Political pundits warned that significant legislative shifts might fundamentally alter long-standing pacifist constitutional doctrines.",
+      "zh_ex": "政治評論家警告說，重大的立法轉變可能會從根本上改變長期以來的和平憲法原則。"
+    },
+    {
+      "word": "accelerate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "hasten",
+        "quicken"
+      ],
+      "zh": "加速；促進",
+      "ipa_uk": "/əkˈsel.ə.reɪt/",
+      "ipa_us": "/əkˈsel.ɚ.eɪt/",
+      "en_ex": "The updated security guidelines may inevitably accelerate the expansion of offensive defense capabilities.",
+      "zh_ex": "修訂後的安保指針可能無可避免地會加速進攻性防衛能力的擴張。"
+    },
+    {
+      "word": "cornerstone",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "keystone",
+        "foundation"
+      ],
+      "zh": "基石；柱石",
+      "ipa_uk": "/ˈkɔː.nə.stəʊn/",
+      "ipa_us": "/ˈkɔːr.nɚ.stoʊn/",
+      "en_ex": "Mutual defense treaties have long been hailed by diplomatic representatives as the cornerstone of regional stability.",
+      "zh_ex": "共同防禦條約長期以來被外交代表奉為區域穩定的基石。"
+    },
+    {
+      "word": "deterrence",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "dissuasion",
+        "prevention"
+      ],
+      "zh": "威懾；遏阻",
+      "ipa_uk": "/dɪˈter.əns/",
+      "ipa_us": "/dɪˈtɝː.əns/",
+      "en_ex": "Deploying cutting-edge missile systems is largely intended to establish a credible strategic deterrence against adversaries.",
+      "zh_ex": "部署尖端導彈系統主要是為了對潛在對手建立具公信力的戰略威懾。"
+    },
+    {
+      "word": "surveillance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "monitoring",
+        "observation"
+      ],
+      "zh": "監視；監控",
+      "ipa_uk": "/sɜːˈveɪ.ləns/",
+      "ipa_us": "/sɚˈveɪ.ləns/",
+      "en_ex": "Modern naval forces heavily rely on advanced unmanned drones for persistent maritime surveillance operations.",
+      "zh_ex": "現代海軍部隊高度依賴先進的無人偵察機來執行持續的海上監視任務。"
+    },
+    {
+      "word": "span",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "extend across",
+        "traverse"
+      ],
+      "zh": "跨越；涵蓋",
+      "ipa_uk": "/spæn/",
+      "ipa_us": "/spæn/",
+      "en_ex": "The proposed early warning radar grid is configured to span multiple isolated oceanic island chains.",
+      "zh_ex": "擬建的預警雷達網絡規劃跨越數個偏遠的海洋島鏈。"
+    },
+    {
+      "word": "ramp up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "escalate",
+        "boost"
+      ],
+      "zh": "大幅增加；提升",
+      "ipa_uk": "/ræmp ʌp/",
+      "ipa_us": "/ræmp ʌp/",
+      "en_ex": "Neighboring states voiced sharp criticism against ongoing schemes to ramp up offensive military spending.",
+      "zh_ex": "鄰國對正在推動大幅增加進攻性軍事支出的計劃提出了強烈批評。"
+    },
+    {
+      "word": "reckoning",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "retribution",
+        "settling of scores"
+      ],
+      "zh": "清算；算帳",
+      "ipa_uk": "/ˈrek.ən.ɪŋ/",
+      "ipa_us": "/ˈrek.ən.ɪŋ/",
+      "en_ex": "Foreign ministry officials warned that reviving militaristic tendencies would inevitably provoke a severe historical reckoning.",
+      "zh_ex": "外交部官員警告說，死灰復燃的軍國主義傾向必將引發嚴酷的歷史清算。"
+    },
+    {
+      "word": "cast doubt on",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "call into question",
+        "query"
+      ],
+      "zh": "引起懷疑；使……產生疑問",
+      "ipa_uk": "/kɑːst daʊt ɒn/",
+      "ipa_us": "/kæst daʊt ɑːn/",
+      "en_ex": "The sudden cancellation of promotional tours has cast doubt on whether the blockbuster will premiere as scheduled.",
+      "zh_ex": "宣傳巡演的突然取消，令人對這部大片能否如期首映產生了疑問。"
+    },
+    {
+      "word": "stem from",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "originate from",
+        "arise from"
+      ],
+      "zh": "源自於；由……引起",
+      "ipa_uk": "/stem frɒm/",
+      "ipa_us": "/stem frʌm/",
+      "en_ex": "The intense diplomatic fallout stems from controversial artistic remarks made during an international magazine interview.",
+      "zh_ex": "這場劇烈的外交風波源自於在一次國際雜誌採訪中所發表的爭議性藝術言論。"
+    },
+    {
+      "word": "under the guise of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "under the pretext of",
+        "cloaked as"
+      ],
+      "zh": "在……偽裝下；打著……幌子",
+      "ipa_uk": "/ˈʌn.dər ðə ɡaɪz ɒv/",
+      "ipa_us": "/ˈʌn.dɚ ðə ɡaɪz əv/",
+      "en_ex": "State media claimed foreign actors were actively inciting separatism under the guise of cultural expression.",
+      "zh_ex": "官方媒體聲稱有外國勢力打著文化表達的幌子，積極煽動分裂主義。"
+    },
+    {
+      "word": "gloss over",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 8,
+      "band": "7.5",
+      "synonyms": [
+        "white-wash",
+        "downplay"
+      ],
+      "zh": "掩蓋；文過飾非",
+      "ipa_uk": "/ɡlɒs ˈəʊ.vər/",
+      "ipa_us": "/ɡlɑːs ˈoʊ.vɚ/",
+      "en_ex": "Cultural commentators argued that ideological discrepancies cannot simply be glossed over through commercial public relations apologies.",
+      "zh_ex": "文化評論員認為，意識形態上的分歧絕不能單靠商業公關道歉就輕易掩蓋過去。"
+    },
+    {
+      "word": "portrayal",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "depiction",
+        "representation"
+      ],
+      "zh": "描繪；扮演",
+      "ipa_uk": "/pɔːˈtreɪ.əl/",
+      "ipa_us": "/pɔːrˈtreɪ.əl/",
+      "en_ex": "The actor received critical acclaim for his nuanced and emotionally complex portrayal of an emperor.",
+      "zh_ex": "該演員對帝王細膩且情感複雜的刻畫描繪贏得了廣泛讚譽。"
+    },
+    {
+      "word": "spill onto",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "overflow into",
+        "spread to"
+      ],
+      "zh": "湧入；蔓延至",
+      "ipa_uk": "/spɪl ˈɒn.tuː/",
+      "ipa_us": "/spɪl ˈɑːn.tuː/",
+      "en_ex": "Angry demonstrations quickly spilled onto the central freeway, bringing evening commuter traffic to an absolute standstill.",
+      "zh_ex": "憤怒的示威群眾迅速湧入中央高速公路，使傍晚的通勤交通完全癱瘓。"
+    },
+    {
+      "word": "grenade",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "explosive device",
+        "bomb"
+      ],
+      "zh": "手榴彈；榴彈",
+      "ipa_uk": "/ɡrəˈneɪd/",
+      "ipa_us": "/ɡrəˈneɪd/",
+      "en_ex": "Riot police deployed non-lethal stun grenades and water cannons to disperse the advancing crowds outside parliament.",
+      "zh_ex": "防暴警察發射非致命的震撼彈和水炮，以驅散在議會大樓外推進的示威群眾。"
+    },
+    {
+      "word": "deception",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "trickery",
+        "deceit"
+      ],
+      "zh": "欺騙；騙局",
+      "ipa_uk": "/dɪˈsep.ʃən/",
+      "ipa_us": "/dɪˈsep.ʃən/",
+      "en_ex": "Opposition speakers denounced the ruling coalition as an illegitimate administration founded entirely upon deceit and political deception.",
+      "zh_ex": "反對派發言人譴責執政聯盟是個完全建立在欺瞞與政治欺騙上的非法政權。"
+    },
+    {
+      "word": "fraud",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "swindle",
+        "forgery"
+      ],
+      "zh": "欺詐；騙案",
+      "ipa_uk": "/frɔːd/",
+      "ipa_us": "/frɑːd/",
+      "en_ex": "The ousted leader leveled severe accusations of fraud against the new electoral alliance during a televised speech.",
+      "zh_ex": "遭罷免的領導人在電視演說中對新成立的選舉聯盟提出了嚴重的欺詐指控。"
+    },
+    {
+      "word": "pave the way for",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "open the door to",
+        "facilitate"
+      ],
+      "zh": "為……鋪平道路；促進",
+      "ipa_uk": "/peɪv ðə weɪ fɔːr/",
+      "ipa_us": "/peɪv ðə weɪ fɔːr/",
+      "en_ex": "Critics argued that conciliatory foreign policies would pave the way for unwarranted concessions under diplomatic pressure.",
+      "zh_ex": "批評者認為，妥協的外交政策將會為在外交壓力下作出無理讓步鋪路。"
+    },
+    {
+      "word": "enclave",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "8.0",
+      "synonyms": [
+        "territory",
+        "settlement"
+      ],
+      "zh": "飛地；特定區域",
+      "ipa_uk": "/ˈen.kleɪv/",
+      "ipa_us": "/ˈen.kleɪv/",
+      "en_ex": "The coastal gambling enclave held festive official events to mark the anniversary of its peaceful transfer of administration.",
+      "zh_ex": "這個沿海博彩飛地舉行了隆重的官方活動，慶祝其政權順利移交的週年紀念。"
+    },
+    {
+      "word": "turbocharge",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "supercharge",
+        "stimulate"
+      ],
+      "zh": "加速推進；給……增壓",
+      "ipa_uk": "/ˈtɜː.bəʊ.tʃɑːdʒ/",
+      "ipa_us": "/ˈtɝː.boʊ.tʃɑːrdʒ/",
+      "en_ex": "The administration pledged to turbocharge ongoing civil service overhauls to deliver greater efficiency for residents.",
+      "zh_ex": "當局承諾將加速推進現行的公務員體系革新，為居民提供更高的施政效率。"
+    },
+    {
+      "word": "moderate",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "reasonable",
+        "temperate"
+      ],
+      "zh": "適度的；溫和的",
+      "ipa_uk": "/ˈmɒd.ər.ət/",
+      "ipa_us": "/ˈmɑː.dɚ.ət/",
+      "en_ex": "The city aims to pursue moderate economic diversification to lessen its overdependence on gaming revenues.",
+      "zh_ex": "該市旨在推動適度經濟多元化，以減少對博彩收入的過度依賴。"
+    },
+    {
+      "word": "nostalgic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "wistful",
+        "evocative"
+      ],
+      "zh": "懷舊的",
+      "ipa_uk": "/nɒsˈtæl.dʒɪk/",
+      "ipa_us": "/nɑːˈstæl.dʒɪk/",
+      "en_ex": "Visitors flocked to the waterfront festive booths to savor nostalgic street desserts and traditional handmade noodle dishes.",
+      "zh_ex": "遊客紛紛湧向海濱的節慶攤位，品嚐令人懷舊的街頭甜點和傳統手工麵食。"
+    },
+    {
+      "word": "pyrotechnic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 9,
+      "band": "8.0",
+      "synonyms": [
+        "firework-related",
+        "incendiary"
+      ],
+      "zh": "煙火的；煙火製造的",
+      "ipa_uk": "/ˌpaɪ.rəʊˈtek.nɪk/",
+      "ipa_us": "/ˌpaɪ.roʊˈtek.nɪk/",
+      "en_ex": "The upcoming midnight celebrations will integrate dazzling pyrotechnic effects with synchronous drone formations above the harbor.",
+      "zh_ex": "即將舉行的子夜慶祝活動將海港上空的同步無人機編隊與璀璨的煙火效果相結合。"
+    },
+    {
+      "word": "whip up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 15,
+      "band": "7.0",
+      "synonyms": [
+        "concoct",
+        "prepare quickly"
+      ],
+      "zh": "迅速烹調；調製",
+      "ipa_uk": "/wɪp ʌp/",
+      "ipa_us": "/wɪp ʌp/",
+      "en_ex": "Participants were given less than an hour to whip up inventive culinary dishes for the annual holiday competition.",
+      "zh_ex": "參賽者在不到一小時的時間內為年度節慶烹飪大賽精心迅速烹調創新料理。"
+    },
+    {
+      "word": "culinary",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 15,
+      "band": "7.5",
+      "synonyms": [
+        "gastronomic",
+        "cooking"
+      ],
+      "zh": "烹飪的；廚藝的",
+      "ipa_uk": "/ˈkʌl.ɪ.nər.i/",
+      "ipa_us": "/ˈkʌl.ə.ner.i/",
+      "en_ex": "Judges were thoroughly astonished by the refined culinary mastery exhibited by amateur contestants during the cook-off.",
+      "zh_ex": "評審們對業餘參賽者在烹飪大賽中展現的精湛廚藝技巧驚嘆不已。"
+    },
+    {
+      "word": "mentor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "advisor",
+        "tutor"
+      ],
+      "zh": "導師；良師益友",
+      "ipa_uk": "/ˈmen.tɔːr/",
+      "ipa_us": "/ˈmen.tɔːr/",
+      "en_ex": "She warmly recognized her mother as her lifelong mentor who taught her traditional cooking philosophies.",
+      "zh_ex": "她滿懷感激地將母親視為人生的導師，正是母親向她傳授了傳統烹調理念。"
+    },
+    {
+      "word": "behind the scenes",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "backstage",
+        "out of sight"
+      ],
+      "zh": "在幕後；背後默默地",
+      "ipa_uk": "/bɪˈhaɪnd ðə siːnz/",
+      "ipa_us": "/bɪˈhaɪnd ðə siːnz/",
+      "en_ex": "The festive contest offers a golden opportunity for helpers who toil behind the scenes to shine brightly.",
+      "zh_ex": "這項節日賽事為一直在幕後辛勤付出的家傭提供了閃亮登場的絕佳機會。"
+    },
+    {
+      "word": "tuber",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "7.5",
+      "synonyms": [
+        "root",
+        "rhizome"
+      ],
+      "zh": "塊莖；塊根",
+      "ipa_uk": "/ˈtʃuː.bər/",
+      "ipa_us": "/ˈtuː.bɚ/",
+      "en_ex": "The international standardization council designated the official romanized spelling for the savory pickled mustard tuber.",
+      "zh_ex": "國際標準化委員會正式確立了美味醃製芥菜塊莖（榨菜）的標準羅馬拼音名稱。"
+    },
+    {
+      "word": "incentive",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "inducement",
+        "stimulus"
+      ],
+      "zh": "獎勵；激勵措施",
+      "ipa_uk": "/ɪnˈsen.tɪv/",
+      "ipa_us": "/ɪnˈsen.t̬ɪv/",
+      "en_ex": "Substantial financial bonuses under the athlete incentive award scheme were handed out to celebrate unprecedented medal tallies.",
+      "zh_ex": "運動員獎勵計劃向選手發放了豐厚的獎金，以慶祝刷新歷史紀錄的獎牌總數。"
+    }
+  ]
+}
