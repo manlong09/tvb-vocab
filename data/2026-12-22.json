@@ -1,0 +1,815 @@
+{
+  "date": "2026-12-22",
+  "video_id": "RD4lT0TN-Xw",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "半山私家車衝破停車場擋土牆墮坡起火司機不治 (Private car crashes through car park wall and plunges 20 meters in Mid-Levels, killing driver)",
+    "大嶼山及馬料水接連發生嚴重車禍致一死逾十傷 (Fatal truck crash on Lantau Island and minibus collision in Ma Liu Shui leave one dead and over 14 injured)",
+    "人力資源調查料明年平均加薪2.6%但招聘意欲微跌 (Survey forecasts 2.6% average pay rise next year while hiring sentiment edges down)",
+    "涉串謀詐騙消防處工程公司董事及合資格人士認罪 (Engineering firm director and qualified person plead guilty to defrauding Fire Services Department)",
+    "格陵蘭政府因應美方控制企圖制定應變計劃 (Greenland draws up contingency plans amid tensions over US control ambitions)",
+    "中環海濱AIA嘉年華開幕多項機動遊戲延遲運作 (AIA Carnival opens at Central Harbourfront with most rides delayed due to shipping issues)"
+  ],
+  "items": [
+    {
+      "word": "retaining wall",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "barrier wall",
+        "support structure"
+      ],
+      "zh": "擋土牆；護土牆",
+      "ipa_uk": "/rɪˈteɪ.nɪŋ wɔːl/",
+      "ipa_us": "/rɪˈteɪ.nɪŋ wɑːl/",
+      "en_ex": "The private car crashed through the retaining wall of the estate car park and fell onto the road below.",
+      "zh_ex": "該輛私家車衝破屋苑停車場的擋土牆，直墮下方路面。"
+    },
+    {
+      "word": "chauffeur",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "driver",
+        "motorist"
+      ],
+      "zh": "專職司機；私家車司機",
+      "ipa_uk": "/ˈʃəʊ.fər/",
+      "ipa_us": "/ʃoʊˈfɝː/",
+      "en_ex": "The foreign chauffeur was certified dead at the scene after his vehicle plunged over the edge.",
+      "zh_ex": "該名外籍司機在車輛墮崖後被當場證實死亡。"
+    },
+    {
+      "word": "plummet",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "fall sharply",
+        "drop steeply"
+      ],
+      "zh": "暴跌；垂直落下",
+      "ipa_uk": "/ˈplʌm.ɪt/",
+      "ipa_us": "/ˈplʌm.ɪt/",
+      "en_ex": "Footage captured the vehicle crashing through the barrier and plummeting from above onto the street.",
+      "zh_ex": "閉路電視片段拍下車輛撞破護欄並由高處直墜街道的瞬間。"
+    },
+    {
+      "word": "fierce flames",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "raging blaze",
+        "intense fire"
+      ],
+      "zh": "烈火；熊熊烈焰",
+      "ipa_uk": "/fɪəs fleɪmz/",
+      "ipa_us": "/fɪrs fleɪmz/",
+      "en_ex": "The overturned vehicle quickly burst into fierce flames before rescue crews could arrive at the scene.",
+      "zh_ex": "翻側的車輛在救援人員抵達現場前迅速陷入熊熊烈火之中。"
+    },
+    {
+      "word": "deform",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "distort",
+        "disfigure"
+      ],
+      "zh": "變形；扭曲",
+      "ipa_uk": "/dɪˈfɔːm/",
+      "ipa_us": "/dɪˈfɔːrm/",
+      "en_ex": "The vehicle's body was severely deformed due to the violent impact from the twenty-meter fall.",
+      "zh_ex": "由於從二十米高處墜下的劇烈衝擊，車身嚴重扭曲變形。"
+    },
+    {
+      "word": "contingent",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "detachment",
+        "unit"
+      ],
+      "zh": "代表團；隊伍（尤指警察或消防分隊）",
+      "ipa_uk": "/kənˈtɪn.dʒənt/",
+      "ipa_us": "/kənˈtɪn.dʒənt/",
+      "en_ex": "A large contingent of firefighters arrived promptly at the accident scene to extinguish the blaze.",
+      "zh_ex": "大批消防隊伍迅速趕抵意外現場撲滅大火。"
+    },
+    {
+      "word": "extinguish",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "douse",
+        "put out"
+      ],
+      "zh": "撲滅；熄滅",
+      "ipa_uk": "/ɪkˈstɪŋ.ɡwɪʃ/",
+      "ipa_us": "/ɪkˈstɪŋ.ɡwɪʃ/",
+      "en_ex": "Emergency teams worked tirelessly for nearly half an hour to extinguish the burning vehicle.",
+      "zh_ex": "緊急救援人員奮力撲救近半小時，方將起火車輛完全撲滅。"
+    },
+    {
+      "word": "dent",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "indent",
+        "gouge"
+      ],
+      "zh": "使凹陷；凹痕",
+      "ipa_uk": "/dent/",
+      "ipa_us": "/dent/",
+      "en_ex": "The oncoming minibus could not stop in time, resulting in a severely dented front bumper.",
+      "zh_ex": "迎面駛來的小巴煞車不及，導致車頭泵把嚴重凹陷。"
+    },
+    {
+      "word": "slam on the brakes",
+      "type": "phrase",
+      "pos": "v. phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "brake hard",
+        "stop abruptly"
+      ],
+      "zh": "緊急煞車；急踩煞車",
+      "ipa_uk": "/slæm ɒn ðə breɪks/",
+      "ipa_us": "/slæm ɑːn ðə breɪks/",
+      "en_ex": "The minibus driver slammed on the brakes immediately upon spotting the car falling from the structure.",
+      "zh_ex": "小巴司機目睹私家車由高處墜下時立即急踩煞車。"
+    },
+    {
+      "word": "accelerator",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "gas pedal",
+        "throttle"
+      ],
+      "zh": "油門；加速踏板",
+      "ipa_uk": "/əkˈsel.ə.reɪ.tər/",
+      "ipa_us": "/əkˈsel.ə.reɪ.t̬ɚ/",
+      "en_ex": "Experts suggested that the driver may have accidentally stepped on the accelerator instead of the brake.",
+      "zh_ex": "專家推測司機可能誤把油門當作煞車踩下。"
+    },
+    {
+      "word": "convict of",
+      "type": "phrase",
+      "pos": "v. phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "find guilty of",
+        "sentence for"
+      ],
+      "zh": "被判……罪名成立",
+      "ipa_uk": "/kənˈvɪkt əv/",
+      "ipa_us": "/kənˈvɪkt əv/",
+      "en_ex": "The reckless motorist was previously convicted of dangerous driving following a serious incident in Tuen Mun.",
+      "zh_ex": "該名魯莽司機早前在屯門發生嚴重事故後被判危險駕駛罪名成立。"
+    },
+    {
+      "word": "ram",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "collide violently with",
+        "crash into"
+      ],
+      "zh": "猛撞；撞擊",
+      "ipa_uk": "/ræm/",
+      "ipa_us": "/ræm/",
+      "en_ex": "The vehicle rammed another parked car off the first floor during the previous parking mishap.",
+      "zh_ex": "該車輛在先前的停車場意外中猛撞另一輛停泊的車輛並將其撞落一樓。"
+    },
+    {
+      "word": "passer-by",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "bystander",
+        "pedestrian"
+      ],
+      "zh": "路人；過路者",
+      "ipa_uk": "/ˌpɑː.səˈbaɪ/",
+      "ipa_us": "/ˌpæs.ɚˈbaɪ/",
+      "en_ex": "A fortunate passer-by escaped serious injury when debris tumbled from the damaged residential parapet.",
+      "zh_ex": "當碎片從受損的屋苑矮牆掉落時，一名幸運的路人僅受輕傷避過大難。"
+    },
+    {
+      "word": "a string of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "a series of",
+        "a succession of"
+      ],
+      "zh": "一連串的；接二連三的",
+      "ipa_uk": "/ə strɪŋ əv/",
+      "ipa_us": "/ə strɪŋ əv/",
+      "en_ex": "The territory recorded multiple casualties after a string of traffic accidents occurred throughout the morning.",
+      "zh_ex": "在上午接連發生一連串交通意外後，全港錄得多名傷亡。"
+    },
+    {
+      "word": "excessive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "inordinate",
+        "disproportionate"
+      ],
+      "zh": "過度的；極大的",
+      "ipa_uk": "/ɪkˈses.ɪv/",
+      "ipa_us": "/ɪkˈses.ɪv/",
+      "en_ex": "Both vehicles suffered excessive structural damage following the violent head-on collision on the highway.",
+      "zh_ex": "兩輛車在公路上發生猛烈對撞後，結構均遭受極大損壞。"
+    },
+    {
+      "word": "strew",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "scatter",
+        "disperse"
+      ],
+      "zh": "散落；散播",
+      "ipa_uk": "/struː/",
+      "ipa_us": "/struː/",
+      "en_ex": "Tools and safety equipment were strewn across the carriageway after the construction truck overturned.",
+      "zh_ex": "工程貨車翻側後，工具與安全裝備散落在整個行車線上。"
+    },
+    {
+      "word": "deploy",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "activate",
+        "trigger"
+      ],
+      "zh": "展開；彈出（安全氣囊等）",
+      "ipa_uk": "/dɪˈplɔɪ/",
+      "ipa_us": "/dɪˈplɔɪ/",
+      "en_ex": "The driver survived the crash largely because all front and side airbags deployed instantly on impact.",
+      "zh_ex": "司機能在車禍中倖存，很大程度得益於撞擊時所有前方及側邊安全氣囊即時彈出。"
+    },
+    {
+      "word": "oncoming",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "approaching",
+        "advancing"
+      ],
+      "zh": "迎面而來的",
+      "ipa_uk": "/ˈɒnˌkʌm.ɪŋ/",
+      "ipa_us": "/ˈɑːnˌkʌm.ɪŋ/",
+      "en_ex": "The truck swerved into the opposing lane and collided directly with an oncoming passenger car.",
+      "zh_ex": "貨車突然轉入逆線，與迎面而來的私家車迎頭相撞。"
+    },
+    {
+      "word": "hospitalize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "admit to hospital",
+        "take in"
+      ],
+      "zh": "使住院治療",
+      "ipa_uk": "/ˈhɒs.pɪ.təl.aɪz/",
+      "ipa_us": "/ˈhɑː.spɪ.t̬əl.aɪz/",
+      "en_ex": "Several passengers sustained major head injuries and were immediately hospitalized for emergency care.",
+      "zh_ex": "數名乘客頭部遭受重創，隨即被送院接受緊急治療。"
+    },
+    {
+      "word": "roundabout",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "traffic circle",
+        "rotary"
+      ],
+      "zh": "環島；迴旋處",
+      "ipa_uk": "/ˈraʊnd.ə.baʊt/",
+      "ipa_us": "/ˈraʊnd.ə.baʊt/",
+      "en_ex": "The public minibus lost traction and crashed heavily into a metal railing beside the busy roundabout.",
+      "zh_ex": "該輛公共小巴失去抓地力，猛烈撞向繁忙迴旋處旁的金屬欄杆。"
+    },
+    {
+      "word": "windshield",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "windscreen",
+        "front window"
+      ],
+      "zh": "擋風玻璃",
+      "ipa_uk": "/ˈwɪnd.ʃiːld/",
+      "ipa_us": "/ˈwɪnd.ʃiːld/",
+      "en_ex": "The impact caused the vehicle's windshield to shatter completely, showering shards onto the front row.",
+      "zh_ex": "撞擊導致車輛擋風玻璃完全碎裂，碎片灑落在前排座位上。"
+    },
+    {
+      "word": "neck brace",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "cervical collar",
+        "neck support"
+      ],
+      "zh": "頸圈；頸部固定支架",
+      "ipa_uk": "/ˈnek breɪs/",
+      "ipa_us": "/ˈnek breɪs/",
+      "en_ex": "Paramedics fitted several injured commuters with neck braces before transferring them to ambulances.",
+      "zh_ex": "救護員在將數名受傷乘客送上救護車前，為他們戴上了頸圈。"
+    },
+    {
+      "word": "hiring sentiment",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "recruitment outlook",
+        "employment mood"
+      ],
+      "zh": "招聘意欲；僱用意向",
+      "ipa_uk": "/ˈhaɪə.rɪŋ ˈsen.tɪ.mənt/",
+      "ipa_us": "/ˈhaɪ.rɪŋ ˈsen.t̬ə.mənt/",
+      "en_ex": "Corporate hiring sentiment has edged down slightly as employers adopt more cautious budgetary plans.",
+      "zh_ex": "隨著僱主採取更審慎的預算規劃，企業招聘意欲略有回落。"
+    },
+    {
+      "word": "headcount",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "staff strength",
+        "workforce size"
+      ],
+      "zh": "員工總數；編制人數",
+      "ipa_uk": "/ˈhed.kaʊnt/",
+      "ipa_us": "/ˈhed.kaʊnt/",
+      "en_ex": "More than half of the surveyed firms revealed plans to keep their overall headcount unchanged next year.",
+      "zh_ex": "逾半數受訪企業透露明年維持整體員工總數不變的計劃。"
+    },
+    {
+      "word": "quarter-on-quarter",
+      "type": "phrase",
+      "pos": "adj. phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "quarter-over-quarter",
+        "sequential"
+      ],
+      "zh": "按季；與上季度相比的",
+      "ipa_uk": "/ˈkwɔː.tər ɒn ˈkwɔː.tər/",
+      "ipa_us": "/ˈkwɔːr.t̬ɚ ɑːn ˈkwɔːr.t̬ɚ/",
+      "en_ex": "Recruitment intentions in the social welfare sector experienced a notable quarter-on-quarter contraction.",
+      "zh_ex": "社會福利界的招聘意向出現了顯著的按季萎縮。"
+    },
+    {
+      "word": "buoy",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "bolster",
+        "prop up"
+      ],
+      "zh": "提振；鼓舞；支撐",
+      "ipa_uk": "/bɔɪ/",
+      "ipa_us": "/buː.i/",
+      "en_ex": "Retail hiring confidence was largely buoyed by a robust rebound in overseas tourist arrivals.",
+      "zh_ex": "零售業的招聘信心很大程度上受到外來旅客強勁反彈的提振。"
+    },
+    {
+      "word": "resilience",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "robustness",
+        "adaptability"
+      ],
+      "zh": "復原力；韌性",
+      "ipa_uk": "/rɪˈzɪl.jəns/",
+      "ipa_us": "/rɪˈzɪl.jəns/",
+      "en_ex": "Recent positive indicators demonstrate the remarkable resilience of the regional financial market.",
+      "zh_ex": "近期的積極指標展現了本區域金融市場顯著的復原力。"
+    },
+    {
+      "word": "wealth management",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "asset management",
+        "financial planning"
+      ],
+      "zh": "財富管理",
+      "ipa_uk": "/welθ ˈmæn.ɪdʒ.mənt/",
+      "ipa_us": "/welθ ˈmæn.ədʒ.mənt/",
+      "en_ex": "Commercial lenders are hiring aggressively to capture the burgeoning local demand for wealth management.",
+      "zh_ex": "商業銀行正積極招攬人手，以捕捉本地日益增長的財富管理需求。"
+    },
+    {
+      "word": "shed jobs",
+      "type": "phrase",
+      "pos": "v. phr.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "cut positions",
+        "lay off staff"
+      ],
+      "zh": "裁員；削減職位",
+      "ipa_uk": "/ʃed dʒɒbz/",
+      "ipa_us": "/ʃed dʒɑːbz/",
+      "en_ex": "A cooling property sector may force selected real estate developers to shed jobs in coming months.",
+      "zh_ex": "樓市降溫可能迫使部分地產開發商在未來數月削減職位。"
+    },
+    {
+      "word": "upskill",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "retrain",
+        "enhance skills"
+      ],
+      "zh": "提升技能；技能升級",
+      "ipa_uk": "/ˌʌpˈskɪl/",
+      "ipa_us": "/ˌʌpˈskɪl/",
+      "en_ex": "Firms are investing substantial resources to upskill existing personnel in generative artificial intelligence.",
+      "zh_ex": "企業正投入大量資源，以提升現有員工在生成式人工智能方面的技能。"
+    },
+    {
+      "word": "prosecute",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "put on trial",
+        "charge"
+      ],
+      "zh": "起訴；檢控",
+      "ipa_uk": "/ˈprɒs.ɪ.kjuːt/",
+      "ipa_us": "/ˈprɑː.sə.kjuːt/",
+      "en_ex": "Anti-graft officers moved to prosecute two company executives after uncovering fraudulent qualification documents.",
+      "zh_ex": "廉政公署在揭發虛假資歷文件後，著手檢控兩名公司高層。"
+    },
+    {
+      "word": "credential",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "qualification",
+        "accreditation"
+      ],
+      "zh": "資格認證；資歷證明",
+      "ipa_uk": "/krəˈden.ʃəl/",
+      "ipa_us": "/krəˈden.ʃəl/",
+      "en_ex": "Applicants must demonstrate recognized professional credentials before their contractor licensing is granted.",
+      "zh_ex": "申請人在獲批承辦商牌照前，必須出示獲認可的專業資歷證明。"
+    },
+    {
+      "word": "sole",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "exclusive",
+        "only"
+      ],
+      "zh": "唯一的；獨有的",
+      "ipa_uk": "/səʊl/",
+      "ipa_us": "/soʊl/",
+      "en_ex": "The individual was deceitfully listed as the sole qualified specialist for two distinct corporate bodies.",
+      "zh_ex": "該名人士被虛假申報為兩間不同法人機構的唯一合資格專才。"
+    },
+    {
+      "word": "signatory",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "endorser",
+        "undersigned"
+      ],
+      "zh": "簽署人；授權代表",
+      "ipa_uk": "/ˈsɪɡ.nə.tər.i/",
+      "ipa_us": "/ˈsɪɡ.nə.tɔːr.i/",
+      "en_ex": "The engineer served as an authorized signatory on commercial filings without notifying regulatory authorities.",
+      "zh_ex": "該工程師在未通知監管機構的情況下，擔任商業申報文件的獲授權簽署人。"
+    },
+    {
+      "word": "conspire",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "plot",
+        "collude"
+      ],
+      "zh": "密謀；圖謀（不法行為）",
+      "ipa_uk": "/kənˈspaɪər/",
+      "ipa_us": "/kənˈspaɪr/",
+      "en_ex": "Both defendants pleaded guilty after admitting they did conspire to mislead the regulatory department.",
+      "zh_ex": "兩名被告在承認密謀誤導監管部門後俯首認罪。"
+    },
+    {
+      "word": "bail",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "surety",
+        "bond"
+      ],
+      "zh": "保釋；保釋金",
+      "ipa_uk": "/beɪl/",
+      "ipa_us": "/beɪl/",
+      "en_ex": "The magistrate agreed that both defendants could remain on bail until formal sentencing next month.",
+      "zh_ex": "裁判官批准兩名被告在下月正式判刑前繼續保釋候查。"
+    },
+    {
+      "word": "abduction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "kidnapping",
+        "seizure"
+      ],
+      "zh": "綁架；劫持",
+      "ipa_uk": "/æbˈdʌk.ʃən/",
+      "ipa_us": "/æbˈdʌk.ʃən/",
+      "en_ex": "Security services drew up contingency protocols to protect high-ranking officials from potential foreign abduction.",
+      "zh_ex": "保安部門制定了應變方案，以防高級官員遭遇潛在的外國綁架威脅。"
+    },
+    {
+      "word": "contingency plan",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "emergency strategy",
+        "fallout protocol"
+      ],
+      "zh": "應變方案；應急計劃",
+      "ipa_uk": "/kənˈtɪn.dʒən.si plæn/",
+      "ipa_us": "/kənˈtɪn.dʒən.si plæn/",
+      "en_ex": "The autonomous territory drafted an extensive contingency plan to ensure governance under hostile scenarios.",
+      "zh_ex": "該自治領土起草了一套全面的應變方案，以確保在敵對情境下政府運作如常。"
+    },
+    {
+      "word": "broadcaster",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 8,
+      "band": "6.5",
+      "synonyms": [
+        "network",
+        "media outlet"
+      ],
+      "zh": "廣播公司；電視電台機構",
+      "ipa_uk": "/ˈbrɔːdˌkɑː.stər/",
+      "ipa_us": "/ˈbrɑːdˌkæs.tɚ/",
+      "en_ex": "In an exclusive interview with the public broadcaster, the premier highlighted looming diplomatic complications.",
+      "zh_ex": "該名總理在接受公共廣播公司專訪時，著重指出了迫在眉睫的外交困局。"
+    },
+    {
+      "word": "integrity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "wholeness",
+        "inviolability"
+      ],
+      "zh": "完整性；不可分割性",
+      "ipa_uk": "/ɪnˈteɡ.rə.ti/",
+      "ipa_us": "/ɪnˈteɡ.rə.t̬i/",
+      "en_ex": "The tri-party security pact firmly recognized Denmark's complete sovereign authority and territorial integrity.",
+      "zh_ex": "該三方安全協定重申承認丹麥的完全主權權威與領土完整。"
+    },
+    {
+      "word": "refreshment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "6.5",
+      "synonyms": [
+        "snack",
+        "beverage"
+      ],
+      "zh": "茶點；點心飲品",
+      "ipa_uk": "/rɪˈfreʃ.mənt/",
+      "ipa_us": "/rɪˈfreʃ.mənt/",
+      "en_ex": "Promenade kiosks selling local street food and light refreshment commenced their preliminary operations today.",
+      "zh_ex": "販售本地街頭小食及輕便茶點的海濱攤位今日開始試運作。"
+    },
+    {
+      "word": "trial operation",
+      "type": "phrase",
+      "pos": "n. phr.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "pilot run",
+        "trial run"
+      ],
+      "zh": "試營運；試行運作",
+      "ipa_uk": "/ˈtraɪ.əl ˌɒp.ərˈeɪ.ʃən/",
+      "ipa_us": "/ˈtraɪ.əl ˌɑː.pəˈreɪ.ʃən/",
+      "en_ex": "Beverage stalls at the harbourfront commenced a trial operation to test market reception ahead of holidays.",
+      "zh_ex": "海濱飲品攤位於假期前展開試營運，以測試公眾與市場反應。"
+    },
+    {
+      "word": "component",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "6.5",
+      "synonyms": [
+        "part",
+        "element"
+      ],
+      "zh": "零件；組成部分",
+      "ipa_uk": "/kəmˈpəʊ.nənt/",
+      "ipa_us": "/kəmˈpoʊ.nənt/",
+      "en_ex": "Unforeseen delays in shipping amusement ride components prevented several major attractions from opening on time.",
+      "zh_ex": "機動遊樂設施零件運輸的意外延誤，導致多個主要景點無法按時開放。"
+    },
+    {
+      "word": "thrilling",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 16,
+      "band": "6.5",
+      "synonyms": [
+        "exhilarating",
+        "electrifying"
+      ],
+      "zh": "驚險刺激的",
+      "ipa_uk": "/ˈθrɪl.ɪŋ/",
+      "ipa_us": "/ˈθrɪl.ɪŋ/",
+      "en_ex": "Adult visitors expressed profound disappointment that the most thrilling carnival rides were not yet operational.",
+      "zh_ex": "成年入場人士對嘉年華中最驚險刺激的機動遊戲尚未投入運作表示極大失望。"
+    },
+    {
+      "word": "postpone",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "defer",
+        "put off"
+      ],
+      "zh": "延期；推遲",
+      "ipa_uk": "/pəʊstˈpəʊn/",
+      "ipa_us": "/poʊstˈpoʊn/",
+      "en_ex": "Event organizers decided to postpone the premiere circus performance because key marquee equipment was delayed.",
+      "zh_ex": "由於關鍵帳篷設備延誤，主辦方決定將首場馬戲表演延期舉行。"
+    },
+    {
+      "word": "refund",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "reimburse",
+        "repay"
+      ],
+      "zh": "退款；退還款項",
+      "ipa_uk": "/rɪˈfʌnd/",
+      "ipa_us": "/ˈriː.fʌnd/",
+      "en_ex": "Discontented patrons can exchange unvalidated passes for upcoming dates or have their admissions fully refunded.",
+      "zh_ex": "不滿的顧客可將未驗證門票更換為日後場次，或申請全額退款。"
+    },
+    {
+      "word": "pier",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "jetty",
+        "wharf"
+      ],
+      "zh": "碼頭",
+      "ipa_uk": "/pɪər/",
+      "ipa_us": "/pɪr/",
+      "en_ex": "New gourmet food carts were officially positioned near the iconic Ferris wheel beside the public ferry pier.",
+      "zh_ex": "全新美食推車正式進駐公眾渡輪碼頭旁極具標誌性的摩天輪周圍。"
+    },
+    {
+      "word": "gather",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "congregate",
+        "assemble"
+      ],
+      "zh": "聚集；團聚",
+      "ipa_uk": "/ˈɡæð.ər/",
+      "ipa_us": "/ˈɡæð.ɚ/",
+      "en_ex": "Extended family circles traditionally gather to share festive multi-course feasts during the winter solstice.",
+      "zh_ex": "各大家庭傳統上均會在冬至夜團聚一堂，共享豐盛的節日大餐。"
+    },
+    {
+      "word": "ingredient",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 15,
+      "band": "6.5",
+      "synonyms": [
+        "component",
+        "foodstuff"
+      ],
+      "zh": "食材；原料",
+      "ipa_uk": "/ɪnˈɡriː.di.ənt/",
+      "ipa_us": "/ɪnˈɡriː.di.ənt/",
+      "en_ex": "Shoppers crowded local fresh markets early to purchase premium ingredients for their celebratory solstice dinner.",
+      "zh_ex": "採購人士清早擠滿本地街市，為慶祝冬至的晚宴採買上乘食材。"
+    },
+    {
+      "word": "close proximity to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "nearness to",
+        "adjacency to"
+      ],
+      "zh": "鄰近；與……距離極近",
+      "ipa_uk": "/kləʊs prɒkˈsɪm.ə.ti tuː/",
+      "ipa_us": "/kloʊs prɑːkˈsɪm.ə.t̬i tuː/",
+      "en_ex": "Owing to the winter solstice's close proximity to the Christmas break, many domestic households traveled abroad.",
+      "zh_ex": "由於冬至與聖誕長假期極為相近，不少本地家庭紛紛選擇前往外地旅遊。"
+    }
+  ]
+}

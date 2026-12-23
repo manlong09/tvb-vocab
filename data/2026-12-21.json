@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-21",
+  "video_id": "G8ntlhzAReE",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "國家主席習近平接見李家超並充分肯定特區政府工作 (Xi Jinping affirms John Lee's administration during duty visit in Beijing)",
+    "強烈冬季季候風襲港氣溫跌至9度 菜價應聲上漲兩成 (Cold snap hits Hong Kong with temperatures dropping to 9.5C, driving up vegetable prices)",
+    "金管局成立量子金融專家小組應對網絡安全威脅 (HKMA sets up expert panel on quantum finance to counter emerging risks)",
+    "菲律賓總統小馬可斯提名索托接任副總統 (Philippine President Marcos Jr. nominates Vicente Sotto III as vice president)",
+    "馬來西亞國陣宣布對安華失去信任觸發政局動盪 (Barisan Nasional withdraws confidence in Anwar Ibrahim, plunging unity government into turmoil)",
+    "歐洲之星供應商系統遇黑客攻擊但未洩露敏感數據 (Eurostar reports supplier cyber incident with no sensitive customer data compromised)",
+    "美國參議院通宵通過全面晶片出口管制法案 (US Senate swiftly passes sweeping export control bills to restrict advanced AI chips)",
+    "教育局推出資助小學合併新方案促進資源整合 (Education Bureau unveils new primary school merger scheme amid declining pupil enrollment)"
+  ],
+  "items": [
+    {
+      "word": "affirmation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "endorsement",
+        "validation"
+      ],
+      "zh": "肯定；認可",
+      "ipa_uk": "/ˌæf.əˈmeɪ.ʃən/",
+      "ipa_us": "/ˌæf.ɚˈmeɪ.ʃən/",
+      "en_ex": "The state leader gave full affirmation to the local administration for its effective governance and economic policies.",
+      "zh_ex": "國家領導人充分肯定了特區政府的有效施政與經濟政策。"
+    },
+    {
+      "word": "competitiveness",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "edge",
+        "market viability"
+      ],
+      "zh": "競爭力",
+      "ipa_uk": "/kəmˈpet.ɪ.tɪv.nəs/",
+      "ipa_us": "/kəmˈpet̬.ə.t̬ɪv.nəs/",
+      "en_ex": "The government launched initiatives to upgrade traditional industries and reinforce the city's global economic competitiveness.",
+      "zh_ex": "政府推出多項舉措以升級傳統產業，並增強該市的全球經濟競爭力。"
+    },
+    {
+      "word": "align with",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "accord with",
+        "conform to"
+      ],
+      "zh": "與……保持一致；契合",
+      "ipa_uk": "/əˈlaɪn wɪð/",
+      "ipa_us": "/əˈlaɪn wɪð/",
+      "en_ex": "Local development strategies must align with broader national blueprints to achieve sustainable socio-economic growth.",
+      "zh_ex": "地方發展策略必須與國家宏觀藍圖保持一致，以實現可持續的社會經濟增長。"
+    },
+    {
+      "word": "hover",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "linger",
+        "fluctuate near"
+      ],
+      "zh": "徘徊；停留",
+      "ipa_uk": "/ˈhɒv.ər/",
+      "ipa_us": "/ˈhʌv.ɚ/",
+      "en_ex": "Freezing conditions continued to hover over the northern territories, causing severe morning frost on mountain slopes.",
+      "zh_ex": "嚴寒天氣持續在北部地區徘徊，導致高山斜坡清晨出現嚴重結霜。"
+    },
+    {
+      "word": "stiffen",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "tighten",
+        "harden"
+      ],
+      "zh": "發僵；變得僵硬",
+      "ipa_uk": "/ˈstɪf.ən/",
+      "ipa_us": "/ˈstɪf.ən/",
+      "en_ex": "Commuters complained that prolonged exposure to the biting wind caused their fingers to freeze and stiffen.",
+      "zh_ex": "通勤人士抱怨長時間暴露在刺骨寒風中導致手指冰冷僵硬。"
+    },
+    {
+      "word": "bundle up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "6.5",
+      "synonyms": [
+        "wrap up",
+        "dress warmly"
+      ],
+      "zh": "穿得暖和；裹得嚴嚴實實",
+      "ipa_uk": "/ˈbʌn.dəl ʌp/",
+      "ipa_us": "/ˈbʌn.dəl ʌp/",
+      "en_ex": "Residents were urged to bundle up against the sharp drop in temperatures as the winter monsoon arrived.",
+      "zh_ex": "隨著冬季季候風抵達，當局呼籲市民穿戴保暖以抵禦氣溫驟降。"
+    },
+    {
+      "word": "monsoon",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "seasonal wind",
+        "trade wind"
+      ],
+      "zh": "季候風",
+      "ipa_uk": "/mɒnˈsuːn/",
+      "ipa_us": "/mɑːnˈsuːn/",
+      "en_ex": "The intense winter monsoon brought unseasonably cold air and high winds to coastal regions across the south.",
+      "zh_ex": "強烈冬季季候風為南方沿海地區帶來了反常的冷空氣與強風。"
+    },
+    {
+      "word": "surge",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "skyrocket",
+        "escalate"
+      ],
+      "zh": "急劇上升；暴增",
+      "ipa_uk": "/sɜːdʒ/",
+      "ipa_us": "/sɝːdʒ/",
+      "en_ex": "Retail demand for thermal wear and space heaters surged dramatically as the temperature dipped below ten degrees.",
+      "zh_ex": "隨著氣溫降至十度以下，市民對保暖衣物和暖爐的零售需求急劇暴增。"
+    },
+    {
+      "word": "encryption",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "encoding",
+        "ciphering"
+      ],
+      "zh": "加密技術",
+      "ipa_uk": "/ɪnˈkrɪp.ʃən/",
+      "ipa_us": "/ɪnˈkrɪp.ʃən/",
+      "en_ex": "The central bank warned that advances in quantum computing could eventually compromise existing commercial encryption systems.",
+      "zh_ex": "中央銀行警告，量子計算的進展最終可能瓦解現有的商用加密系統。"
+    },
+    {
+      "word": "optimize",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "maximize",
+        "refine"
+      ],
+      "zh": "優化；使最有效率",
+      "ipa_uk": "/ˈɒp.tɪ.maɪz/",
+      "ipa_us": "/ˈɑːp.tə.maɪz/",
+      "en_ex": "Financial engineers leverage cutting-edge algorithms to optimize portfolio yields while simultaneously controlling downside risks.",
+      "zh_ex": "金融工程師利用頂尖演算法來優化投資組合收益，同時控制下行風險。"
+    },
+    {
+      "word": "pose a threat",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "endanger",
+        "jeopardize"
+      ],
+      "zh": "構成威脅",
+      "ipa_uk": "/pəʊz ə θret/",
+      "ipa_us": "/poʊz ə θret/",
+      "en_ex": "Rapid advancements in emerging technologies pose a serious threat to conventional data protection and banking networks.",
+      "zh_ex": "新興技術的突飛猛進對傳統數據保護與銀行網絡構成了嚴重威脅。"
+    },
+    {
+      "word": "portfolio",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "holdings",
+        "asset mix"
+      ],
+      "zh": "投資組合",
+      "ipa_uk": "/ˌpɔːtˈfəʊ.li.əʊ/",
+      "ipa_us": "/ˌpɔːrtˈfoʊ.li.oʊ/",
+      "en_ex": "Institutional investors rebalanced their investment portfolio to hedge against potential geopolitical and cyber vulnerabilities.",
+      "zh_ex": "機構投資者重新平衡其投資組合，以防範潛在的地緣政治與網絡脆弱性風險。"
+    },
+    {
+      "word": "nominee",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "candidate",
+        "appointee"
+      ],
+      "zh": "被提名人；候選人",
+      "ipa_uk": "/ˌnɒm.ɪˈniː/",
+      "ipa_us": "/ˌnɑː.məˈniː/",
+      "en_ex": "The presidential nominee faces intense scrutiny from lawmakers before securing confirmation from both chambers of congress.",
+      "zh_ex": "該總統被提名人在獲得兩院最終確認前，面臨著立法議員的嚴格審查。"
+    },
+    {
+      "word": "oust",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "depose",
+        "unseat"
+      ],
+      "zh": "罷黜；驅逐",
+      "ipa_uk": "/aʊst/",
+      "ipa_us": "/aʊst/",
+      "en_ex": "A majority of lawmakers voted to oust the veteran leader amid an escalating parliamentary dispute over constitutional integrity.",
+      "zh_ex": "在一場關於憲政體制的議會爭端升級之際，多數議員投票罷黜了這位資深領袖。"
+    },
+    {
+      "word": "subject to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "contingent on",
+        "dependent upon"
+      ],
+      "zh": "取決於；須經……認可",
+      "ipa_uk": "/səbˈdʒekt tuː/",
+      "ipa_us": "/səbˈdʒekt tuː/",
+      "en_ex": "The executive appointment remains strictly subject to legislative confirmation before the official swearing-in ceremony can proceed.",
+      "zh_ex": "該行政任命仍完全取決於立法機關的確認，方可進行正式的就職儀式。"
+    },
+    {
+      "word": "pivotal",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "crucial",
+        "decisive"
+      ],
+      "zh": "關鍵的；舉足輕重的",
+      "ipa_uk": "/ˈpɪv.ə.təl/",
+      "ipa_us": "/ˈpɪv.ə.t̬əl/",
+      "en_ex": "The withdrawal of a pivotal political bloc pushed the coalition government into deep operational and constitutional chaos.",
+      "zh_ex": "一個關鍵政治陣營的退出，令聯合政府陷入了嚴重的運作與憲政混亂。"
+    },
+    {
+      "word": "relinquish",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "8.0",
+      "synonyms": [
+        "surrender",
+        "cede"
+      ],
+      "zh": "放棄；交出（權力或職位）",
+      "ipa_uk": "/rɪˈlɪŋ.kwɪʃ/",
+      "ipa_us": "/rɪˈlɪŋ.kwɪʃ/",
+      "en_ex": "Facing immense political friction, the prime minister decided to relinquish his secondary ministerial post to appease allies.",
+      "zh_ex": "面對巨大的政治摩擦，總理決定交出其兼任的部長職位以安撫盟友。"
+    },
+    {
+      "word": "command",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "wield",
+        "retain"
+      ],
+      "zh": "掌握；擁有（支持或多數）",
+      "ipa_uk": "/kəˈmɑːnd/",
+      "ipa_us": "/kəˈmænd/",
+      "en_ex": "Despite recent resignations, the premier insists his alliance continues to command a working legislative majority.",
+      "zh_ex": "儘管最近有人辭職，總理仍堅稱其執政聯盟繼續在議會掌握有效多數席位。"
+    },
+    {
+      "word": "incensed",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "infuriated",
+        "enraged"
+      ],
+      "zh": "極其憤怒的；被激怒的",
+      "ipa_uk": "/ɪnˈsenst/",
+      "ipa_us": "/ɪnˈsenst/",
+      "en_ex": "Opposition politicians were visibly incensed by allegations that they had engaged in covert attempts to overthrow the government.",
+      "zh_ex": "在野黨政客對指責他們參與密謀推翻政府的言論感到極度憤怒。"
+    },
+    {
+      "word": "dissolve",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "disband",
+        "terminate"
+      ],
+      "zh": "解散（議會或機構）",
+      "ipa_uk": "/dɪˈzɒlv/",
+      "ipa_us": "/dɪˈzɑːlv/",
+      "en_ex": "Party factions demanded that the premier dissolve the federal parliament immediately and call a snap general election.",
+      "zh_ex": "黨派派系要求總理立即解散聯邦議會，並舉行提前大選。"
+    },
+    {
+      "word": "pull out of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "withdraw from",
+        "secede from"
+      ],
+      "zh": "退出；撤離",
+      "ipa_uk": "/pʊl aʊt əv/",
+      "ipa_us": "/pʊl aʊt əv/",
+      "en_ex": "The ruling party's decision to pull out of the coalition pact triggered a severe administrative crisis.",
+      "zh_ex": "該執政黨退出聯盟協議的決定引發了嚴重的行政危機。"
+    },
+    {
+      "word": "mandate",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "authorization",
+        "electoral commission"
+      ],
+      "zh": "民意授權；執政委任",
+      "ipa_uk": "/ˈmæn.deɪt/",
+      "ipa_us": "/ˈmæn.deɪt/",
+      "en_ex": "Critics argued the embattled administration no longer possesses the political mandate required to pursue major constitutional reforms.",
+      "zh_ex": "批評人士指責深陷困境的政府已不再具備推行重大憲政改革所需的政治授權。"
+    },
+    {
+      "word": "compromise",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "endanger",
+        "undermine"
+      ],
+      "zh": "危及；洩露（數據安全）",
+      "ipa_uk": "/ˈkɒm.prə.maɪz/",
+      "ipa_us": "/ˈkɑːm.prə.maɪz/",
+      "en_ex": "Officials assured the public that no confidential banking credentials or passenger passport records were compromised in the cyber incident.",
+      "zh_ex": "官員向公眾保證，在此次網絡事件中，沒有任何機密銀行憑證或乘客護照記錄遭到洩露。"
+    },
+    {
+      "word": "contain",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "restrain",
+        "curb"
+      ],
+      "zh": "遏制；控制（局面或危機）",
+      "ipa_uk": "/kənˈteɪn/",
+      "ipa_us": "/kənˈteɪn/",
+      "en_ex": "The security team initiated emergency protocols immediately to contain the malicious infiltration before core systems suffered damage.",
+      "zh_ex": "安全團隊立即啟動應急協議以遏制惡意滲透，避免核心系統蒙受損害。"
+    },
+    {
+      "word": "be wary of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "be cautious of",
+        "guard against"
+      ],
+      "zh": "對……保持警惕",
+      "ipa_uk": "/bi ˈweə.ri əv/",
+      "ipa_us": "/bi ˈwer.i əv/",
+      "en_ex": "Authorities advised railway passengers to be wary of suspicious links and unexpected payment requests following the digital intrusion.",
+      "zh_ex": "在數字入侵事件發生後，當局建議鐵路乘客對可疑鏈接和意外付款請求保持警惕。"
+    },
+    {
+      "word": "sweeping",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "comprehensive",
+        "far-reaching"
+      ],
+      "zh": "廣泛的；影響深遠的",
+      "ipa_uk": "/ˈswiː.pɪŋ/",
+      "ipa_us": "/ˈswiː.pɪŋ/",
+      "en_ex": "The legislative chamber passed sweeping trade restrictions designed to curtail the transfer of sensitive technologies to foreign competitors.",
+      "zh_ex": "立法機關通過了影響深遠的全面貿易限制，旨在遏制敏感技術向外國競爭對手的轉移。"
+    },
+    {
+      "word": "stem",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "check",
+        "hinder"
+      ],
+      "zh": "阻擋；遏止",
+      "ipa_uk": "/stem/",
+      "ipa_us": "/stem/",
+      "en_ex": "Stricter border audits were established to stem the unauthorized illicit flow of cutting-edge microchips overseas.",
+      "zh_ex": "當局設立了更嚴格的邊境審計，以遏止先進晶片未經授權向境外非法外流。"
+    },
+    {
+      "word": "adversary",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "opponent",
+        "rival"
+      ],
+      "zh": "對手；敵對國",
+      "ipa_uk": "/ˈæd.və.sər.i/",
+      "ipa_us": "/ˈæd.vɚ.ser.i/",
+      "en_ex": "Export controls were tightened to stop critical semiconductor manufacturing capabilities from falling into the hands of foreign adversaries.",
+      "zh_ex": "出口管制被大幅收緊，以防止關鍵半導體製造能力落入外國對手之手。"
+    },
+    {
+      "word": "in the wake of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "following",
+        "subsequent to"
+      ],
+      "zh": "緊隨……之後；作為……的後果",
+      "ipa_uk": "/ɪn ðə weɪk əv/",
+      "ipa_us": "/ɪn ðə weɪk əv/",
+      "en_ex": "Bipartisan support for technology security bills surged in the wake of high-profile corporate controversies and regulatory investigations.",
+      "zh_ex": "在備受矚目的企業爭議及監管調查之後，跨黨派對技術安全法案的支持度大增。"
+    },
+    {
+      "word": "semiconductor",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "microchip",
+        "integrated circuit"
+      ],
+      "zh": "半導體",
+      "ipa_uk": "/ˌsem.i.kənˈdʌk.tər/",
+      "ipa_us": "/ˌsem.i.kənˈdʌk.tɚ/",
+      "en_ex": "Global supply chains remain highly dependent on the timely fabrication and distribution of advanced semiconductor materials.",
+      "zh_ex": "全球供應鏈依然高度依賴先進半導體材料的適時製造與分配。"
+    },
+    {
+      "word": "under fire",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "under criticism",
+        "facing backlash"
+      ],
+      "zh": "飽受批評；面臨指責",
+      "ipa_uk": "/ˈʌn.dər faɪər/",
+      "ipa_us": "/ˈʌn.dɚ faɪr/",
+      "en_ex": "The cabinet secretary came under fire during the hearing after deflecting accountability for systemic enforcement failures.",
+      "zh_ex": "內閣部長在聽證會上因推卸體制性執法失敗的責任而飽受輿論批評。"
+    },
+    {
+      "word": "unveil",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 8,
+      "band": "7.0",
+      "synonyms": [
+        "disclose",
+        "expose"
+      ],
+      "zh": "揭示；公佈",
+      "ipa_uk": "/ʌnˈveɪl/",
+      "ipa_us": "/ʌnˈveɪl/",
+      "en_ex": "Congressional inquiries unveiled deep-seated systemic deficiencies in tracking where high-end processing hardware eventually ended up.",
+      "zh_ex": "國會調查揭示了在追蹤高端處理器硬件最終流向方面存在的深層制度缺陷。"
+    },
+    {
+      "word": "resolute",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "unwavering",
+        "determined"
+      ],
+      "zh": "堅定不移的；堅決的",
+      "ipa_uk": "/ˈrez.ə.luːt/",
+      "ipa_us": "/ˈrez.ə.luːt/",
+      "en_ex": "Diplomats reiterated their resolute opposition to unilateral economic sanctions, vowing to defend corporate commercial rights vigorously.",
+      "zh_ex": "外交官重申了堅決反對單邊經濟制裁的立場，誓言堅定捍衛企業的商業權益。"
+    },
+    {
+      "word": "sovereignty",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "supremacy",
+        "jurisdiction"
+      ],
+      "zh": "主權",
+      "ipa_uk": "/ˈsɒv.rɪn.ti/",
+      "ipa_us": "/ˈsɑːv.rən.ti/",
+      "en_ex": "The administration reaffirmed its unyielding obligation to protect national sovereignty and industrial development against external intrusions.",
+      "zh_ex": "政府重申了保護國家主權和產業發展免受外部侵犯的堅定義務。"
+    },
+    {
+      "word": "petty",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "trivial",
+        "frivolous"
+      ],
+      "zh": "瑣碎的；微不足道的；心胸狹窄的",
+      "ipa_uk": "/ˈpet.i/",
+      "ipa_us": "/ˈpet̬.i/",
+      "en_ex": "Local council members condemned the unilateral geographical decree as a petty political distraction lacking genuine public benefit.",
+      "zh_ex": "地方議員譴責這項單方面的地理命名法令是心胸狹隘、毫無公眾利益的政治喧囂。"
+    },
+    {
+      "word": "nullify",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "invalidate",
+        "annul"
+      ],
+      "zh": "使無效；廢除",
+      "ipa_uk": "/ˈnʌl.ɪ.faɪ/",
+      "ipa_us": "/ˈnʌl.ə.faɪ/",
+      "en_ex": "The municipal lawsuit asked the district court to nullify the presidential directive for circumventing statutory consultation processes.",
+      "zh_ex": "市政訴訟請求地方法院廢除該總統行政令，因其規避了法定公眾諮詢程序。"
+    },
+    {
+      "word": "hypothermia",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "severe chill",
+        "low core temperature"
+      ],
+      "zh": "體溫過低；低體溫症",
+      "ipa_uk": "/ˌhaɪ.pəˈθɜː.mi.ə/",
+      "ipa_us": "/ˌhaɪ.poʊˈθɝː.mi.ə/",
+      "en_ex": "Humanitarian doctors reported that multiple displaced infants succumbed to hypothermia amid harsh winter rains and roofless conditions.",
+      "zh_ex": "人道救援醫生報告稱，在嚴冬陰雨和無家可歸的環境下，多名流離失所的嬰兒死於低體溫症。"
+    },
+    {
+      "word": "inflammatory",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "provocative",
+        "incendiary"
+      ],
+      "zh": "煽動性的；挑釁的",
+      "ipa_uk": "/ɪnˈflæm.ə.tər.i/",
+      "ipa_us": "/ɪnˈflæm.ə.tɔːr.i/",
+      "en_ex": "Community leaders condemned the inflammatory rhetoric spreading across social media, warning it would inevitably incite ethnic confrontation.",
+      "zh_ex": "社區領袖譴責社交媒體上肆虐的煽動性言論，警告其勢必會引發族群對立。"
+    },
+    {
+      "word": "in droves",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "in large numbers",
+        "en masse"
+      ],
+      "zh": "成群結隊地；大批大批地",
+      "ipa_uk": "/ɪn drəʊvz/",
+      "ipa_us": "/ɪn droʊvz/",
+      "en_ex": "Voters turned up at polling stations in droves to express deep dissatisfaction with prevailing economic and social conditions.",
+      "zh_ex": "選民大批成群湧向各投票站，對當前經濟與社會現狀表達深切不滿。"
+    },
+    {
+      "word": "rubble",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "debris",
+        "wreckage"
+      ],
+      "zh": "瓦礫；碎石廢墟",
+      "ipa_uk": "/ˈrʌb.əl/",
+      "ipa_us": "/ˈrʌb.əl/",
+      "en_ex": "Distressed survivors scoured through smoking rubble to retrieve basic clothing and remaining blankets after the devastating strike.",
+      "zh_ex": "在毀滅性打擊過後，悲痛的倖存者在冒煙的瓦礫堆中翻找僅存的衣服和毛毯。"
+    },
+    {
+      "word": "preside over",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "officiate at",
+        "chair"
+      ],
+      "zh": "主持（儀式、會議等）",
+      "ipa_uk": "/prɪˈzaɪd ˈəʊ.vər/",
+      "ipa_us": "/prɪˈzaɪd ˈoʊ.vɚ/",
+      "en_ex": "The religious dignitary arrived to preside over the festive liturgical service and console suffering congregants.",
+      "zh_ex": "宗教顯要抵達現場主持節日禮拜儀式，並慰問受苦的教眾。"
+    },
+    {
+      "word": "catastrophic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "disastrous",
+        "calamitous"
+      ],
+      "zh": "災難性的；毀滅性的",
+      "ipa_uk": "/ˌkæt.əˈstrɒf.ɪk/",
+      "ipa_us": "/ˌkæt̬.əˈstrɑː.fɪk/",
+      "en_ex": "Aid agencies warned that civilian displacement has reached catastrophic proportions, lacking the barest medical and sanitary provisions.",
+      "zh_ex": "援助機構警告稱，平民流離失所的困境已達到災難性的程度，極度缺乏最基礎的醫療與衛生保障。"
+    },
+    {
+      "word": "confluence",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "8.0",
+      "synonyms": [
+        "convergence",
+        "merging"
+      ],
+      "zh": "匯聚；融合",
+      "ipa_uk": "/ˈkɒn.fluː.əns/",
+      "ipa_us": "/ˈkɑːn.fluː.əns/",
+      "en_ex": "The ambitious educational blueprint envisions a confluence of administrative resources to cultivate higher standards of academic excellence.",
+      "zh_ex": "這份宏大的教育藍圖設想了行政資源的匯聚與融合，以培育更高水準的學術卓越。"
+    },
+    {
+      "word": "in tandem",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "in conjunction",
+        "concurrently"
+      ],
+      "zh": "協同地；並行地",
+      "ipa_uk": "/ɪn ˈtæn.dəm/",
+      "ipa_us": "/ɪn ˈtæn.dəm/",
+      "en_ex": "Under the new framework, the two school campuses will operate in tandem while sharing curricula and teaching staff.",
+      "zh_ex": "在全新架構下，兩個校區將協同並行運作，同時共享課程教材與師資。"
+    },
+    {
+      "word": "enrollment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "6.5",
+      "synonyms": [
+        "matriculation",
+        "admissions"
+      ],
+      "zh": "入學人數；註冊率",
+      "ipa_uk": "/ɪnˈrəʊl.mənt/",
+      "ipa_us": "/ɪnˈroʊl.mənt/",
+      "en_ex": "Elementary institutions facing dwindling student enrollment were encouraged to consider voluntary strategic consolidation schemes.",
+      "zh_ex": "面臨生源與入學人數不斷減少的小學校舍，獲鼓勵考慮參與自願性的策略整合方案。"
+    },
+    {
+      "word": "wield",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "brandish",
+        "flourish"
+      ],
+      "zh": "揮舞（武器等）；握持",
+      "ipa_uk": "/wiːld/",
+      "ipa_us": "/wiːld/",
+      "en_ex": "Shoppers panicked when rumors spread that an agitated individual was seen wielding a sharp bladed weapon inside the arcade.",
+      "zh_ex": "當商場內傳出有情緒激動的人揮舞鋒利刀刃武器的傳言時，購物民眾頓時陷入恐慌。"
+    },
+    {
+      "word": "flee",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "escape",
+        "evacuate"
+      ],
+      "zh": "逃離；逃竄",
+      "ipa_uk": "/fliː/",
+      "ipa_us": "/fliː/",
+      "en_ex": "Crowds of terrified commuters rushed down the moving escalators trying desperately to flee the perceived violent danger.",
+      "zh_ex": "成群受驚的通勤乘客拼命衝下扶手電梯，試圖逃離潛在的暴力危險。"
+    },
+    {
+      "word": "recoup",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "recover",
+        "reimburse"
+      ],
+      "zh": "收回（成本）；彌補（損失）",
+      "ipa_uk": "/rɪˈkuːp/",
+      "ipa_us": "/rɪˈkuːp/",
+      "en_ex": "Merchants hope the influx of holiday shoppers over the upcoming long weekend will help recoup their initial exhibition investments.",
+      "zh_ex": "商家希望即將到來的長假期假日人流能有助於收回前期的參展投資成本。"
+    },
+    {
+      "word": "pick up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "6.5",
+      "synonyms": [
+        "revive",
+        "rebound"
+      ],
+      "zh": "好轉；回升",
+      "ipa_uk": "/pɪk ʌp/",
+      "ipa_us": "/pɪk ʌp/",
+      "en_ex": "Economists predict that domestic consumer spending will pick up substantially once festive holiday activities get underway.",
+      "zh_ex": "經濟學家預測，一旦節日慶祝活動全面展開，本地消費支出將會顯著回升。"
+    },
+    {
+      "word": "undeterred",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "unfazed",
+        "undaunted"
+      ],
+      "zh": "未受阻撓的；不畏艱險的",
+      "ipa_uk": "/ˌʌn.dɪˈtɜːd/",
+      "ipa_us": "/ˌʌn.dɪˈtɝːd/",
+      "en_ex": "Undeterred by the sub-zero chill, thousands of persistent visitors gathered along the harbor promenade to enjoy winter celebrations.",
+      "zh_ex": "市民不懼刺骨嚴寒，數以千計的人群齊聚海濱長廊，盡情享受冬季慶典。"
+    }
+  ]
+}
