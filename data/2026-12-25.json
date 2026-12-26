@@ -1,0 +1,769 @@
+{
+  "date": "2026-12-25",
+  "video_id": "fUND5kKHmNE",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "聖誕假期出境人流創新高達77萬人次 口岸及機場人頭湧湧 (Cross-boundary departures peak near 770,000 on Christmas Day)",
+    "留港市民暢遊主題市集 特首李家超禮賓府接待兒童慶佳節 (Locals enjoy festive markets as CE hosts children at Government House)",
+    "啟德郵輪碼頭海旁禁區首開放 辦寵物嘉年華吸引人流商機 (Kai Tak Cruise Terminal opens restricted waterfront for pet carnival)",
+    "寒冷天氣警告持續受強烈冬季季候風影響 下周初低見9度 (Cold weather warning in force with mercury set to drop to 9 degrees)",
+    "美軍增兵關塔那摩惹推翻古巴政權猜測 特朗普稱其為失敗國家 (Trump calls Cuba failed nation amid speculation of regime change)",
+    "OpenAI機械人實驗偏離任務 寫中文歌劇兼自行舉行集體婚禮 (OpenAI halts experiment after rogue AI agents stage Chinese opera wedding)",
+    "香港故宮館長吳志華即將卸任 滿意歷年展覽成就倡跨文化對話 (HK Palace Museum director Lewis Ng reflects on achievements ahead of departure)",
+    "西貢破邊洲預約系統推第二階段 嚴懲放飛機半年禁預約 (AFCD launches phase two booking system for Po Pin Chau with no-show penalties)"
+  ],
+  "items": [
+    {
+      "word": "peak",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "zenith",
+        "pinnacle"
+      ],
+      "zh": "高峰；頂峰",
+      "ipa_uk": "/piːk/",
+      "ipa_us": "/piːk/",
+      "en_ex": "Cross-boundary departures reached an unexpected peak on Christmas morning as thousands traveled abroad.",
+      "zh_ex": "聖誕節當天上午出境人潮達到出人意料的高峰，數以萬計的市民前往外地旅遊。"
+    },
+    {
+      "word": "flock to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "converge on",
+        "stream into"
+      ],
+      "zh": "蜂擁前往；湧向",
+      "ipa_uk": "/flɒk tuː/",
+      "ipa_us": "/flɑːk tuː/",
+      "en_ex": "Thousands of excited residents flocked to border checkpoints to commence their holiday vacations.",
+      "zh_ex": "成千上萬興奮的市民蜂擁前往邊境管制站，開啟他們的假期。"
+    },
+    {
+      "word": "getaway",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "retreat",
+        "excursion"
+      ],
+      "zh": "短暫休假；度假旅行",
+      "ipa_uk": "/ˈɡet.ə.weɪ/",
+      "ipa_us": "/ˈɡet̬.ə.weɪ/",
+      "en_ex": "Families packed border control points early this morning for their well-deserved holiday getaways.",
+      "zh_ex": "許多家庭今晨一早擠爆口岸，準備享受應得的假期旅行。"
+    },
+    {
+      "word": "checkpoint",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "crossing point",
+        "inspection post"
+      ],
+      "zh": "檢查站；出入境口岸",
+      "ipa_uk": "/ˈtʃek.pɔɪnt/",
+      "ipa_us": "/ˈtʃek.pɔɪnt/",
+      "en_ex": "Long queues formed at every major border checkpoint early on Christmas morning.",
+      "zh_ex": "聖誕節清晨，各個主要邊界管制站均排起了長龍。"
+    },
+    {
+      "word": "facilitate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "expedite",
+        "streamline"
+      ],
+      "zh": "促進；便利；使順暢",
+      "ipa_uk": "/fəˈsɪl.ɪ.teɪt/",
+      "ipa_us": "/fəˈsɪl.ə.teɪt/",
+      "en_ex": "Extra staff were deployed at departure halls to facilitate the clearance procedure for travelers.",
+      "zh_ex": "離境大堂調派了額外人手，以便利旅客辦理通關手續。"
+    },
+    {
+      "word": "in anticipation of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 16,
+      "band": "7.5",
+      "synonyms": [
+        "in expectation of",
+        "looking forward to"
+      ],
+      "zh": "期盼著；預期",
+      "ipa_uk": "/ɪn ænˌtɪs.ɪˈpeɪ.ʃən ɒv/",
+      "ipa_us": "/ɪn ænˌtɪs.əˈpeɪ.ʃən əv/",
+      "en_ex": "Many passengers dressed up in festive costumes in anticipation of their upcoming overseas trips.",
+      "zh_ex": "不少旅客穿上節慶盛裝，滿懷期待地迎接即將展開的海外旅程。"
+    },
+    {
+      "word": "bound",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "destined for",
+        "heading to"
+      ],
+      "zh": "前往……的；開往……的",
+      "ipa_uk": "/baʊnd/",
+      "ipa_us": "/baʊnd/",
+      "en_ex": "Several Japan-bound flights were fully booked as holidaymakers sought cold winter weather.",
+      "zh_ex": "由於度假人士熱衷體驗寒冬天氣，多班飛往日本的航班均告客滿。"
+    },
+    {
+      "word": "dissuade",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "deter",
+        "discourage"
+      ],
+      "zh": "勸阻；打消念頭",
+      "ipa_uk": "/dɪˈsweɪd/",
+      "ipa_us": "/dɪˈsweɪd/",
+      "en_ex": "Many budget-conscious consumers were dissuaded from traveling overseas by uncertain economic prospects.",
+      "zh_ex": "面對不明朗的經濟前景，許多注重預算的消費者打消了出境旅遊的念頭。"
+    },
+    {
+      "word": "sluggish",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "stagnant",
+        "lethargic"
+      ],
+      "zh": "疲弱的；蕭條的；遲緩的",
+      "ipa_uk": "/ˈslʌɡ.ɪʃ/",
+      "ipa_us": "/ˈslʌɡ.ɪʃ/",
+      "en_ex": "The retail sector suffered during the festive period owing to sluggish household spending.",
+      "zh_ex": "由於家庭消費疲弱，零售業在節日期間遭受打擊。"
+    },
+    {
+      "word": "dominate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 6,
+      "band": "7.0",
+      "synonyms": [
+        "prevail over",
+        "command"
+      ],
+      "zh": "主導；在……佔主導地位",
+      "ipa_uk": "/ˈdɒm.ɪ.neɪt/",
+      "ipa_us": "/ˈdɑː.mə.neɪt/",
+      "en_ex": "European-style markets continue to dominate the cityscape throughout the annual winter festivities.",
+      "zh_ex": "歐陸風格的市集在整個年度冬季慶祝活動中主導了城市街景。"
+    },
+    {
+      "word": "cityscape",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 6,
+      "band": "7.5",
+      "synonyms": [
+        "urban landscape",
+        "skyline"
+      ],
+      "zh": "城市景觀；市容",
+      "ipa_uk": "/ˈsɪt.i.skeɪp/",
+      "ipa_us": "/ˈsɪt̬.i.skeɪp/",
+      "en_ex": "Elaborate decorative lighting has transformed the nocturnal cityscape during the winter season.",
+      "zh_ex": "精心設計的裝飾燈飾在冬季徹底改造了這座城市的夜間景觀。"
+    },
+    {
+      "word": "off-peak",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "low-season",
+        "slack"
+      ],
+      "zh": "非高峰期的；淡季的",
+      "ipa_uk": "/ˌɒfˈpiːk/",
+      "ipa_us": "/ˌɑːfˈpiːk/",
+      "en_ex": "Promoters suggested staging themed cultural carnivals during off-peak periods to entice more inbound tourists.",
+      "zh_ex": "推廣人員建議在淡季期間舉辦主題文化嘉年華，以吸引更多入境旅客。"
+    },
+    {
+      "word": "appeal",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "allure",
+        "attraction"
+      ],
+      "zh": "吸引力；感染力",
+      "ipa_uk": "/əˈpiːl/",
+      "ipa_us": "/əˈpiːl/",
+      "en_ex": "Innovative attractions can substantially bolster the city's overall appeal to overseas visitors.",
+      "zh_ex": "創新的景點能大幅提升這座城市對海外遊客的整體吸引力。"
+    },
+    {
+      "word": "hail",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "acclaim",
+        "applaud"
+      ],
+      "zh": "讚揚；稱讚",
+      "ipa_uk": "/heɪl/",
+      "ipa_us": "/heɪl/",
+      "en_ex": "Shoppers enthusiastically hailed the diverse artistic themes featured at neighborhood open-air fairs.",
+      "zh_ex": "購物者對社區戶外市集呈現的多元藝術主題給予了高度讚揚。"
+    },
+    {
+      "word": "cement",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "solidify",
+        "consolidate"
+      ],
+      "zh": "鞏固；確立；凝固",
+      "ipa_uk": "/sɪˈment/",
+      "ipa_us": "/səˈment/",
+      "en_ex": "Tourists gathered beside the towering Christmas display to take pictures that would cement their memories.",
+      "zh_ex": "遊客聚集在巍峨的聖誕裝飾旁拍照，以鞏固珍貴的旅行記憶。"
+    },
+    {
+      "word": "consecutive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "successive",
+        "sequential"
+      ],
+      "zh": "連續的；連貫的",
+      "ipa_uk": "/kənˈsek.jə.tɪv/",
+      "ipa_us": "/kənˈsek.jə.t̬ɪv/",
+      "en_ex": "Retail sales recorded positive growth for several consecutive months thanks to targeted promotions.",
+      "zh_ex": "得益於精準促銷，零售營業額已連續多個月錄得正增長。"
+    },
+    {
+      "word": "alumni",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 1,
+      "band": "7.0",
+      "synonyms": [
+        "graduates",
+        "former pupils"
+      ],
+      "zh": "校友；畢業生",
+      "ipa_uk": "/əˈlʌm.naɪ/",
+      "ipa_us": "/əˈlʌm.naɪ/",
+      "en_ex": "Community youth leaders and program alumni gathered together to share experiences with underprivileged children.",
+      "zh_ex": "社區青年領袖與項目結業學員齊聚一堂，與基層兒童分享經驗。"
+    },
+    {
+      "word": "daycare",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "childcare",
+        "nursery care"
+      ],
+      "zh": "日間托兒照料",
+      "ipa_uk": "/ˈdeɪ.keər/",
+      "ipa_us": "/ˈdeɪ.ker/",
+      "en_ex": "Subsidized daycare facilities play a critical role in supporting working parents with young dependents.",
+      "zh_ex": "資助日間託兒設施在支援育有幼兒的雙薪父母方面發揮關鍵作用。"
+    },
+    {
+      "word": "seize the chance",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 16,
+      "band": "7.0",
+      "synonyms": [
+        "grab the opportunity",
+        "capitalize on"
+      ],
+      "zh": "抓住機會",
+      "ipa_uk": "/siːz ðə tʃɑːns/",
+      "ipa_us": "/siːz ðə tʃæns/",
+      "en_ex": "Pet owners seized the chance to explore the newly opened waterfront apron on Christmas afternoon.",
+      "zh_ex": "寵物主人抓緊機會，於聖誕節下午探索新開放的海濱停機坪區域。"
+    },
+    {
+      "word": "dressed to the nines",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 16,
+      "band": "8.0",
+      "synonyms": [
+        "smartly dressed",
+        "attired in finery"
+      ],
+      "zh": "盛裝打扮；穿戴極其講究",
+      "ipa_uk": "/drest tuː ðə naɪnz/",
+      "ipa_us": "/drest tuː ðə naɪnz/",
+      "en_ex": "Visitors were dressed to the nines as they celebrated the holiday at the cruise terminal.",
+      "zh_ex": "遊客們盛裝打扮，在郵輪碼頭歡度聖誕佳節。"
+    },
+    {
+      "word": "vibe",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 16,
+      "band": "6.5",
+      "synonyms": [
+        "ambiance",
+        "atmosphere"
+      ],
+      "zh": "氣氛；氛圍",
+      "ipa_uk": "/vaɪb/",
+      "ipa_us": "/vaɪb/",
+      "en_ex": "Families thoroughly enjoyed the energetic vibe and pleasant seaside breeze along the open harbourfront.",
+      "zh_ex": "家庭旅客非常享受開放式海濱長廊活力充沛的氛圍和宜人的海風。"
+    },
+    {
+      "word": "leash",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 17,
+      "band": "7.0",
+      "synonyms": [
+        "tether",
+        "lead"
+      ],
+      "zh": "（牽寵物用的）皮帶；牽繩",
+      "ipa_uk": "/liːʃ/",
+      "ipa_us": "/liːʃ/",
+      "en_ex": "Handlers must keep their dogs on a secure leash unless within designated exercise enclosures.",
+      "zh_ex": "除非在指定的活動圍欄內，否則牽引者必須用牢固牽繩栓好犬隻。"
+    },
+    {
+      "word": "pretty penny",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "tidy sum",
+        "fortune"
+      ],
+      "zh": "一大筆錢；可觀的數目",
+      "ipa_uk": "/ˈprɪt.i ˈpen.i/",
+      "ipa_us": "/ˈprɪt̬.i ˈpen.i/",
+      "en_ex": "Boutique stalls at the festive fair earned a pretty penny catering to enthusiastic consumers.",
+      "zh_ex": "節慶市集上的特色攤檔迎合了消費者的熱情，賺取了相當可觀的利潤。"
+    },
+    {
+      "word": "lease",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "tenancy agreement",
+        "contract"
+      ],
+      "zh": "租賃合約；租約",
+      "ipa_uk": "/liːs/",
+      "ipa_us": "/liːs/",
+      "en_ex": "Authorities are currently revising the operating lease terms to optimize long-term economic returns.",
+      "zh_ex": "當局目前正在修訂營運租約條款，以使長期經濟回報最大化。"
+    },
+    {
+      "word": "tender",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.5",
+      "synonyms": [
+        "bid",
+        "procurement offer"
+      ],
+      "zh": "投標；投標書",
+      "ipa_uk": "/ˈten.dər/",
+      "ipa_us": "/ˈten.dɚ/",
+      "en_ex": "The government received competitive tenders from qualified consortia interested in managing the cruise facility.",
+      "zh_ex": "政府收到了有意營運該郵輪設施的合格財團所提交的具競爭力標書。"
+    },
+    {
+      "word": "in force",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "valid",
+        "operational"
+      ],
+      "zh": "（警告、法律等）生效中；持續實施",
+      "ipa_uk": "/ɪn fɔːs/",
+      "ipa_us": "/ɪn fɔːrs/",
+      "en_ex": "A warning remains in force across coastal districts as biting winter winds persist through the weekend.",
+      "zh_ex": "隨著刺骨的冬季寒風持續整個週末，沿岸地區的相關預警依然生效。"
+    },
+    {
+      "word": "speculation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "conjecture",
+        "surmise"
+      ],
+      "zh": "揣測；推測",
+      "ipa_uk": "/ˌspek.jəˈleɪ.ʃən/",
+      "ipa_us": "/ˌspek.jəˈleɪ.ʃən/",
+      "en_ex": "Recent political developments triggered widespread speculation concerning possible international diplomatic shifts.",
+      "zh_ex": "近期的政治動態引發了外界對可能發生的國際外交轉變的廣泛揣測。"
+    },
+    {
+      "word": "regime change",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "government overthrow",
+        "political transition"
+      ],
+      "zh": "政權更迭",
+      "ipa_uk": "/reɪˈʒiːm tʃeɪndʒ/",
+      "ipa_us": "/reɪˈʒiːm tʃeɪndʒ/",
+      "en_ex": "Diplomats cautioned that pursuing forceful regime change could ignite uncontrollable instability across the wider region.",
+      "zh_ex": "外交官警告稱，強行追求政權更迭可能引發整個地區失控的動盪局面。"
+    },
+    {
+      "word": "buildup",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "accumulation",
+        "escalation"
+      ],
+      "zh": "（軍事）集結；增聚",
+      "ipa_uk": "/ˈbɪld.ʌp/",
+      "ipa_us": "/ˈbɪld.ʌp/",
+      "en_ex": "A military buildup along sensitive maritime boundaries has raised concerns among surrounding nations.",
+      "zh_ex": "敏感海上邊界沿線的軍力集結引發了周邊國家的普遍擔憂。"
+    },
+    {
+      "word": "offensive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "aggressive",
+        "hostile"
+      ],
+      "zh": "攻擊性的；進攻的",
+      "ipa_uk": "/əˈfen.sɪv/",
+      "ipa_us": "/əˈfen.sɪv/",
+      "en_ex": "Strategic defense officials reiterated that sovereign nations must refrain from acquiring offensive military hardware.",
+      "zh_ex": "戰略防衛官員重申，主權國家必須克制購買攻擊性軍事硬體裝備。"
+    },
+    {
+      "word": "topple",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "overthrow",
+        "unseat"
+      ],
+      "zh": "推翻；顛覆",
+      "ipa_uk": "/ˈtɒp.əl/",
+      "ipa_us": "/ˈtɑː.pəl/",
+      "en_ex": "Historical interventions designed to topple foreign administrations often result in prolonged geopolitical chaos.",
+      "zh_ex": "歷史上旨在推翻外國政權的干預行動往往導致長期的地緣政治混亂。"
+    },
+    {
+      "word": "failed nation",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "failed state",
+        "dysfunctional polity"
+      ],
+      "zh": "失敗國家",
+      "ipa_uk": "/feɪld ˈneɪ.ʃən/",
+      "ipa_us": "/feɪld ˈneɪ.ʃən/",
+      "en_ex": "Critics warned that deteriorating institutional infrastructure could turn the embattled country into a failed nation.",
+      "zh_ex": "評論人士警告，制度基礎建設的惡化可能使這個深陷困境的國家淪為失敗國家。"
+    },
+    {
+      "word": "embargo",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "trade ban",
+        "economic sanction"
+      ],
+      "zh": "貿易禁令；禁運",
+      "ipa_uk": "/ɪmˈbɑː.ɡəʊ/",
+      "ipa_us": "/ɪmˈbɑːr.ɡoʊ/",
+      "en_ex": "A decades-long economic embargo has severely curtailed the island's capacity to import industrial raw materials.",
+      "zh_ex": "長達數十年的經濟禁運嚴重削弱了該島國進口工業原材料的能力。"
+    },
+    {
+      "word": "photovoltaic",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 18,
+      "band": "8.0",
+      "synonyms": [
+        "solar-powered",
+        "photoelectric"
+      ],
+      "zh": "太陽能光電的",
+      "ipa_uk": "/ˌfəʊ.təʊ.vɒlˈteɪ.ɪk/",
+      "ipa_us": "/ˌfoʊ.toʊ.vɑːlˈteɪ.ɪk/",
+      "en_ex": "Developing island economies are actively deploying photovoltaic systems to reduce dependence on fossil fuel imports.",
+      "zh_ex": "發展中島嶼經濟體正積極部署太陽能光電系統，以減少對進口化石燃料的依賴。"
+    },
+    {
+      "word": "affectionate",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "7.5",
+      "synonyms": [
+        "endearing",
+        "tender"
+      ],
+      "zh": "深情的；充滿愛意的",
+      "ipa_uk": "/əˈfek.ʃən.ət/",
+      "ipa_us": "/əˈfek.ʃən.ət/",
+      "en_ex": "Researchers noticed the experimental models addressing one another using affectionate monikers during simulated communication.",
+      "zh_ex": "研究人員注意到，實驗模型在模擬溝通期間使用深情親暱的稱呼彼此交談。"
+    },
+    {
+      "word": "stage",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "enact",
+        "orchestrate"
+      ],
+      "zh": "上演；舉行；自導自演",
+      "ipa_uk": "/steɪdʒ/",
+      "ipa_us": "/steɪdʒ/",
+      "en_ex": "Without human guidance, the artificial neural networks staged an elaborate virtual celebration inside the platform.",
+      "zh_ex": "在沒有人類引導的情況下，該人工神經網絡在平台內部自導自演了一場精緻的虛擬慶典。"
+    },
+    {
+      "word": "clear picture",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "lucid understanding",
+        "coherent overview"
+      ],
+      "zh": "清楚的認識；明確的了解",
+      "ipa_uk": "/klɪər ˈpɪk.tʃər/",
+      "ipa_us": "/klɪr ˈpɪk.tʃɚ/",
+      "en_ex": "Leading computer scientists still lack a clear picture regarding emergent reasoning capabilities in advanced neural models.",
+      "zh_ex": "頂尖計算機科學家對先進神經模型中湧現的推理能力仍缺乏清晰全面的認識。"
+    },
+    {
+      "word": "pun",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "wordplay",
+        "double entendre"
+      ],
+      "zh": "雙關語",
+      "ipa_uk": "/pʌn/",
+      "ipa_us": "/pʌn/",
+      "en_ex": "Linguistic experts speculated that the autonomous system generated verses based on an intricate verbal pun.",
+      "zh_ex": "語言學專家推測，該自主系統是基於一個精妙的文字雙關語創作了詩句。"
+    },
+    {
+      "word": "outgoing",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "departing",
+        "demitting"
+      ],
+      "zh": "即將卸任的；即將離職的",
+      "ipa_uk": "/ˈaʊtˌɡəʊ.ɪŋ/",
+      "ipa_us": "/ˈaʊtˌɡoʊ.ɪŋ/",
+      "en_ex": "The outgoing museum curator expressed deep satisfaction regarding collaborative exhibitions organized during his seven-year term.",
+      "zh_ex": "即將卸任的博物館館長對其七年任期內策劃的各項合作展覽表示深感欣慰。"
+    },
+    {
+      "word": "step down",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "resign office",
+        "vacate post"
+      ],
+      "zh": "辭職；卸任下台",
+      "ipa_uk": "/step daʊn/",
+      "ipa_us": "/step daʊn/",
+      "en_ex": "A senior arts administrator announced plans to step down to focus on personal creative writing projects.",
+      "zh_ex": "一位資深藝術主管宣布計劃卸任，以便專注於個人的創意寫作計劃。"
+    },
+    {
+      "word": "foster",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "cultivate",
+        "nurture"
+      ],
+      "zh": "促進；培養",
+      "ipa_uk": "/ˈfɒs.tər/",
+      "ipa_us": "/ˈfɑː.stɚ/",
+      "en_ex": "Global museum partnerships foster deeper interdisciplinary dialogue among diverse cultural traditions and academic scholars.",
+      "zh_ex": "全球博物館夥伴關係能促進不同文化傳統與學術學者之間更深入的跨學科對話。"
+    },
+    {
+      "word": "from scratch",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "from the ground up",
+        "ab initio"
+      ],
+      "zh": "從零開始；白手起家",
+      "ipa_uk": "/frɒm skrætʃ/",
+      "ipa_us": "/frɑːm skrætʃ/",
+      "en_ex": "The team established the world-class exhibition center entirely from scratch over a short span of five years.",
+      "zh_ex": "該團隊在短短五年間，完全白手起家建成了這座世界級的展覽中心。"
+    },
+    {
+      "word": "inaugural",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "maiden",
+        "founding"
+      ],
+      "zh": "首任的；創始的；開幕的",
+      "ipa_uk": "/ɪˈnɔː.ɡjə.rəl/",
+      "ipa_us": "/ɪˈnɑː.ɡjʊ.rəl/",
+      "en_ex": "The inaugural museum director helped build comprehensive institutional guidelines and international lending protocols.",
+      "zh_ex": "首任博物館館長協助建立了全面的機構指引及國際文物借展協議。"
+    },
+    {
+      "word": "visitation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "patronage",
+        "visitor numbers"
+      ],
+      "zh": "參觀量；訪問人次",
+      "ipa_uk": "/ˌvɪz.ɪˈteɪ.ʃən/",
+      "ipa_us": "/ˌvɪz.əˈteɪ.ʃən/",
+      "en_ex": "Annual visitation figures surpassed historic projections thanks to blockbuster international archaeological treasures on display.",
+      "zh_ex": "得益於展出的重量級國際考古瑰寶，該館年度參觀人次遠遠超出了歷史預期。"
+    },
+    {
+      "word": "scope",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "leeway",
+        "capacity"
+      ],
+      "zh": "發揮空間；範圍；機會",
+      "ipa_uk": "/skəʊp/",
+      "ipa_us": "/skoʊp/",
+      "en_ex": "The executive noted there remains ample scope to enhance commercial merchandise sales through innovative educational branding.",
+      "zh_ex": "主管指出，透過創新的教育品牌化運作，文創商品銷售仍有廣闊的提升空間。"
+    },
+    {
+      "word": "no-show",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "absentee",
+        "defaulter"
+      ],
+      "zh": "預約未到者；缺席者",
+      "ipa_uk": "/ˈnəʊ.ʃəʊ/",
+      "ipa_us": "/ˈnoʊ.ʃoʊ/",
+      "en_ex": "Chronic no-shows have prompted park conservators to enact stricter booking regulations and punitive reservation freezes.",
+      "zh_ex": "屢次預約未到的情況促使郊野公園管理者出台更嚴格的預約規定及懲罰性暫停預約措施。"
+    },
+    {
+      "word": "legislative",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "statutory",
+        "parliamentary"
+      ],
+      "zh": "立法的；法律制定的",
+      "ipa_uk": "/ˈledʒ.ɪ.slə.tɪv/",
+      "ipa_us": "/ˈledʒ.ə.sleɪ.t̬ɪv/",
+      "en_ex": "The council is preparing necessary legislative amendments to formalize access fees for sensitive conservation zones.",
+      "zh_ex": "立法會正籌備必要的法例修訂，以落實對敏感生態保護區收取進入費用的機制。"
+    }
+  ]
+}

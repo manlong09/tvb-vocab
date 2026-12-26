@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-24",
+  "video_id": "G_bLkYgZ1Ak",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "平安夜跨境客流暢旺 旅客及市民熱烈感受聖誕氣氛 (Festive crowds pack Hong Kong as cross-boundary travel surges on Christmas Eve)",
+    "消防處呼籲市民節日切勿使用「仙女棒」等發光棒以防引發火警 (Fire department warns against sparklers and atmosphere wands during holidays)",
+    "天文台料強烈冬季季候風抵港 週日市區氣溫跌至9度 (Cold front and winter monsoon to plunge Hong Kong temperatures to 9 degrees on Sunday)",
+    "中美同意延長貿易休戰協議6個月 雙方維持溝通防爭端升級 (China and US agree to extend trade truce by six months to prevent escalation)",
+    "日本前自衛官持刀闖入中國駐日使館 判囚18個月緩刑4年 (Former Japan Self-Defense Force member gets suspended jail term for knife raid on Chinese embassy)",
+    "俄羅斯在聖誕停火前夕猛烈空襲烏克蘭 釀多人死傷引各方譴責 (Russian missile and drone strikes hit Ukraine on eve of holiday ceasefire)",
+    "終院批准初選案11名罪成被告終極上訴 案件明年4月開審 (Court of Final Appeal grants 11 activists in 47 subversion case leave to appeal)",
+    "海關打擊非法進口及售賣受管制減肥針 拘捕7人包括網店顧客 (Customs cracks down on illegal import and sale of controlled slimming injections)"
+  ],
+  "items": [
+    {
+      "word": "project",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "forecast",
+        "estimate"
+      ],
+      "zh": "預測；預計",
+      "ipa_uk": "/prəˈdʒekt/",
+      "ipa_us": "/prəˈdʒekt/",
+      "en_ex": "Authorities project millions of cross-border trips during the busy holiday period across the territory.",
+      "zh_ex": "當局預計在繁忙的假期期間，全港出入境人次將達數百萬。"
+    },
+    {
+      "word": "soak up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "absorb",
+        "immerse in"
+      ],
+      "zh": "盡情體驗；沉浸於（氛圍）",
+      "ipa_uk": "/səʊk ʌp/",
+      "ipa_us": "/soʊk ʌp/",
+      "en_ex": "Many tourists visited the downtown waterfront promenade to soak up the lively festive atmosphere.",
+      "zh_ex": "許多遊客前往市中心海濱長廊，盡情感受熱鬧的節日氣氛。"
+    },
+    {
+      "word": "hike",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "surge",
+        "rise"
+      ],
+      "zh": "大幅調升；猛增",
+      "ipa_uk": "/haɪk/",
+      "ipa_us": "/haɪk/",
+      "en_ex": "Despite a sharp price hike, holiday buffet reservations at premium dining venues sold out rapidly.",
+      "zh_ex": "儘管價格大幅上漲，高檔餐廳的節日自助餐預訂依然迅速售罄。"
+    },
+    {
+      "word": "packed",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 6,
+      "band": "6.5",
+      "synonyms": [
+        "jammed",
+        "crowded"
+      ],
+      "zh": "擠滿的；塞滿人的",
+      "ipa_uk": "/pækt/",
+      "ipa_us": "/pækt/",
+      "en_ex": "The central square was completely packed with festive revelers admiring the giant decorated tree.",
+      "zh_ex": "中心廣場擠滿了前來欣賞巨型裝飾聖誕樹的節日狂歡群眾。"
+    },
+    {
+      "word": "strategic point",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "vantage point",
+        "key location"
+      ],
+      "zh": "有利位置；觀景勝地",
+      "ipa_uk": "/strəˈtiː.dʒɪk pɔɪnt/",
+      "ipa_us": "/strəˈtiː.dʒɪk pɔɪnt/",
+      "en_ex": "Photographers gathered at every strategic point along the harbor to capture the vibrant skyline.",
+      "zh_ex": "攝影愛好者聚集在維港沿岸的各個絕佳位置，拍攝充滿活力的城市天際線。"
+    },
+    {
+      "word": "festive vibe",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.0",
+      "synonyms": [
+        "holiday mood",
+        "jovial ambiance"
+      ],
+      "zh": "節日氣氛；歡慶氛圍",
+      "ipa_uk": "/ˈfes.tɪv vaɪb/",
+      "ipa_us": "/ˈfes.tɪv vaɪb/",
+      "en_ex": "Street performers and holiday lights combined to create an enchanting festive vibe throughout the district.",
+      "zh_ex": "街頭藝人與節日燈飾互相輝映，在整個街區營造出迷人的節慶氛圍。"
+    },
+    {
+      "word": "person in charge",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "manager",
+        "supervisor"
+      ],
+      "zh": "負責人；主管",
+      "ipa_uk": "/ˈpɜː.sən ɪn tʃɑːdʒ/",
+      "ipa_us": "/ˈpɝː.sən ɪn tʃɑːrdʒ/",
+      "en_ex": "The person in charge stated that table reservations were booked fully a week in advance.",
+      "zh_ex": "負責人表示，餐飲訂座早在一週前便已全數額滿。"
+    },
+    {
+      "word": "stretch",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "period",
+        "spell"
+      ],
+      "zh": "連續的一段時間",
+      "ipa_uk": "/stretʃ/",
+      "ipa_us": "/stretʃ/",
+      "en_ex": "Retailers anticipated solid revenue growth over the three-day holiday stretch across the city.",
+      "zh_ex": "零售商預計在全城為期三天的假期期間，營業額將穩步增長。"
+    },
+    {
+      "word": "linger",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 7,
+      "band": "7.5",
+      "synonyms": [
+        "loiter",
+        "remain"
+      ],
+      "zh": "徘徊；流連逗留",
+      "ipa_uk": "/ˈlɪŋ.ɡər/",
+      "ipa_us": "/ˈlɪŋ.ɡɚ/",
+      "en_ex": "Police urged visitors not to linger after taking photos to prevent pedestrian bottlenecks.",
+      "zh_ex": "警方呼籲遊客拍照後切勿流連逗留，以免造成行人通道擁塞。"
+    },
+    {
+      "word": "keep things in order",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "maintain order",
+        "preserve discipline"
+      ],
+      "zh": "維持秩序",
+      "ipa_uk": "/kiːp θɪŋz ɪn ˈɔː.dər/",
+      "ipa_us": "/kiːp θɪŋz ɪn ˈɔːr.dɚ/",
+      "en_ex": "Dozens of officers were deployed to manage the crowds and keep things in order.",
+      "zh_ex": "當局調派了數十名警員疏導人流並維持現場秩序。"
+    },
+    {
+      "word": "hazard",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "peril",
+        "jeopardy"
+      ],
+      "zh": "隱患；危險物",
+      "ipa_uk": "/ˈhæz.əd/",
+      "ipa_us": "/ˈhæz.ɚd/",
+      "en_ex": "Authorities warned that modified pyrotechnic toys pose serious fire hazards in congested areas.",
+      "zh_ex": "當局警告，改裝煙火玩具在擁擠區域會構成嚴重的火災隱患。"
+    },
+    {
+      "word": "nozzle",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.5",
+      "synonyms": [
+        "spout",
+        "orifice"
+      ],
+      "zh": "噴嘴；噴口",
+      "ipa_uk": "/ˈnɒz.əl/",
+      "ipa_us": "/ˈnɑː.zəl/",
+      "en_ex": "The device features an intense butane flame reaching severe temperatures directly at its metal nozzle.",
+      "zh_ex": "該裝置噴出強烈丁烷火焰，其金屬噴嘴處的溫度極高。"
+    },
+    {
+      "word": "ignite",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "kindle",
+        "combust"
+      ],
+      "zh": "點燃；使燃燒",
+      "ipa_uk": "/ɪɡˈnaɪt/",
+      "ipa_us": "/ɪɡˈnaɪt/",
+      "en_ex": "Stray sparks produced by holiday wands can instantly ignite flammable clothing or decorations.",
+      "zh_ex": "節慶光棒散落的火花可能瞬間點燃易燃衣物或裝飾品。"
+    },
+    {
+      "word": "flammable",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "combustible",
+        "inflammable"
+      ],
+      "zh": "易燃的",
+      "ipa_uk": "/ˈflæm.ə.bəl/",
+      "ipa_us": "/ˈflæm.ə.bəl/",
+      "en_ex": "Safety officials strictly prohibited the use of naked flames near flammable materials at public events.",
+      "zh_ex": "安全官員嚴格禁止在公眾活動中的易燃物品附近使用明火。"
+    },
+    {
+      "word": "forecaster",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "meteorologist",
+        "predictor"
+      ],
+      "zh": "天氣預報員；氣象台",
+      "ipa_uk": "/ˈfɔː.kɑː.stər/",
+      "ipa_us": "/ˈfɔːr.kæs.tɚ/",
+      "en_ex": "The weather forecaster warned that an intense surge would bring a dramatic drop in temperatures.",
+      "zh_ex": "氣象預報員警告，一股強烈氣流將導致氣溫急劇下降。"
+    },
+    {
+      "word": "cold front",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "polar front",
+        "cold air mass"
+      ],
+      "zh": "冷鋒",
+      "ipa_uk": "/kəʊld frʌnt/",
+      "ipa_us": "/koʊld frʌnt/",
+      "en_ex": "A strong cold front moved swiftly across the southern coast, replacing pleasant conditions with freezing gusts.",
+      "zh_ex": "一股強冷鋒迅速橫掃南部沿岸，將溫和天氣轉為刺骨寒風。"
+    },
+    {
+      "word": "exposed",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 2,
+      "band": "7.0",
+      "synonyms": [
+        "unprotected",
+        "unsheltered"
+      ],
+      "zh": "毫無遮蔽的；易受風吹的",
+      "ipa_uk": "/ɪkˈspəʊzd/",
+      "ipa_us": "/ɪkˈspoʊzd/",
+      "en_ex": "Hikers on exposed mountain ridges were advised to bundle up against severe chilling winds.",
+      "zh_ex": "當局建議在無遮蔽山脊上的遠足人士多穿禦寒衣物，以防刺骨寒風。"
+    },
+    {
+      "word": "wind chill",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 2,
+      "band": "7.5",
+      "synonyms": [
+        "chill factor",
+        "feels-like temperature"
+      ],
+      "zh": "風寒效應；風冷感受",
+      "ipa_uk": "/ˈwɪnd tʃɪl/",
+      "ipa_us": "/ˈwɪnd tʃɪl/",
+      "en_ex": "The strong northerly winds intensified the wind chill, making temperatures feel significantly lower than recorded.",
+      "zh_ex": "強勁偏北風加劇了風寒效應，令人感到氣溫比記錄數值低得多。"
+    },
+    {
+      "word": "constructive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "productive",
+        "beneficial"
+      ],
+      "zh": "建設性的；有益的",
+      "ipa_uk": "/kənˈstrʌk.tɪv/",
+      "ipa_us": "/kənˈstrʌk.tɪv/",
+      "en_ex": "Diplomats maintained constructive dialogue to defuse tensions and explore mutually beneficial trade concessions.",
+      "zh_ex": "外交官維持建設性對話，以化解緊張局勢並探討互利的貿易讓步。"
+    },
+    {
+      "word": "escalation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "intensification",
+        "amplification"
+      ],
+      "zh": "（局勢）逐步升級；擴大",
+      "ipa_uk": "/ˌes.kəˈleɪ.ʃən/",
+      "ipa_us": "/ˌes.kəˈleɪ.ʃən/",
+      "en_ex": "Both nations agreed to delay new tariffs to avert any further economic escalation in the region.",
+      "zh_ex": "兩國同意推遲徵收新關稅，以避免該地區經濟摩擦進一步升級。"
+    },
+    {
+      "word": "dispute",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "controversy",
+        "conflict"
+      ],
+      "zh": "紛爭；爭端",
+      "ipa_uk": "/dɪˈspjuːt/",
+      "ipa_us": "/dɪˈspjuːt/",
+      "en_ex": "The prolonged trade dispute severely disrupted cross-border supply chains and impacted international export volumes.",
+      "zh_ex": "長期的貿易爭端嚴重擾亂了跨境供應鏈，並影響了國際出口總量。"
+    },
+    {
+      "word": "lieutenant",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "officer",
+        "deputy"
+      ],
+      "zh": "中尉；陸軍軍官",
+      "ipa_uk": "/lefˈten.ənt/",
+      "ipa_us": "/luːˈten.ənt/",
+      "en_ex": "The former military lieutenant was dishonorably discharged following his unlawful trespassing conviction.",
+      "zh_ex": "該名前軍隊中尉在非法侵入罪名成立後被開除軍籍。"
+    },
+    {
+      "word": "personnel",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "staff",
+        "workforce"
+      ],
+      "zh": "全體人員；職員",
+      "ipa_uk": "/ˌpɜː.sənˈel/",
+      "ipa_us": "/ˌpɝː.səˈnel/",
+      "en_ex": "Security protocols were tightened significantly to protect consular personnel working at foreign missions.",
+      "zh_ex": "保安規定已大幅收緊，以保護在海外使領館工作的外交人員。"
+    },
+    {
+      "word": "tolerate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "countenance",
+        "endure"
+      ],
+      "zh": "容忍；包庇",
+      "ipa_uk": "/ˈtɒl.ər.eɪt/",
+      "ipa_us": "/ˈtɑː.lə.reɪt/",
+      "en_ex": "The foreign ministry condemned the host nation for appearing to tolerate violent extremist activities.",
+      "zh_ex": "外交部譴責東道國似乎包庇暴力極端主義活動。"
+    },
+    {
+      "word": "extremist",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "radical",
+        "fanatical"
+      ],
+      "zh": "極端主義的；過激的",
+      "ipa_uk": "/ɪkˈstriː.mɪst/",
+      "ipa_us": "/ɪkˈstriː.mɪst/",
+      "en_ex": "Governments must coordinate efforts to counter extremist ideologies that threaten domestic security and peace.",
+      "zh_ex": "各國政府必須合力打擊威脅國內安全與和平的極端主義意識形態。"
+    },
+    {
+      "word": "vigilant",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "watchful",
+        "attentive"
+      ],
+      "zh": "警惕的；警覺的",
+      "ipa_uk": "/ˈvɪdʒ.ɪ.lənt/",
+      "ipa_us": "/ˈvɪdʒ.ə.lənt/",
+      "en_ex": "Diplomatic outposts were advised to remain highly vigilant against potential unauthorized perimeter breaches.",
+      "zh_ex": "當局建議各外交駐地保持高度警惕，提防可能發生的未授權邊界入侵。"
+    },
+    {
+      "word": "barrage",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "8.0",
+      "synonyms": [
+        "bombardment",
+        "salvo"
+      ],
+      "zh": "猛烈炮火；連珠炮式的襲擊",
+      "ipa_uk": "/ˈbær.ɑːʒ/",
+      "ipa_us": "/bəˈrɑːʒ/",
+      "en_ex": "A devastating missile barrage inflicted substantial structural damage on municipal infrastructure in the capital.",
+      "zh_ex": "一連串毀滅性的飛彈猛烈襲擊，對首都的市政基礎設施造成嚴重破壞。"
+    },
+    {
+      "word": "broker",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "negotiate",
+        "mediate"
+      ],
+      "zh": "斡旋；調解促成",
+      "ipa_uk": "/ˈbrəʊ.kər/",
+      "ipa_us": "/ˈbroʊ.kɚ/",
+      "en_ex": "International diplomats attempted to broker a temporary cessation of hostilities before the winter holidays.",
+      "zh_ex": "國際外交官試圖在冬季假期前斡旋促成一項臨時停火協議。"
+    },
+    {
+      "word": "ceasefire",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "truce",
+        "armistice"
+      ],
+      "zh": "停火；停火協議",
+      "ipa_uk": "/ˈsiːs.faɪər/",
+      "ipa_us": "/ˈsiːs.faɪr/",
+      "en_ex": "Military forces accused opposing troops of breaching the fragile ceasefire shortly after it started.",
+      "zh_ex": "軍方指責敵對部隊在脆弱的停火協議生效不久後便公然違反協議。"
+    },
+    {
+      "word": "humanitarian",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 14,
+      "band": "7.0",
+      "synonyms": [
+        "compassionate",
+        "philanthropic"
+      ],
+      "zh": "人道主義的",
+      "ipa_uk": "/hjuːˌmæn.ɪˈteə.ri.ən/",
+      "ipa_us": "/hjuːˌmæn.əˈter.i.ən/",
+      "en_ex": "The global community rallied to provide urgent humanitarian supplies to displaced families along the frontline.",
+      "zh_ex": "國際社會迅速行動，為前線流離失所的家庭提供緊急人道援助物資。"
+    },
+    {
+      "word": "uphold",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "champion",
+        "maintain"
+      ],
+      "zh": "維護；遵循（法規）",
+      "ipa_uk": "/ʌpˈhəʊld/",
+      "ipa_us": "/ʌpˈhoʊld/",
+      "en_ex": "All combatant factions bear an unequivocal legal obligation to uphold basic standards of humanitarian law.",
+      "zh_ex": "所有參戰各方均承擔著恪守人道主義法律基本規範的明確法律義務。"
+    },
+    {
+      "word": "blatant",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "flagrant",
+        "brazen"
+      ],
+      "zh": "公然的；赤裸裸的",
+      "ipa_uk": "/ˈbleɪ.tənt/",
+      "ipa_us": "/ˈbleɪ.tənt/",
+      "en_ex": "The cross-border artillery strike on medical facilities was condemned internationally as a blatant atrocity.",
+      "zh_ex": "對醫療設施發動跨境炮擊被國際社會譴責為赤裸裸的暴行。"
+    },
+    {
+      "word": "honor commitments",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 14,
+      "band": "7.5",
+      "synonyms": [
+        "fulfill obligations",
+        "keep promises"
+      ],
+      "zh": "恪守承諾；履行協議",
+      "ipa_uk": "/ˈɒn.ər kəˈmɪt.mənts/",
+      "ipa_us": "/ˈɑː.nɚ kəˈmɪt.mənts/",
+      "en_ex": "The mediator publicly urged both opposing leaders to honor commitments outlined in the pact.",
+      "zh_ex": "調解人公開敦促雙方領導人切實履行協議中列明的所有承諾。"
+    },
+    {
+      "word": "substitute",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "alternative",
+        "surrogate"
+      ],
+      "zh": "替代品；代替物",
+      "ipa_uk": "/ˈsʌb.stɪ.tʃuːt/",
+      "ipa_us": "/ˈsʌb.stə.tuːt/",
+      "en_ex": "While financial relief offers short-term solace, it is no permanent substitute for genuine diplomatic resolution.",
+      "zh_ex": "經濟援助雖能提供短期撫慰，但絕不能代替真正的外交解決方案。"
+    },
+    {
+      "word": "break with tradition",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "depart from custom",
+        "flout convention"
+      ],
+      "zh": "打破傳統；擺脫慣例",
+      "ipa_uk": "/breɪk wɪð trəˈdɪʃ.ən/",
+      "ipa_us": "/breɪk wɪð trəˈdɪʃ.ən/",
+      "en_ex": "The newly elected prime minister decided to break with tradition by visiting a local soup kitchen.",
+      "zh_ex": "新當選的首相決定打破傳統，前往當地的慈善救濟廚房進行探訪。"
+    },
+    {
+      "word": "day in, day out",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "routinely",
+        "consistently"
+      ],
+      "zh": "年復一年；天天不斷",
+      "ipa_uk": "/deɪ ɪn deɪ aʊt/",
+      "ipa_us": "/deɪ ɪn deɪ aʊt/",
+      "en_ex": "Charity volunteers toil tirelessly day in, day out to support the most vulnerable urban populations.",
+      "zh_ex": "慈善義工年復一年不知疲倦地辛勤工作，為城市中最脆弱的群體提供支援。"
+    },
+    {
+      "word": "subversion",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "insurrection",
+        "sedition"
+      ],
+      "zh": "顛覆（國家政權）",
+      "ipa_uk": "/səbˈvɜː.ʃən/",
+      "ipa_us": "/səbˈvɝː.ʒən/",
+      "en_ex": "Defendants were convicted of conspiracy to commit subversion under the strict national security framework.",
+      "zh_ex": "被告在嚴格的維護國家安全法律架構下，被裁定串謀顛覆國家政權罪成。"
+    },
+    {
+      "word": "judgment",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "ruling",
+        "adjudication"
+      ],
+      "zh": "判決書；裁定",
+      "ipa_uk": "/ˈdʒʌdʒ.mənt/",
+      "ipa_us": "/ˈdʒʌdʒ.mənt/",
+      "en_ex": "Barristers carefully reviewed every legal nuance within the written appellate judgment released by judges.",
+      "zh_ex": "大律師仔細審閱了法官公布的上訴書面判決書中的每一處法律細節。"
+    },
+    {
+      "word": "give in to",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "succumb to",
+        "yield to"
+      ],
+      "zh": "向……屈服；妥協",
+      "ipa_uk": "/ɡɪv ɪn tuː/",
+      "ipa_us": "/ɡɪv ɪn tuː/",
+      "en_ex": "The government firmly reiterated that it would never give in to unlawful political pressure.",
+      "zh_ex": "政府堅定重申，絕不會向任何違法的政治施壓屈服妥協。"
+    },
+    {
+      "word": "appellant",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "petitioner",
+        "litigant"
+      ],
+      "zh": "上訴人",
+      "ipa_uk": "/əˈpel.ənt/",
+      "ipa_us": "/əˈpel.ənt/",
+      "en_ex": "Counsel for the appellant argued that certain statutory interpretations had been misapplied in earlier trials.",
+      "zh_ex": "上訴人代表律師辯稱，部分法定條文詮釋在初審時遭到了錯誤套用。"
+    },
+    {
+      "word": "unlawful",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "illicit",
+        "illegitimate"
+      ],
+      "zh": "非法的；違法的",
+      "ipa_uk": "/ʌnˈlɔː.fəl/",
+      "ipa_us": "/ʌnˈlɑː.fəl/",
+      "en_ex": "The top court examined whether the term covers actions beyond directly violent or unlawful acts.",
+      "zh_ex": "終審法院審查了該詞彙是否涵蓋直接暴力或非法行為以外的行徑。"
+    },
+    {
+      "word": "subversive",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "insurgent",
+        "disruptive"
+      ],
+      "zh": "顛覆性的；破壞穩定的",
+      "ipa_uk": "/səbˈvɜː.sɪv/",
+      "ipa_us": "/səbˈvɝː.sɪv/",
+      "en_ex": "Prosecutors contended that the organized plot manifested clear subversive intent to paralyze governance.",
+      "zh_ex": "檢方指控該組織策劃的行動具有意圖癱瘓政府施政的明確顛覆意圖。"
+    },
+    {
+      "word": "vial",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "ampoule",
+        "phial"
+      ],
+      "zh": "小藥瓶；管制藥品玻璃瓶",
+      "ipa_uk": "/vaɪəl/",
+      "ipa_us": "/vaɪəl/",
+      "en_ex": "Customs officers confiscated hundreds of unauthorized medication vials during a targeted cargo sweep.",
+      "zh_ex": "海關人員在一次針對性的貨物清查行動中，查獲數百支未經註冊的藥瓶。"
+    },
+    {
+      "word": "consignee",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "8.0",
+      "synonyms": [
+        "recipient",
+        "receiver"
+      ],
+      "zh": "收貨人；受託收件方",
+      "ipa_uk": "/ˌkɒn.saɪˈniː/",
+      "ipa_us": "/ˌkɑːn.saɪˈniː/",
+      "en_ex": "Investigators arrested the suspected consignee when illegal parcels arrived under false commercial documentation.",
+      "zh_ex": "當違禁包裹以虛假商業文件抵港時，調查人員隨即拘捕了該名涉案收貨人。"
+    },
+    {
+      "word": "nausea",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "sickness",
+        "queasiness"
+      ],
+      "zh": "噁心；反胃",
+      "ipa_uk": "/ˈnɔː.zi.ə/",
+      "ipa_us": "/ˈnɑː.zi.ə/",
+      "en_ex": "Unregulated weight loss injections frequently trigger acute medical symptoms such as severe nausea.",
+      "zh_ex": "未受規管的減肥注射劑常會引發劇烈噁心等急性病理反應。"
+    },
+    {
+      "word": "diarrhea",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "loose bowels",
+        "gastrointestinal distress"
+      ],
+      "zh": "腹瀉",
+      "ipa_uk": "/ˌdaɪ.əˈrɪə/",
+      "ipa_us": "/ˌdaɪ.əˈriː.ə/",
+      "en_ex": "Patients who misuse hormonal medication without clinical oversight risk suffering dehydration from chronic diarrhea.",
+      "zh_ex": "未經臨床指導濫用荷爾蒙藥物的患者，面臨長期腹瀉引發脫水的風險。"
+    },
+    {
+      "word": "pharmaceutical",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 4,
+      "band": "7.5",
+      "synonyms": [
+        "medicinal",
+        "therapeutic"
+      ],
+      "zh": "藥物的；配藥的",
+      "ipa_uk": "/ˌfɑː.məˈsjuː.tɪ.kəl/",
+      "ipa_us": "/ˌfɑːr.məˈsuː.t̬ɪ.kəl/",
+      "en_ex": "Stringent regulatory oversight governs the sale and clinical distribution of pharmaceutical preparations.",
+      "zh_ex": "嚴格的監管規範掌控著所有藥物製劑的合法銷售與臨床分發。"
+    },
+    {
+      "word": "transitional",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 1,
+      "band": "7.5",
+      "synonyms": [
+        "provisional",
+        "intermediate"
+      ],
+      "zh": "過渡期的；轉變時期的",
+      "ipa_uk": "/trænˈzɪʃ.ən.əl/",
+      "ipa_us": "/trænˈzɪʃ.ən.əl/",
+      "en_ex": "The college established comprehensive transitional mechanisms to ensure current students finish their academic degrees.",
+      "zh_ex": "該學院建立了完善的過渡安排機制，以確保在讀學生能順利完成學位。"
+    },
+    {
+      "word": "make an exception",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "exempt",
+        "depart from rules"
+      ],
+      "zh": "破例；作為例外處理",
+      "ipa_uk": "/meɪk ən ɪkˈsep.ʃən/",
+      "ipa_us": "/meɪk ən ɪkˈsep.ʃən/",
+      "en_ex": "Due to humanitarian urgency, authorities decided to make an exception and rehouse the stranded animals.",
+      "zh_ex": "出於人道緊急情況，當局決定破例介入，協助安置這批滯留的動物。"
+    },
+    {
+      "word": "rehome",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 17,
+      "band": "7.0",
+      "synonyms": [
+        "relocate",
+        "find a home for"
+      ],
+      "zh": "為（動物）尋找新主或新居所",
+      "ipa_uk": "/ˌriːˈhəʊm/",
+      "ipa_us": "/ˌriːˈhoʊm/",
+      "en_ex": "Animal welfare organizations worked diligently to rehome retired working horses to certified sanctuary facilities.",
+      "zh_ex": "動物福利團體竭力協助，將退役工作馬匹重新安置至合格的收容所。"
+    }
+  ]
+}

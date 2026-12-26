@@ -1,0 +1,816 @@
+{
+  "date": "2026-12-23",
+  "video_id": "MelKeKcwvy4",
+  "duration": "約 20 分鐘",
+  "headlines": [
+    "神舟太空人完成隔離休整在京亮相 (Shenzhou astronauts meet press in Beijing after quarantine)",
+    "外傭遭強迫勞動獲判賠償近二百萬 (Court awards foreign domestic helper $1.94m over forced labor)",
+    "工傷權益會指今年百人喪生職安事故 (Industrial accident victims group reports 100 workplace fatalities this year)",
+    "中和公屋地盤工人工傷不治 (Construction worker dies in accident at Zhonghe public housing site)",
+    "特朗普未表態是否簽署晶片出口管制法案 (Trump hesitates on signing bill tightening AI chip export controls)",
+    "明愛推首個人工智能青年輔導熱線 (Caritas launches AI-driven counseling hotline for teenagers)",
+    "警方公布平安夜封路及交通管制安排 (Police announce Christmas Eve road closures and crowd control measures)"
+  ],
+  "items": [
+    {
+      "word": "quarantine",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "isolation",
+        "confinement"
+      ],
+      "zh": "檢疫；隔離期",
+      "ipa_uk": "/ˈkwɒr.ən.tiːn/",
+      "ipa_us": "/ˈkwɔːr.ən.tiːn/",
+      "en_ex": "The returning astronauts underwent three weeks of medical quarantine and rehabilitation before meeting the press.",
+      "zh_ex": "返航的太空人在會見傳媒前，接受了為期三週的醫學隔離與康復休整。"
+    },
+    {
+      "word": "microgravity",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 20,
+      "band": "7.5",
+      "synonyms": [
+        "weightlessness",
+        "zero-g"
+      ],
+      "zh": "微重力；失重狀態",
+      "ipa_uk": "/ˌmaɪ.krəʊˈɡræv.ə.ti/",
+      "ipa_us": "/ˌmaɪ.kroʊˈɡræv.ə.t̬i/",
+      "en_ex": "Scientists conducted experiments to observe how bodily fluids behave in the environment of microgravity.",
+      "zh_ex": "科學家進行了實驗，以觀察體液在微重力環境下的流動狀態。"
+    },
+    {
+      "word": "resonance",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 9,
+      "band": "7.5",
+      "synonyms": [
+        "reverberation",
+        "consonance"
+      ],
+      "zh": "共鳴；共振",
+      "ipa_uk": "/ˈrez.ən.əns/",
+      "ipa_us": "/ˈrez.ən.əns/",
+      "en_ex": "The emotional speech found a deep cultural resonance among youths striving to pursue their dreams.",
+      "zh_ex": "這篇感人至深的演講在努力追尋夢想的年輕人心中引起了強烈的文化共鳴。"
+    },
+    {
+      "word": "countless",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 20,
+      "band": "6.5",
+      "synonyms": [
+        "innumerable",
+        "multitudinous"
+      ],
+      "zh": "數不盡的；無數的",
+      "ipa_uk": "/ˈkaʊnt.ləs/",
+      "ipa_us": "/ˈkaʊnt.ləs/",
+      "en_ex": "Modern astronomical telescopes have unveiled countless galaxies that lie far beyond our solar system.",
+      "zh_ex": "現代天文望遠鏡揭示了太陽系外無數遙遠的星系。"
+    },
+    {
+      "word": "damages",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "financial restitution",
+        "indemnity"
+      ],
+      "zh": "損害賠償金",
+      "ipa_uk": "/ˈdæm.ɪ.dʒɪz/",
+      "ipa_us": "/ˈdæm.ɪ.dʒɪz/",
+      "en_ex": "The judge ordered the abusive employer to pay substantial damages to cover the victim's psychiatric care.",
+      "zh_ex": "法官下令該虐待工人的僱主支付巨額損害賠償金，以涵蓋受害者的精神科治療費用。"
+    },
+    {
+      "word": "landmark judgment",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "precedent ruling",
+        "historic verdict"
+      ],
+      "zh": "里程碑式判決；具標誌性意義的判例",
+      "ipa_uk": "/ˈlænd.mɑːk ˈdʒʌdʒ.mənt/",
+      "ipa_us": "/ˈlænd.mɑːrk ˈdʒʌdʒ.mənt/",
+      "en_ex": "Lawyers hailed the court decision as a landmark judgment for protecting exploited overseas domestic helpers.",
+      "zh_ex": "律師盛讚該項裁決為保護受剝削外傭的里程碑式判決。"
+    },
+    {
+      "word": "claimant",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "plaintiff",
+        "petitioner"
+      ],
+      "zh": "原告；索償人",
+      "ipa_uk": "/ˈkleɪ.mənt/",
+      "ipa_us": "/ˈkleɪ.mənt/",
+      "en_ex": "The claimant testified that she was forced to work exhausting hours across several commercial premises.",
+      "zh_ex": "原告作證指她被迫在多個商業場所長時間從事繁重工作。"
+    },
+    {
+      "word": "unlicensed",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 12,
+      "band": "6.5",
+      "synonyms": [
+        "unauthorized",
+        "illicit"
+      ],
+      "zh": "無牌照的；未獲許可的",
+      "ipa_uk": "/ʌnˈlaɪ.sənst/",
+      "ipa_us": "/ʌnˈlaɪ.sənst/",
+      "en_ex": "Operating an unlicensed guesthouse violates safety regulations and attracts severe legal sanctions from authorities.",
+      "zh_ex": "經營無牌旅館違反安全法規，並會招致當局嚴厲的法律制裁。"
+    },
+    {
+      "word": "deprive of",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "strip of",
+        "divest of"
+      ],
+      "zh": "剝奪；使失去",
+      "ipa_uk": "/dɪˈpraɪv ɒv/",
+      "ipa_us": "/dɪˈpraɪv əv/",
+      "en_ex": "The unscrupulous employer would deliberately deprive the migrant worker of adequate nourishment and basic rest.",
+      "zh_ex": "這名黑心僱主蓄意剝奪外勞充足的營養與基本休息。"
+    },
+    {
+      "word": "exhaustion",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "fatigue",
+        "prostration"
+      ],
+      "zh": "精疲力竭；耗竭",
+      "ipa_uk": "/ɪɡˈzɔːs.tʃən/",
+      "ipa_us": "/ɪɡˈzɑːs.tʃən/",
+      "en_ex": "Prolonged shifts without breaks led the domestic worker into extreme physical and mental exhaustion.",
+      "zh_ex": "長時間且缺乏休息的值班，導致該名家傭陷入極度的身心俱疲。"
+    },
+    {
+      "word": "psychosis",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "8.0",
+      "synonyms": [
+        "mental breakdown",
+        "psychopathy"
+      ],
+      "zh": "精神失常；精神病態",
+      "ipa_uk": "/saɪˈkəʊ.sɪs/",
+      "ipa_us": "/saɪˈkoʊ.sɪs/",
+      "en_ex": "Under relentless duress from her masters, the domestic helper suffered a breakdown and acute psychosis.",
+      "zh_ex": "在僱主無休止的脅迫下，該名家傭精神崩潰並患上急性精神失常。"
+    },
+    {
+      "word": "forced labor",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "involuntary servitude",
+        "slave labor"
+      ],
+      "zh": "強迫勞動；強迫勞役",
+      "ipa_uk": "/fɔːst ˈleɪ.bər/",
+      "ipa_us": "/fɔːrst ˈleɪ.bɚ/",
+      "en_ex": "Human rights advocates urged strict penalties to eliminate modern forced labor in domestic households.",
+      "zh_ex": "人權倡導者呼籲施加嚴厲懲罰，以消除家庭幫傭中的現代強迫勞動。"
+    },
+    {
+      "word": "liability",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "legal responsibility",
+        "culpability"
+      ],
+      "zh": "法律責任；義務",
+      "ipa_uk": "/ˌlaɪ.əˈbɪl.ə.ti/",
+      "ipa_us": "/ˌlaɪ.əˈbɪl.ə.t̬i/",
+      "en_ex": "Both directors incurred civil liability after violating statutory guidelines regarding workplace welfare standards.",
+      "zh_ex": "兩名董事在違反有關工作場所福利標準的法定指引後承擔了民事責任。"
+    },
+    {
+      "word": "civil judgment",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "judicial determination",
+        "legal decree"
+      ],
+      "zh": "民事判決",
+      "ipa_uk": "/ˈsɪv.əl ˈdʒʌdʒ.mənt/",
+      "ipa_us": "/ˈsɪv.əl ˈdʒʌdʒ.mənt/",
+      "en_ex": "The landmark civil judgment established that private perpetrators can be held liable for forced labor.",
+      "zh_ex": "這項具里程碑意義的民事判決確立了私人違法者亦須為強迫勞動承擔責任。"
+    },
+    {
+      "word": "ill treatment",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "maltreatment",
+        "abuse"
+      ],
+      "zh": "虐待；不當對待",
+      "ipa_uk": "/ˌɪl ˈtriːt.mənt/",
+      "ipa_us": "/ˌɪl ˈtriːt.mənt/",
+      "en_ex": "The international convention categorically condemns severe ill treatment of foreign workers in domestic residences.",
+      "zh_ex": "該國際公約明確譴責在私人住宅中對外籍勞工進行嚴重虐待。"
+    },
+    {
+      "word": "infliction",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 12,
+      "band": "8.0",
+      "synonyms": [
+        "imposition",
+        "administration of pain"
+      ],
+      "zh": "加害；施加（痛苦等）",
+      "ipa_uk": "/ɪnˈflɪk.ʃən/",
+      "ipa_us": "/ɪnˈflɪk.ʃən/",
+      "en_ex": "The deliberate infliction of mental cruelty on vulnerable domestic staff constituted ground for legal action.",
+      "zh_ex": "蓄意對弱勢家傭施加精神虐待構成了採取法律行動的充分理由。"
+    },
+    {
+      "word": "out of reach",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "6.5",
+      "synonyms": [
+        "unattainable",
+        "inaccessible"
+      ],
+      "zh": "高不可攀；遙不可及",
+      "ipa_uk": "/aʊt əv riːtʃ/",
+      "ipa_us": "/aʊt əv riːtʃ/",
+      "en_ex": "Costly legal representation remains completely out of reach for impoverished domestic servants seeking justice.",
+      "zh_ex": "昂貴的法律代理對尋求公義的貧困家傭而言依然是完全遙不可及的。"
+    },
+    {
+      "word": "adequately",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "sufficiently",
+        "appropriately"
+      ],
+      "zh": "充分地；適當地",
+      "ipa_uk": "/ˈæd.ə.kwət.li/",
+      "ipa_us": "/ˈæd.ə.kwət.li/",
+      "en_ex": "Vulnerable claimants must be adequately compensated for the psychological traumas inflicted by abusive masters.",
+      "zh_ex": "弱勢原告人因黑心僱主造成的心理創傷必須獲得充分的賠償。"
+    },
+    {
+      "word": "bring to justice",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 12,
+      "band": "7.0",
+      "synonyms": [
+        "prosecute",
+        "hold to account"
+      ],
+      "zh": "繩之以法；移送法辦",
+      "ipa_uk": "/brɪŋ tuː ˈdʒʌs.tɪs/",
+      "ipa_us": "/brɪŋ tuː ˈdʒʌs.tɪs/",
+      "en_ex": "The judicial department has established strict protocols to bring exploitative company managers to justice.",
+      "zh_ex": "司法部門已建立嚴格規範，以期將剝削員工的企業管理層繩之以法。"
+    },
+    {
+      "word": "deter",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 12,
+      "band": "7.5",
+      "synonyms": [
+        "dissuade",
+        "discourage"
+      ],
+      "zh": "威懾；遏止",
+      "ipa_uk": "/dɪˈtɜːr/",
+      "ipa_us": "/dɪˈtɝː/",
+      "en_ex": "Substantial financial sanctions should deter unscrupulous contractors from forcing laborers to work unpaid hours.",
+      "zh_ex": "實質性的巨額經濟處罰理應遏止不良承包商強迫工人無償超時工作。"
+    },
+    {
+      "word": "exploit",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "victimize",
+        "abuse"
+      ],
+      "zh": "剝削；壓榨",
+      "ipa_uk": "/ɪkˈsplɔɪt/",
+      "ipa_us": "/ɪkˈsplɔɪt/",
+      "en_ex": "Dishonest businesses frequently exploit newly arrived migrant workers who are ignorant of their statutory entitlements.",
+      "zh_ex": "無良企業常常剝削不熟悉自身法定權益的新入境勞工。"
+    },
+    {
+      "word": "work-related",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 5,
+      "band": "6.5",
+      "synonyms": [
+        "occupational",
+        "job-related"
+      ],
+      "zh": "工作相關的；職業上的",
+      "ipa_uk": "/ˈwɜːk.rɪˌleɪ.tɪd/",
+      "ipa_us": "/ˈwɝːk.rɪˌleɪ.tɪd/",
+      "en_ex": "The manufacturing enterprise launched thorough inquiries following multiple work-related casualties across the territory.",
+      "zh_ex": "在全港發生多宗職業相關的人員傷亡後，該製造業企業展開了全面調查。"
+    },
+    {
+      "word": "collapse",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "6.5",
+      "synonyms": [
+        "breakdown",
+        "cave-in"
+      ],
+      "zh": "倒塌；崩塌",
+      "ipa_uk": "/kəˈlæps/",
+      "ipa_us": "/kəˈlæps/",
+      "en_ex": "The disastrous crane collapse crushed the control cabin and claimed the life of an experienced worker.",
+      "zh_ex": "災難性的吊臂倒塌壓毀了操作室，並奪走了一名資深工人的性命。"
+    },
+    {
+      "word": "foreman",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.0",
+      "synonyms": [
+        "site supervisor",
+        "overseer"
+      ],
+      "zh": "工頭；監工",
+      "ipa_uk": "/ˈfɔː.mən/",
+      "ipa_us": "/ˈfɔːr.mən/",
+      "en_ex": "The site foreman must verify that heavy equipment operators strictly adhere to standardized operating guidelines.",
+      "zh_ex": "地盤監工必須核查重型機械操作員是否嚴格遵守標準操作規程。"
+    },
+    {
+      "word": "renovation",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "6.5",
+      "synonyms": [
+        "refurbishment",
+        "remodeling"
+      ],
+      "zh": "翻新；翻修工程",
+      "ipa_uk": "/ˌren.əˈveɪ.ʃən/",
+      "ipa_us": "/ˌren.əˈveɪ.ʃən/",
+      "en_ex": "Structural alterations undertaken during the massive stadium renovation must undergo rigorous statutory safety reviews.",
+      "zh_ex": "體育場大規模翻新工程期間進行的結構改動必須經過嚴格的法定安全審查。"
+    },
+    {
+      "word": "tally",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 11,
+      "band": "7.0",
+      "synonyms": [
+        "count",
+        "reckoning"
+      ],
+      "zh": "統計數字；計數紀錄",
+      "ipa_uk": "/ˈtæl.i/",
+      "ipa_us": "/ˈtæl.i/",
+      "en_ex": "The grim tally of construction accidents prompted trade unions to call for an overhaul of regulations.",
+      "zh_ex": "建造業事故令人心驚的統計數字，促使工會呼籲全面檢討監管法規。"
+    },
+    {
+      "word": "suspended",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "dangling",
+        "hung"
+      ],
+      "zh": "懸吊的；懸掛的",
+      "ipa_uk": "/səˈspen.dɪd/",
+      "ipa_us": "/səˈspen.dɪd/",
+      "en_ex": "Inspectors identified serious structural defects in the suspended platform affixed to the outer building envelope.",
+      "zh_ex": "檢驗人員發現固定在外牆維護結構上的懸吊式工作平台存在嚴重結構缺陷。"
+    },
+    {
+      "word": "lanyard",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 5,
+      "band": "7.5",
+      "synonyms": [
+        "safety cord",
+        "tether"
+      ],
+      "zh": "安全繩；繫繩",
+      "ipa_uk": "/ˈlæn.jəd/",
+      "ipa_us": "/ˈlæn.jɚd/",
+      "en_ex": "The laborer was trapped after his safety lanyard accidentally caught on the crane hook during hoisting.",
+      "zh_ex": "該工人的安全繩在起吊時不慎被起重機吊鉤掛住，導致其被困。"
+    },
+    {
+      "word": "counterweight",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "ballast",
+        "counterbalance"
+      ],
+      "zh": "配重塊；平衡重物",
+      "ipa_uk": "/ˈkaʊn.tə.weɪt/",
+      "ipa_us": "/ˈkaʊn.tɚ.weɪt/",
+      "en_ex": "Engineers carefully calculated the ballast required by attaching heavy concrete counterweight blocks to the machine.",
+      "zh_ex": "工程師透過在機械上安裝沉重的水泥配重塊，精密計算出所需的配重平衡。"
+    },
+    {
+      "word": "dismantle",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 19,
+      "band": "7.0",
+      "synonyms": [
+        "disassemble",
+        "take apart"
+      ],
+      "zh": "拆卸；拆除",
+      "ipa_uk": "/dɪˈsmæn.təl/",
+      "ipa_us": "/dɪˈsmæn.t̬əl/",
+      "en_ex": "Riggers followed a strict protocol to dismantle the tower crane piece by piece without endangering workers.",
+      "zh_ex": "裝配工嚴格按照規程逐件拆卸塔式起重機，以免危及工人安全。"
+    },
+    {
+      "word": "encompass",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 19,
+      "band": "7.5",
+      "synonyms": [
+        "incorporate",
+        "comprise"
+      ],
+      "zh": "包含；圍繞",
+      "ipa_uk": "/ɪnˈkʌm.pəs/",
+      "ipa_us": "/ɪnˈkʌm.pəs/",
+      "en_ex": "The planned municipal development will encompass three residential towers alongside extensive public community facilities.",
+      "zh_ex": "該項規劃中的市政開發將涵蓋三座住宅大樓以及廣泛的公共社區設施。"
+    },
+    {
+      "word": "tighten reins",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "impose control",
+        "curb"
+      ],
+      "zh": "加強約束；嚴格控制",
+      "ipa_uk": "/ˈtaɪ.tən reɪnz/",
+      "ipa_us": "/ˈtaɪ.t̬ən reɪnz/",
+      "en_ex": "The new law mandates global tracking to tighten reins on high-tech component contraband passing through intermediaries.",
+      "zh_ex": "新法規強制進行全球追蹤，以加強約束經由中介機構走私的高科技組件。"
+    },
+    {
+      "word": "unanimous approval",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "undivided consent",
+        "universal assent"
+      ],
+      "zh": "全票通過；一致批准",
+      "ipa_uk": "/juːˈnæn.ɪ.məs əˈpruː.vəl/",
+      "ipa_us": "/juːˈnæn.ə.məs əˈpruː.vəl/",
+      "en_ex": "The cross-party national security bill received unanimous approval before advancing to the president's desk.",
+      "zh_ex": "該項跨黨派國家安全法案在送交總統辦公桌之前獲得了一致批准。"
+    },
+    {
+      "word": "chamber",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "legislative body",
+        "assembly hall"
+      ],
+      "zh": "議院；議會",
+      "ipa_uk": "/ˈtʃeɪm.bər/",
+      "ipa_us": "/ˈtʃeɪm.bɚ/",
+      "en_ex": "Electoral shifts will soon alter the legislative balance across both chambers of the national congress.",
+      "zh_ex": "選情更迭即將改變全國國會兩院內部的立法力量平衡。"
+    },
+    {
+      "word": "hesitate",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "waver",
+        "dither"
+      ],
+      "zh": "猶豫；顧慮",
+      "ipa_uk": "/ˈhez.ɪ.teɪt/",
+      "ipa_us": "/ˈhez.ə.teɪt/",
+      "en_ex": "Distressed adolescents frequently hesitate before discussing emotional struggles due to fear of stigma or blame.",
+      "zh_ex": "深陷困擾的青少年往往因害怕被污名化或責怪，而在傾訴情緒困擾前猶豫不決。"
+    },
+    {
+      "word": "embarrassed",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "self-conscious",
+        "mortified"
+      ],
+      "zh": "尷尬的；難為情的",
+      "ipa_uk": "/ɪmˈbær.əst/",
+      "ipa_us": "/ɪmˈbær.əst/",
+      "en_ex": "Young users felt less embarrassed interacting with an anonymous chatbot than opening up to relatives.",
+      "zh_ex": "相較於向親人打開心扉，年輕使用者與匿名聊天機器人互動時感覺沒那麼難為情。"
+    },
+    {
+      "word": "bring up",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "broach",
+        "raise"
+      ],
+      "zh": "提出；談及",
+      "ipa_uk": "/brɪŋ ʌp/",
+      "ipa_us": "/brɪŋ ʌp/",
+      "en_ex": "Many callers found it intimidating to bring up complex relationship worries during face-to-face appointments.",
+      "zh_ex": "許多求助者發現在面對面的晤談中提出複雜的感情煩惱令人望而卻步。"
+    },
+    {
+      "word": "criticism",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "censure",
+        "disapproval"
+      ],
+      "zh": "批評；指責",
+      "ipa_uk": "/ˈkrɪt.ɪ.sɪ.zəm/",
+      "ipa_us": "/ˈkrɪt̬.ə.sɪ.zəm/",
+      "en_ex": "Fearing harsh parental criticism, teenagers often mask their mental anxiety and withdraw from social connections.",
+      "zh_ex": "出於對父母嚴苛批評的恐懼，青少年往往會掩飾自己的心理焦慮並迴避社交。"
+    },
+    {
+      "word": "blame",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "culpability",
+        "reproach"
+      ],
+      "zh": "責怪；責備",
+      "ipa_uk": "/bleɪm/",
+      "ipa_us": "/bleɪm/",
+      "en_ex": "Counselors strive to create a neutral space free from judgmental attitudes and unnecessary parental blame.",
+      "zh_ex": "輔導員致力於營造一個沒有批判性態度和無謂家長責難的中立空間。"
+    },
+    {
+      "word": "three-tier",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 10,
+      "band": "7.5",
+      "synonyms": [
+        "tripartite",
+        "three-level"
+      ],
+      "zh": "三層級的；三階式的",
+      "ipa_uk": "/θriː.tɪər/",
+      "ipa_us": "/θriː.tɪr/",
+      "en_ex": "The hotline operates a three-tier intervention framework to screen caller risks and mobilize timely clinical resources.",
+      "zh_ex": "該熱線實施三層級干預架構，以篩查求助者風險並及時調動臨床資源。"
+    },
+    {
+      "word": "screening",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 4,
+      "band": "7.0",
+      "synonyms": [
+        "triage",
+        "evaluation"
+      ],
+      "zh": "篩查；評估分流",
+      "ipa_uk": "/ˈskriː.nɪŋ/",
+      "ipa_us": "/ˈskriː.nɪŋ/",
+      "en_ex": "Effective mental health screening helps social workers identify individuals facing acute suicidal ideation without delay.",
+      "zh_ex": "有效的心理健康篩查有助於社工毫不延誤地識別出面臨嚴重自殺念頭的個體。"
+    },
+    {
+      "word": "keep company",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 13,
+      "band": "6.5",
+      "synonyms": [
+        "accompany",
+        "stay with"
+      ],
+      "zh": "陪伴；作伴",
+      "ipa_uk": "/kiːp ˈkʌm.pə.ni/",
+      "ipa_us": "/kiːp ˈkʌm.pə.ni/",
+      "en_ex": "The virtual platform was programmed to listen empathetically and keep company with lonely isolated adolescents.",
+      "zh_ex": "該虛擬平台經過程式設計，能以同理心傾聽並陪伴孤獨無依的青少年。"
+    },
+    {
+      "word": "refer",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 4,
+      "band": "6.5",
+      "synonyms": [
+        "transfer",
+        "redirect"
+      ],
+      "zh": "轉介；推薦",
+      "ipa_uk": "/rɪˈfɜːr/",
+      "ipa_us": "/rɪˈfɝː/",
+      "en_ex": "The automated algorithm will automatically refer callers with acute distress to certified professionals for intervention.",
+      "zh_ex": "自動化演算法會將處於極度痛苦中的求助者自動轉介給持證專業人員以進行干預。"
+    },
+    {
+      "word": "prompt",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 3,
+      "band": "7.0",
+      "synonyms": [
+        "cue",
+        "reminder"
+      ],
+      "zh": "提示；提示訊息",
+      "ipa_uk": "/prɒmpt/",
+      "ipa_us": "/prɑːmpt/",
+      "en_ex": "If imminent self-harm is detected, the software displays an emergency prompt advising callers to dial 999.",
+      "zh_ex": "若偵測到迫在眉睫的自殘風險，該軟體會顯示緊急提示，建議求助者撥打 999。"
+    },
+    {
+      "word": "take the first step",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 1,
+      "band": "6.5",
+      "synonyms": [
+        "initiate action",
+        "make a start"
+      ],
+      "zh": "邁出第一步",
+      "ipa_uk": "/teɪk ðə fɜːst step/",
+      "ipa_us": "/teɪk ðə fɝːst step/",
+      "en_ex": "Accessible digital hotlines empower troubled teenagers to overcome pride and take the first step toward recovery.",
+      "zh_ex": "無障礙的數位熱線賦予受困擾的青少年力量，克服心理障礙，邁向康復的第一步。"
+    },
+    {
+      "word": "onwards",
+      "type": "word",
+      "pos": "adv.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "forward",
+        "thenceforth"
+      ],
+      "zh": "從…開始；自…起",
+      "ipa_uk": "/ˈɒn.wədz/",
+      "ipa_us": "/ˈɑːn.wɚdz/",
+      "en_ex": "Extensive crowd management controls will remain in full force from Wednesday noon onwards across Central.",
+      "zh_ex": "廣泛的人流管制措施將自週三中午起在中環全面生效實施。"
+    },
+    {
+      "word": "closure",
+      "type": "word",
+      "pos": "n.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "blockade",
+        "shutting"
+      ],
+      "zh": "封閉；封路",
+      "ipa_uk": "/ˈkləʊ.ʒər/",
+      "ipa_us": "/ˈkloʊ.ʒɚ/",
+      "en_ex": "Temporary highway closure was deemed essential to facilitate safe pedestrian movement during seasonal public festivals.",
+      "zh_ex": "在節日公共慶典期間，臨時封路被認為對於保障行人安全通行不可或缺。"
+    },
+    {
+      "word": "southbound",
+      "type": "word",
+      "pos": "adj.",
+      "topic_id": 7,
+      "band": "6.5",
+      "synonyms": [
+        "heading south",
+        "meridional"
+      ],
+      "zh": "向南行的；南下的",
+      "ipa_uk": "/ˈsaʊθ.baʊnd/",
+      "ipa_us": "/ˈsaʊθ.baʊnd/",
+      "en_ex": "Traffic along the busy southbound carriageway was diverted onto secondary lanes to prevent severe congestion.",
+      "zh_ex": "繁忙的南下行車道交通被分流至次要幹道，以防止嚴重的交通擠塞。"
+    },
+    {
+      "word": "in phases",
+      "type": "phrase",
+      "pos": "phr.",
+      "topic_id": 7,
+      "band": "7.0",
+      "synonyms": [
+        "gradually",
+        "incrementally"
+      ],
+      "zh": "分階段；循序漸進地",
+      "ipa_uk": "/ɪn ˈfeɪ.zɪz/",
+      "ipa_us": "/ɪn ˈfeɪ.zɪz/",
+      "en_ex": "Police announced that pedestrianization of the waterfront promenade would be implemented strictly in phases.",
+      "zh_ex": "警方宣佈海濱長廊的行人專區化措施將嚴格分階段落實推行。"
+    },
+    {
+      "word": "caution",
+      "type": "word",
+      "pos": "v.",
+      "topic_id": 10,
+      "band": "7.0",
+      "synonyms": [
+        "admonish",
+        "warn"
+      ],
+      "zh": "警告；告誡",
+      "ipa_uk": "/ˈkɔː.ʃən/",
+      "ipa_us": "/ˈkɑː.ʃən/",
+      "en_ex": "Transport authorities caution holiday revelers against using unlicensed cross-border hired vehicles during peak festivities.",
+      "zh_ex": "運輸部門告誡過節狂歡者，在節日高峰期切勿搭乘無牌非法跨境出租車。"
+    }
+  ]
+}
